@@ -1,0 +1,34 @@
+Prüfung der Referenzantworten gegen PostgreSQL 18
+=================================================
+
+Voraussetzung: Docker Desktop läuft. Alle Befehle im Terminal (Mac) bzw. in der
+PowerShell (Windows) in dem Ordner ausführen, in dem referenzantworten_pruefen.sh liegt.
+
+1) PostgreSQL 18 starten (lädt beim ersten Mal das Image, ca. 1-2 Minuten):
+
+   docker run -d --name pg18 -e POSTGRES_PASSWORD=test postgres:18
+
+2) Skript in den Container kopieren und ausführen (dauert ca. 1-2 Minuten;
+   für den libpq-Test werden im Container gcc und libpq-dev installiert,
+   dafür braucht der Container Internet):
+
+   docker cp referenzantworten_pruefen.sh pg18:/tests.sh
+   docker exec pg18 bash -c "tr -d '\r' < /tests.sh > /t.sh && bash /t.sh"
+
+3) Ergebnis aus dem Container holen:
+
+   docker cp pg18:/tmp/ergebnis.txt .
+
+   -> ergebnis.txt enthält das Prüfprotokoll (liegt diesem Ordner bei).
+
+4) Aufräumen (Container löschen):
+
+   docker rm -f pg18
+
+Hinweise
+- Der Test arbeitet nur im Container; auf dem eigenen Rechner wird nichts verändert.
+- Meldungen wie ERROR oder FATAL sind bei vielen Tests ausdrücklich erwartet
+  (z. B. dass ein doppelter Schlüssel abgelehnt wird). Was erwartet ist, steht
+  jeweils in der Zeile "Erwartet:" über dem Test.
+- Die genaue PostgreSQL-Version steht in Zeile 2 von ergebnis.txt
+  (für den Text: "PostgreSQL 18.x").

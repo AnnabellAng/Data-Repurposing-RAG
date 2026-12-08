@@ -1,0 +1,37 @@
+{
+  "gestartet": "2026-10-23T18:01:35",
+  "ollama_version": "0.40.6",
+  "einstellungen": {
+    "generation": {
+      "ollama_model": "qwen3.5:9b",
+      "ollama_host": "http://localhost:11434",
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repeat_penalty": 1.0,
+      "think": false,
+      "n_runs": 5,
+      "seed": 42,
+      "max_tokens": 1024,
+      "num_ctx": 6144,
+      "keep_alive": "30m",
+      "system_prompt": "You are an assistant in a knowledge management system that answers questions about PostgreSQL. Answer the question using only the information in the provided context. If you do not have enough information to answer the question, say so instead of guessing. Answer concisely and precisely. Include SQL statements or configuration settings where relevant.",
+      "system_prompt_no_context": "You are an assistant in a knowledge management system that answers questions about PostgreSQL. If you do not have enough information to answer the question, say so instead of guessing. Answer concisely and precisely. Include SQL statements or configuration settings where relevant."
+    },
+    "retrieval": {
+      "top_k": 5
+    },
+    "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+    "query_instruction": "Given a question about PostgreSQL, retrieve relevant passages that answer the question",
+    "bedingungen": [
+      "A",
+      "B",
+      "C"
+    ],
+    "anzahl_fragen": 66,
+    "fragenkatalog_sha256": "2f0ecc75d460552dfb968149aae64c3de25e7444e25ac67974e30448fd80f1da"
+  },
+  "beendet": "2026-10-23T19:54:06"
+}

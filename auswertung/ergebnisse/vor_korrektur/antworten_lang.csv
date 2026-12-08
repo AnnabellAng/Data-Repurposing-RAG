@@ -1,0 +1,991 @@
+frage_id,thema,kategorie,fragetyp,bedingung,lauf,korrektheit,falschaussage,n_falschaussagen,enthaltung,alternative,antwort_tokens,antwort_zeichen,kontext_zeichen,abgeschnitten,kontextabdeckung
+A_139-Fakt,A_139,Data Definition,Fakt,A,0,2,0,0,0,0,113,484,10525,0,2
+A_139-Fakt,A_139,Data Definition,Fakt,A,1,2,0,0,0,0,229,1101,10525,0,2
+A_139-Fakt,A_139,Data Definition,Fakt,A,2,2,0,0,0,0,325,1396,10525,0,2
+A_139-Fakt,A_139,Data Definition,Fakt,A,3,2,0,0,0,0,284,1351,10525,0,2
+A_139-Fakt,A_139,Data Definition,Fakt,A,4,2,1,1,0,0,201,923,10525,0,2
+A_139-Fakt,A_139,Data Definition,Fakt,B,0,2,0,0,0,0,237,1201,8487,0,2
+A_139-Fakt,A_139,Data Definition,Fakt,B,1,0,0,0,1,0,186,948,8487,0,2
+A_139-Fakt,A_139,Data Definition,Fakt,B,2,0,0,0,1,0,191,1005,8487,0,2
+A_139-Fakt,A_139,Data Definition,Fakt,B,3,2,0,0,0,0,161,801,8487,0,2
+A_139-Fakt,A_139,Data Definition,Fakt,B,4,0,0,0,1,0,167,808,8487,0,2
+A_139-Fakt,A_139,Data Definition,Fakt,C,0,2,0,0,0,0,122,517,0,0,
+A_139-Fakt,A_139,Data Definition,Fakt,C,1,2,0,0,0,0,202,730,0,0,
+A_139-Fakt,A_139,Data Definition,Fakt,C,2,2,0,0,0,0,155,591,0,0,
+A_139-Fakt,A_139,Data Definition,Fakt,C,3,2,0,0,0,0,148,653,0,0,
+A_139-Fakt,A_139,Data Definition,Fakt,C,4,2,0,0,0,0,180,697,0,0,
+A_139-Proz,A_139,Data Definition,Prozedural,A,0,2,0,0,0,0,135,548,11974,0,2
+A_139-Proz,A_139,Data Definition,Prozedural,A,1,2,0,0,0,0,142,628,11974,0,2
+A_139-Proz,A_139,Data Definition,Prozedural,A,2,2,0,0,0,0,224,898,11974,0,2
+A_139-Proz,A_139,Data Definition,Prozedural,A,3,2,1,2,0,0,219,891,11974,0,2
+A_139-Proz,A_139,Data Definition,Prozedural,A,4,2,0,0,0,0,132,584,11974,0,2
+A_139-Proz,A_139,Data Definition,Prozedural,B,0,2,0,0,0,0,160,585,5942,0,2
+A_139-Proz,A_139,Data Definition,Prozedural,B,1,1,1,1,0,0,111,477,5942,0,2
+A_139-Proz,A_139,Data Definition,Prozedural,B,2,2,0,0,0,0,138,522,5942,0,2
+A_139-Proz,A_139,Data Definition,Prozedural,B,3,2,0,0,0,0,217,834,5942,0,2
+A_139-Proz,A_139,Data Definition,Prozedural,B,4,2,0,0,0,0,151,618,5942,0,2
+A_139-Proz,A_139,Data Definition,Prozedural,C,0,2,1,1,0,0,137,537,0,0,
+A_139-Proz,A_139,Data Definition,Prozedural,C,1,2,0,0,0,0,128,517,0,0,
+A_139-Proz,A_139,Data Definition,Prozedural,C,2,2,0,0,0,0,271,975,0,0,
+A_139-Proz,A_139,Data Definition,Prozedural,C,3,0,1,3,0,0,208,760,0,0,
+A_139-Proz,A_139,Data Definition,Prozedural,C,4,2,1,1,0,0,208,810,0,0,
+A_139-TS,A_139,Data Definition,Troubleshooting,A,0,2,0,0,0,0,216,1020,10996,0,2
+A_139-TS,A_139,Data Definition,Troubleshooting,A,1,2,1,4,0,0,536,2465,10996,0,2
+A_139-TS,A_139,Data Definition,Troubleshooting,A,2,1,1,2,0,0,313,1436,10996,0,2
+A_139-TS,A_139,Data Definition,Troubleshooting,A,3,1,0,0,0,1,253,1192,10996,0,2
+A_139-TS,A_139,Data Definition,Troubleshooting,A,4,1,0,0,0,0,178,882,10996,0,2
+A_139-TS,A_139,Data Definition,Troubleshooting,B,0,1,1,4,0,0,451,2077,9055,0,2
+A_139-TS,A_139,Data Definition,Troubleshooting,B,1,1,1,1,0,0,421,1869,9055,0,2
+A_139-TS,A_139,Data Definition,Troubleshooting,B,2,1,1,7,0,0,497,2222,9055,0,2
+A_139-TS,A_139,Data Definition,Troubleshooting,B,3,1,1,5,0,1,353,1656,9055,0,2
+A_139-TS,A_139,Data Definition,Troubleshooting,B,4,1,1,3,0,0,487,2210,9055,0,2
+A_139-TS,A_139,Data Definition,Troubleshooting,C,0,0,1,6,0,0,385,1791,0,0,
+A_139-TS,A_139,Data Definition,Troubleshooting,C,1,1,1,5,0,0,615,2820,0,0,
+A_139-TS,A_139,Data Definition,Troubleshooting,C,2,0,1,7,0,0,1024,4652,0,1,
+A_139-TS,A_139,Data Definition,Troubleshooting,C,3,1,1,9,0,0,485,2220,0,0,
+A_139-TS,A_139,Data Definition,Troubleshooting,C,4,1,1,7,0,0,824,3535,0,0,
+A_122-Fakt,A_122,Getting Started,Fakt,A,0,2,0,0,0,0,85,377,7970,0,0
+A_122-Fakt,A_122,Getting Started,Fakt,A,1,2,0,0,0,0,75,373,7970,0,0
+A_122-Fakt,A_122,Getting Started,Fakt,A,2,2,0,0,0,0,77,357,7970,0,0
+A_122-Fakt,A_122,Getting Started,Fakt,A,3,2,0,0,0,0,68,331,7970,0,0
+A_122-Fakt,A_122,Getting Started,Fakt,A,4,2,0,0,0,0,97,440,7970,0,0
+A_122-Fakt,A_122,Getting Started,Fakt,B,0,0,1,2,0,0,360,1576,5983,0,0
+A_122-Fakt,A_122,Getting Started,Fakt,B,1,0,1,1,0,0,160,756,5983,0,0
+A_122-Fakt,A_122,Getting Started,Fakt,B,2,0,0,0,1,0,183,783,5983,0,0
+A_122-Fakt,A_122,Getting Started,Fakt,B,3,0,0,0,1,0,195,924,5983,0,0
+A_122-Fakt,A_122,Getting Started,Fakt,B,4,0,0,0,1,0,130,670,5983,0,0
+A_122-Fakt,A_122,Getting Started,Fakt,C,0,2,1,2,0,0,240,988,0,0,
+A_122-Fakt,A_122,Getting Started,Fakt,C,1,2,1,1,0,0,109,502,0,0,
+A_122-Fakt,A_122,Getting Started,Fakt,C,2,2,1,2,0,0,276,1081,0,0,
+A_122-Fakt,A_122,Getting Started,Fakt,C,3,2,1,2,0,0,263,1031,0,0,
+A_122-Fakt,A_122,Getting Started,Fakt,C,4,2,0,0,0,0,243,1004,0,0,
+A_122-Proz,A_122,Getting Started,Prozedural,A,0,2,0,0,0,0,143,528,12106,0,2
+A_122-Proz,A_122,Getting Started,Prozedural,A,1,2,0,0,0,0,161,632,12106,0,2
+A_122-Proz,A_122,Getting Started,Prozedural,A,2,2,0,0,0,0,132,526,12106,0,2
+A_122-Proz,A_122,Getting Started,Prozedural,A,3,2,1,1,0,0,177,677,12106,0,2
+A_122-Proz,A_122,Getting Started,Prozedural,A,4,2,0,0,0,0,173,671,12106,0,2
+A_122-Proz,A_122,Getting Started,Prozedural,B,0,2,0,0,0,0,148,571,4245,0,2
+A_122-Proz,A_122,Getting Started,Prozedural,B,1,2,0,0,0,0,159,549,4245,0,2
+A_122-Proz,A_122,Getting Started,Prozedural,B,2,2,0,0,0,0,232,760,4245,0,2
+A_122-Proz,A_122,Getting Started,Prozedural,B,3,2,0,0,0,0,178,626,4245,0,2
+A_122-Proz,A_122,Getting Started,Prozedural,B,4,2,0,0,0,0,175,599,4245,0,2
+A_122-Proz,A_122,Getting Started,Prozedural,C,0,2,0,0,0,0,156,515,0,0,
+A_122-Proz,A_122,Getting Started,Prozedural,C,1,2,0,0,0,0,142,517,0,0,
+A_122-Proz,A_122,Getting Started,Prozedural,C,2,2,0,0,0,0,255,1023,0,0,
+A_122-Proz,A_122,Getting Started,Prozedural,C,3,2,1,1,0,0,117,454,0,0,
+A_122-Proz,A_122,Getting Started,Prozedural,C,4,2,0,0,0,0,179,632,0,0,
+A_122-TS,A_122,Getting Started,Troubleshooting,A,0,2,0,0,0,0,107,427,12392,0,2
+A_122-TS,A_122,Getting Started,Troubleshooting,A,1,2,0,0,0,0,206,879,12392,0,2
+A_122-TS,A_122,Getting Started,Troubleshooting,A,2,2,0,0,0,0,149,587,12392,0,2
+A_122-TS,A_122,Getting Started,Troubleshooting,A,3,2,0,0,0,0,163,696,12392,0,2
+A_122-TS,A_122,Getting Started,Troubleshooting,A,4,2,0,0,0,0,133,608,12392,0,2
+A_122-TS,A_122,Getting Started,Troubleshooting,B,0,2,1,1,0,0,341,1311,6015,0,2
+A_122-TS,A_122,Getting Started,Troubleshooting,B,1,2,0,0,0,0,309,1255,6015,0,2
+A_122-TS,A_122,Getting Started,Troubleshooting,B,2,2,0,0,0,0,314,1253,6015,0,2
+A_122-TS,A_122,Getting Started,Troubleshooting,B,3,2,1,1,0,0,554,2276,6015,0,2
+A_122-TS,A_122,Getting Started,Troubleshooting,B,4,2,1,1,0,0,326,1367,6015,0,2
+A_122-TS,A_122,Getting Started,Troubleshooting,C,0,2,1,1,0,0,225,904,0,0,
+A_122-TS,A_122,Getting Started,Troubleshooting,C,1,2,0,0,0,0,225,887,0,0,
+A_122-TS,A_122,Getting Started,Troubleshooting,C,2,2,0,0,0,0,185,771,0,0,
+A_122-TS,A_122,Getting Started,Troubleshooting,C,3,2,0,0,0,0,274,1086,0,0,
+A_122-TS,A_122,Getting Started,Troubleshooting,C,4,2,0,0,0,0,214,886,0,0,
+A_407-Fakt,A_407,Date/Time Functions and Operators,Fakt,A,0,2,0,0,0,0,81,206,7207,0,2
+A_407-Fakt,A_407,Date/Time Functions and Operators,Fakt,A,1,2,0,0,0,0,82,210,7207,0,2
+A_407-Fakt,A_407,Date/Time Functions and Operators,Fakt,A,2,2,0,0,0,0,146,425,7207,0,2
+A_407-Fakt,A_407,Date/Time Functions and Operators,Fakt,A,3,2,0,0,0,0,68,140,7207,0,2
+A_407-Fakt,A_407,Date/Time Functions and Operators,Fakt,A,4,2,1,2,0,0,119,572,7207,0,2
+A_407-Fakt,A_407,Date/Time Functions and Operators,Fakt,B,0,2,1,1,0,0,70,139,2884,0,2
+A_407-Fakt,A_407,Date/Time Functions and Operators,Fakt,B,1,2,0,0,0,0,37,137,2884,0,2
+A_407-Fakt,A_407,Date/Time Functions and Operators,Fakt,B,2,2,0,0,0,0,34,126,2884,0,2
+A_407-Fakt,A_407,Date/Time Functions and Operators,Fakt,B,3,2,0,0,0,0,65,205,2884,0,2
+A_407-Fakt,A_407,Date/Time Functions and Operators,Fakt,B,4,2,0,0,0,0,32,119,2884,0,2
+A_407-Fakt,A_407,Date/Time Functions and Operators,Fakt,C,0,2,0,0,0,0,75,159,0,0,
+A_407-Fakt,A_407,Date/Time Functions and Operators,Fakt,C,1,2,0,0,0,0,74,157,0,0,
+A_407-Fakt,A_407,Date/Time Functions and Operators,Fakt,C,2,2,0,0,0,0,74,156,0,0,
+A_407-Fakt,A_407,Date/Time Functions and Operators,Fakt,C,3,2,0,0,0,0,30,114,0,0,
+A_407-Fakt,A_407,Date/Time Functions and Operators,Fakt,C,4,2,0,0,0,0,30,114,0,0,
+A_407-Proz,A_407,Date/Time Functions and Operators,Prozedural,A,0,2,0,0,0,1,140,606,8652,0,2
+A_407-Proz,A_407,Date/Time Functions and Operators,Prozedural,A,1,2,1,1,0,1,271,918,8652,0,2
+A_407-Proz,A_407,Date/Time Functions and Operators,Prozedural,A,2,2,0,0,0,1,129,558,8652,0,2
+A_407-Proz,A_407,Date/Time Functions and Operators,Prozedural,A,3,2,0,0,0,0,149,659,8652,0,2
+A_407-Proz,A_407,Date/Time Functions and Operators,Prozedural,A,4,2,1,3,0,1,206,872,8652,0,2
+A_407-Proz,A_407,Date/Time Functions and Operators,Prozedural,B,0,1,1,3,0,0,158,567,6337,0,2
+A_407-Proz,A_407,Date/Time Functions and Operators,Prozedural,B,1,2,1,3,0,0,234,791,6337,0,2
+A_407-Proz,A_407,Date/Time Functions and Operators,Prozedural,B,2,2,1,1,0,0,228,793,6337,0,2
+A_407-Proz,A_407,Date/Time Functions and Operators,Prozedural,B,3,2,0,0,0,0,129,535,6337,0,2
+A_407-Proz,A_407,Date/Time Functions and Operators,Prozedural,B,4,2,1,1,0,0,178,700,6337,0,2
+A_407-Proz,A_407,Date/Time Functions and Operators,Prozedural,C,0,0,1,4,0,1,262,932,0,0,
+A_407-Proz,A_407,Date/Time Functions and Operators,Prozedural,C,1,0,1,2,0,1,225,1004,0,0,
+A_407-Proz,A_407,Date/Time Functions and Operators,Prozedural,C,2,0,1,3,0,1,216,778,0,0,
+A_407-Proz,A_407,Date/Time Functions and Operators,Prozedural,C,3,0,1,3,0,1,201,640,0,0,
+A_407-Proz,A_407,Date/Time Functions and Operators,Prozedural,C,4,0,1,4,0,1,257,790,0,0,
+A_407-TS,A_407,Date/Time Functions and Operators,Troubleshooting,A,0,2,1,1,0,0,370,1707,9595,0,2
+A_407-TS,A_407,Date/Time Functions and Operators,Troubleshooting,A,1,2,1,2,0,0,288,1416,9595,0,2
+A_407-TS,A_407,Date/Time Functions and Operators,Troubleshooting,A,2,2,0,0,0,0,287,1305,9595,0,2
+A_407-TS,A_407,Date/Time Functions and Operators,Troubleshooting,A,3,1,1,1,0,0,297,1453,9595,0,2
+A_407-TS,A_407,Date/Time Functions and Operators,Troubleshooting,A,4,2,1,1,0,0,296,1443,9595,0,2
+A_407-TS,A_407,Date/Time Functions and Operators,Troubleshooting,B,0,2,1,1,0,0,377,1335,6110,0,0
+A_407-TS,A_407,Date/Time Functions and Operators,Troubleshooting,B,1,2,0,0,0,0,422,1449,6110,0,0
+A_407-TS,A_407,Date/Time Functions and Operators,Troubleshooting,B,2,0,1,2,0,0,451,1609,6110,0,0
+A_407-TS,A_407,Date/Time Functions and Operators,Troubleshooting,B,3,1,0,0,0,0,345,1182,6110,0,0
+A_407-TS,A_407,Date/Time Functions and Operators,Troubleshooting,B,4,2,0,0,0,0,494,1568,6110,0,0
+A_407-TS,A_407,Date/Time Functions and Operators,Troubleshooting,C,0,2,1,5,0,0,551,1958,0,0,
+A_407-TS,A_407,Date/Time Functions and Operators,Troubleshooting,C,1,2,1,9,0,0,764,2545,0,0,
+A_407-TS,A_407,Date/Time Functions and Operators,Troubleshooting,C,2,2,1,2,0,0,331,1269,0,0,
+A_407-TS,A_407,Date/Time Functions and Operators,Troubleshooting,C,3,2,1,7,0,0,762,3030,0,0,
+A_407-TS,A_407,Date/Time Functions and Operators,Troubleshooting,C,4,2,1,2,0,0,915,3112,0,0,
+A_237-Fakt,A_237,Insert (Description),Fakt,A,0,2,0,0,0,0,166,645,11992,0,2
+A_237-Fakt,A_237,Insert (Description),Fakt,A,1,2,0,0,0,0,128,483,11992,0,2
+A_237-Fakt,A_237,Insert (Description),Fakt,A,2,2,0,0,0,0,146,547,11992,0,2
+A_237-Fakt,A_237,Insert (Description),Fakt,A,3,2,0,0,0,0,107,424,11992,0,2
+A_237-Fakt,A_237,Insert (Description),Fakt,A,4,2,0,0,0,0,187,693,11992,0,2
+A_237-Fakt,A_237,Insert (Description),Fakt,B,0,2,1,1,0,0,242,1127,5454,0,2
+A_237-Fakt,A_237,Insert (Description),Fakt,B,1,2,1,3,0,0,244,1027,5454,0,2
+A_237-Fakt,A_237,Insert (Description),Fakt,B,2,2,0,0,0,0,380,1586,5454,0,2
+A_237-Fakt,A_237,Insert (Description),Fakt,B,3,1,1,3,0,0,308,1313,5454,0,2
+A_237-Fakt,A_237,Insert (Description),Fakt,B,4,2,0,0,0,0,159,668,5454,0,2
+A_237-Fakt,A_237,Insert (Description),Fakt,C,0,2,1,2,0,0,284,1195,0,0,
+A_237-Fakt,A_237,Insert (Description),Fakt,C,1,2,0,0,0,0,197,872,0,0,
+A_237-Fakt,A_237,Insert (Description),Fakt,C,2,2,1,2,0,0,146,586,0,0,
+A_237-Fakt,A_237,Insert (Description),Fakt,C,3,2,0,0,0,0,145,631,0,0,
+A_237-Fakt,A_237,Insert (Description),Fakt,C,4,2,1,1,0,0,151,615,0,0,
+A_237-Proz,A_237,Insert (Description),Prozedural,A,0,2,0,0,0,0,355,1307,10814,0,2
+A_237-Proz,A_237,Insert (Description),Prozedural,A,1,2,0,0,0,0,220,807,10814,0,2
+A_237-Proz,A_237,Insert (Description),Prozedural,A,2,2,0,0,0,0,287,1115,10814,0,2
+A_237-Proz,A_237,Insert (Description),Prozedural,A,3,2,0,0,0,0,234,889,10814,0,2
+A_237-Proz,A_237,Insert (Description),Prozedural,A,4,2,0,0,0,0,234,879,10814,0,2
+A_237-Proz,A_237,Insert (Description),Prozedural,B,0,2,1,2,0,0,367,1350,5999,0,2
+A_237-Proz,A_237,Insert (Description),Prozedural,B,1,2,0,0,0,0,196,708,5999,0,2
+A_237-Proz,A_237,Insert (Description),Prozedural,B,2,2,0,0,0,0,240,907,5999,0,2
+A_237-Proz,A_237,Insert (Description),Prozedural,B,3,2,1,1,0,0,249,925,5999,0,2
+A_237-Proz,A_237,Insert (Description),Prozedural,B,4,2,1,1,0,0,211,798,5999,0,2
+A_237-Proz,A_237,Insert (Description),Prozedural,C,0,2,0,0,0,0,177,637,0,0,
+A_237-Proz,A_237,Insert (Description),Prozedural,C,1,2,1,1,0,0,307,1174,0,0,
+A_237-Proz,A_237,Insert (Description),Prozedural,C,2,2,0,0,0,0,290,1100,0,0,
+A_237-Proz,A_237,Insert (Description),Prozedural,C,3,2,1,1,0,0,397,1503,0,0,
+A_237-Proz,A_237,Insert (Description),Prozedural,C,4,1,1,2,0,0,252,1045,0,0,
+A_237-TS,A_237,Insert (Description),Troubleshooting,A,0,2,1,2,0,0,232,1008,10586,0,2
+A_237-TS,A_237,Insert (Description),Troubleshooting,A,1,2,0,0,0,0,329,1457,10586,0,2
+A_237-TS,A_237,Insert (Description),Troubleshooting,A,2,2,0,0,0,0,406,1712,10586,0,2
+A_237-TS,A_237,Insert (Description),Troubleshooting,A,3,2,0,0,0,0,179,821,10586,0,2
+A_237-TS,A_237,Insert (Description),Troubleshooting,A,4,2,0,0,0,0,143,656,10586,0,2
+A_237-TS,A_237,Insert (Description),Troubleshooting,B,0,2,0,0,0,0,213,967,9018,0,2
+A_237-TS,A_237,Insert (Description),Troubleshooting,B,1,2,0,0,0,0,511,2265,9018,0,2
+A_237-TS,A_237,Insert (Description),Troubleshooting,B,2,2,0,0,0,0,337,1437,9018,0,2
+A_237-TS,A_237,Insert (Description),Troubleshooting,B,3,2,0,0,0,0,388,1626,9018,0,2
+A_237-TS,A_237,Insert (Description),Troubleshooting,B,4,2,0,0,0,0,510,2223,9018,0,2
+A_237-TS,A_237,Insert (Description),Troubleshooting,C,0,2,1,2,0,0,474,1952,0,0,
+A_237-TS,A_237,Insert (Description),Troubleshooting,C,1,2,1,2,0,0,394,1609,0,0,
+A_237-TS,A_237,Insert (Description),Troubleshooting,C,2,2,1,3,0,0,554,2296,0,0,
+A_237-TS,A_237,Insert (Description),Troubleshooting,C,3,2,1,6,0,0,573,2476,0,0,
+A_237-TS,A_237,Insert (Description),Troubleshooting,C,4,2,1,1,0,0,538,2274,0,0,
+A_72-Fakt,A_72,JSON Types,Fakt,A,0,2,0,0,0,0,61,185,8807,0,2
+A_72-Fakt,A_72,JSON Types,Fakt,A,1,2,0,0,0,0,137,454,8807,0,2
+A_72-Fakt,A_72,JSON Types,Fakt,A,2,2,0,0,0,0,103,377,8807,0,2
+A_72-Fakt,A_72,JSON Types,Fakt,A,3,2,0,0,0,0,145,480,8807,0,2
+A_72-Fakt,A_72,JSON Types,Fakt,A,4,2,0,0,0,0,89,314,8807,0,2
+A_72-Fakt,A_72,JSON Types,Fakt,B,0,2,0,0,0,0,168,627,5183,0,0
+A_72-Fakt,A_72,JSON Types,Fakt,B,1,2,1,2,0,0,141,460,5183,0,0
+A_72-Fakt,A_72,JSON Types,Fakt,B,2,2,0,0,0,0,157,549,5183,0,0
+A_72-Fakt,A_72,JSON Types,Fakt,B,3,2,1,1,0,0,163,543,5183,0,0
+A_72-Fakt,A_72,JSON Types,Fakt,B,4,2,0,0,0,0,72,275,5183,0,0
+A_72-Fakt,A_72,JSON Types,Fakt,C,0,2,1,1,0,0,173,532,0,0,
+A_72-Fakt,A_72,JSON Types,Fakt,C,1,2,0,0,0,0,101,330,0,0,
+A_72-Fakt,A_72,JSON Types,Fakt,C,2,2,0,0,0,0,99,266,0,0,
+A_72-Fakt,A_72,JSON Types,Fakt,C,3,2,1,1,0,0,145,490,0,0,
+A_72-Fakt,A_72,JSON Types,Fakt,C,4,2,1,2,0,0,143,423,0,0,
+A_72-Proz,A_72,JSON Types,Prozedural,A,0,2,0,0,0,1,131,489,9792,0,2
+A_72-Proz,A_72,JSON Types,Prozedural,A,1,2,1,1,0,0,92,319,9792,0,2
+A_72-Proz,A_72,JSON Types,Prozedural,A,2,2,0,0,0,1,121,462,9792,0,2
+A_72-Proz,A_72,JSON Types,Prozedural,A,3,2,0,0,0,0,83,318,9792,0,2
+A_72-Proz,A_72,JSON Types,Prozedural,A,4,2,0,0,0,0,84,308,9792,0,2
+A_72-Proz,A_72,JSON Types,Prozedural,B,0,2,1,1,0,0,118,392,7075,0,2
+A_72-Proz,A_72,JSON Types,Prozedural,B,1,2,0,0,0,0,76,280,7075,0,2
+A_72-Proz,A_72,JSON Types,Prozedural,B,2,2,1,1,0,0,193,635,7075,0,2
+A_72-Proz,A_72,JSON Types,Prozedural,B,3,2,0,0,0,0,133,477,7075,0,2
+A_72-Proz,A_72,JSON Types,Prozedural,B,4,2,0,0,0,0,81,294,7075,0,2
+A_72-Proz,A_72,JSON Types,Prozedural,C,0,0,1,4,0,0,226,828,0,0,
+A_72-Proz,A_72,JSON Types,Prozedural,C,1,2,1,3,0,0,200,762,0,0,
+A_72-Proz,A_72,JSON Types,Prozedural,C,2,2,1,4,0,0,240,889,0,0,
+A_72-Proz,A_72,JSON Types,Prozedural,C,3,2,1,3,0,0,185,675,0,0,
+A_72-Proz,A_72,JSON Types,Prozedural,C,4,2,0,0,0,0,179,581,0,0,
+A_72-TS,A_72,JSON Types,Troubleshooting,A,0,2,0,0,0,0,80,392,10269,0,2
+A_72-TS,A_72,JSON Types,Troubleshooting,A,1,1,1,1,0,0,161,593,10269,0,2
+A_72-TS,A_72,JSON Types,Troubleshooting,A,2,2,0,0,0,0,86,408,10269,0,2
+A_72-TS,A_72,JSON Types,Troubleshooting,A,3,2,0,0,0,0,85,416,10269,0,2
+A_72-TS,A_72,JSON Types,Troubleshooting,A,4,2,0,0,0,0,263,1032,10269,0,2
+A_72-TS,A_72,JSON Types,Troubleshooting,B,0,2,0,0,0,0,147,619,4048,0,2
+A_72-TS,A_72,JSON Types,Troubleshooting,B,1,2,0,0,0,0,152,696,4048,0,2
+A_72-TS,A_72,JSON Types,Troubleshooting,B,2,2,0,0,0,0,145,681,4048,0,2
+A_72-TS,A_72,JSON Types,Troubleshooting,B,3,2,0,0,0,0,135,616,4048,0,2
+A_72-TS,A_72,JSON Types,Troubleshooting,B,4,2,0,0,0,0,81,417,4048,0,2
+A_72-TS,A_72,JSON Types,Troubleshooting,C,0,1,1,3,0,0,587,2508,0,0,
+A_72-TS,A_72,JSON Types,Troubleshooting,C,1,2,1,4,0,0,394,1623,0,0,
+A_72-TS,A_72,JSON Types,Troubleshooting,C,2,2,0,0,0,0,394,1677,0,0,
+A_72-TS,A_72,JSON Types,Troubleshooting,C,3,1,1,7,0,0,413,1557,0,0,
+A_72-TS,A_72,JSON Types,Troubleshooting,C,4,2,1,2,0,0,356,1394,0,0,
+A_9-Fakt,A_9,PL/pgSQL -- SQL Procedural Language,Fakt,A,0,2,0,0,0,0,82,327,10745,0,2
+A_9-Fakt,A_9,PL/pgSQL -- SQL Procedural Language,Fakt,A,1,2,0,0,0,0,165,625,10745,0,2
+A_9-Fakt,A_9,PL/pgSQL -- SQL Procedural Language,Fakt,A,2,2,0,0,0,0,101,366,10745,0,2
+A_9-Fakt,A_9,PL/pgSQL -- SQL Procedural Language,Fakt,A,3,2,1,1,0,0,136,480,10745,0,2
+A_9-Fakt,A_9,PL/pgSQL -- SQL Procedural Language,Fakt,A,4,2,0,0,0,0,106,403,10745,0,2
+A_9-Fakt,A_9,PL/pgSQL -- SQL Procedural Language,Fakt,B,0,2,0,0,0,0,97,329,6292,0,2
+A_9-Fakt,A_9,PL/pgSQL -- SQL Procedural Language,Fakt,B,1,2,0,0,0,0,128,532,6292,0,2
+A_9-Fakt,A_9,PL/pgSQL -- SQL Procedural Language,Fakt,B,2,2,0,0,0,0,114,393,6292,0,2
+A_9-Fakt,A_9,PL/pgSQL -- SQL Procedural Language,Fakt,B,3,2,0,0,0,0,130,444,6292,0,2
+A_9-Fakt,A_9,PL/pgSQL -- SQL Procedural Language,Fakt,B,4,2,0,0,0,0,105,409,6292,0,2
+A_9-Fakt,A_9,PL/pgSQL -- SQL Procedural Language,Fakt,C,0,2,1,1,0,0,202,723,0,0,
+A_9-Fakt,A_9,PL/pgSQL -- SQL Procedural Language,Fakt,C,1,2,0,0,0,0,119,400,0,0,
+A_9-Fakt,A_9,PL/pgSQL -- SQL Procedural Language,Fakt,C,2,2,1,1,0,0,137,495,0,0,
+A_9-Fakt,A_9,PL/pgSQL -- SQL Procedural Language,Fakt,C,3,2,1,1,0,0,102,389,0,0,
+A_9-Fakt,A_9,PL/pgSQL -- SQL Procedural Language,Fakt,C,4,2,1,1,0,0,121,429,0,0,
+A_9-Proz,A_9,PL/pgSQL -- SQL Procedural Language,Prozedural,A,0,1,1,1,0,0,191,745,8582,0,1
+A_9-Proz,A_9,PL/pgSQL -- SQL Procedural Language,Prozedural,A,1,1,0,0,0,0,178,668,8582,0,1
+A_9-Proz,A_9,PL/pgSQL -- SQL Procedural Language,Prozedural,A,2,1,0,0,0,0,157,590,8582,0,1
+A_9-Proz,A_9,PL/pgSQL -- SQL Procedural Language,Prozedural,A,3,1,0,0,0,0,120,470,8582,0,1
+A_9-Proz,A_9,PL/pgSQL -- SQL Procedural Language,Prozedural,A,4,1,1,1,0,0,192,751,8582,0,1
+A_9-Proz,A_9,PL/pgSQL -- SQL Procedural Language,Prozedural,B,0,1,1,4,0,0,344,1367,8964,0,2
+A_9-Proz,A_9,PL/pgSQL -- SQL Procedural Language,Prozedural,B,1,2,0,0,0,0,186,739,8964,0,2
+A_9-Proz,A_9,PL/pgSQL -- SQL Procedural Language,Prozedural,B,2,2,0,0,0,0,173,670,8964,0,2
+A_9-Proz,A_9,PL/pgSQL -- SQL Procedural Language,Prozedural,B,3,1,1,2,0,0,229,876,8964,0,2
+A_9-Proz,A_9,PL/pgSQL -- SQL Procedural Language,Prozedural,B,4,2,0,0,0,0,160,610,8964,0,2
+A_9-Proz,A_9,PL/pgSQL -- SQL Procedural Language,Prozedural,C,0,2,1,2,0,0,538,2229,0,0,
+A_9-Proz,A_9,PL/pgSQL -- SQL Procedural Language,Prozedural,C,1,0,1,4,0,0,478,1858,0,0,
+A_9-Proz,A_9,PL/pgSQL -- SQL Procedural Language,Prozedural,C,2,0,1,5,0,1,235,906,0,0,
+A_9-Proz,A_9,PL/pgSQL -- SQL Procedural Language,Prozedural,C,3,2,1,1,0,0,352,1452,0,0,
+A_9-Proz,A_9,PL/pgSQL -- SQL Procedural Language,Prozedural,C,4,2,1,2,0,0,244,990,0,0,
+A_9-TS,A_9,PL/pgSQL -- SQL Procedural Language,Troubleshooting,A,0,2,1,1,0,1,205,845,11190,0,2
+A_9-TS,A_9,PL/pgSQL -- SQL Procedural Language,Troubleshooting,A,1,2,0,0,0,0,209,957,11190,0,2
+A_9-TS,A_9,PL/pgSQL -- SQL Procedural Language,Troubleshooting,A,2,2,0,0,0,0,272,1167,11190,0,2
+A_9-TS,A_9,PL/pgSQL -- SQL Procedural Language,Troubleshooting,A,3,2,0,0,0,0,153,707,11190,0,2
+A_9-TS,A_9,PL/pgSQL -- SQL Procedural Language,Troubleshooting,A,4,2,1,1,0,0,385,1599,11190,0,2
+A_9-TS,A_9,PL/pgSQL -- SQL Procedural Language,Troubleshooting,B,0,2,0,0,0,0,159,605,7305,0,2
+A_9-TS,A_9,PL/pgSQL -- SQL Procedural Language,Troubleshooting,B,1,2,0,0,0,0,177,653,7305,0,2
+A_9-TS,A_9,PL/pgSQL -- SQL Procedural Language,Troubleshooting,B,2,2,1,1,0,1,318,1272,7305,0,2
+A_9-TS,A_9,PL/pgSQL -- SQL Procedural Language,Troubleshooting,B,3,2,0,0,0,0,407,1650,7305,0,2
+A_9-TS,A_9,PL/pgSQL -- SQL Procedural Language,Troubleshooting,B,4,2,1,2,0,0,293,1184,7305,0,2
+A_9-TS,A_9,PL/pgSQL -- SQL Procedural Language,Troubleshooting,C,0,0,1,10,0,0,745,3100,0,0,
+A_9-TS,A_9,PL/pgSQL -- SQL Procedural Language,Troubleshooting,C,1,2,1,5,0,0,621,2425,0,0,
+A_9-TS,A_9,PL/pgSQL -- SQL Procedural Language,Troubleshooting,C,2,0,1,11,0,0,1024,4265,0,1,
+A_9-TS,A_9,PL/pgSQL -- SQL Procedural Language,Troubleshooting,C,3,2,1,8,0,0,764,3089,0,0,
+A_9-TS,A_9,PL/pgSQL -- SQL Procedural Language,Troubleshooting,C,4,0,1,9,0,0,787,3430,0,0,
+A_93-Fakt,A_93,Server Setup and Operation,Fakt,A,0,2,0,0,0,0,54,276,11975,0,2
+A_93-Fakt,A_93,Server Setup and Operation,Fakt,A,1,2,0,0,0,0,51,273,11975,0,2
+A_93-Fakt,A_93,Server Setup and Operation,Fakt,A,2,2,0,0,0,0,22,122,11975,0,2
+A_93-Fakt,A_93,Server Setup and Operation,Fakt,A,3,2,0,0,0,0,37,175,11975,0,2
+A_93-Fakt,A_93,Server Setup and Operation,Fakt,A,4,2,0,0,0,0,54,285,11975,0,2
+A_93-Fakt,A_93,Server Setup and Operation,Fakt,B,0,2,0,0,0,0,54,245,4688,0,2
+A_93-Fakt,A_93,Server Setup and Operation,Fakt,B,1,2,0,0,0,0,50,223,4688,0,2
+A_93-Fakt,A_93,Server Setup and Operation,Fakt,B,2,2,0,0,0,0,58,260,4688,0,2
+A_93-Fakt,A_93,Server Setup and Operation,Fakt,B,3,2,0,0,0,0,52,226,4688,0,2
+A_93-Fakt,A_93,Server Setup and Operation,Fakt,B,4,2,0,0,0,0,50,220,4688,0,2
+A_93-Fakt,A_93,Server Setup and Operation,Fakt,C,0,2,1,2,0,0,65,322,0,0,
+A_93-Fakt,A_93,Server Setup and Operation,Fakt,C,1,2,1,3,0,0,89,414,0,0,
+A_93-Fakt,A_93,Server Setup and Operation,Fakt,C,2,2,0,0,0,0,62,307,0,0,
+A_93-Fakt,A_93,Server Setup and Operation,Fakt,C,3,2,0,0,0,0,63,273,0,0,
+A_93-Fakt,A_93,Server Setup and Operation,Fakt,C,4,2,1,2,0,0,91,426,0,0,
+A_93-Proz,A_93,Server Setup and Operation,Prozedural,A,0,1,0,0,0,0,152,699,12666,0,1
+A_93-Proz,A_93,Server Setup and Operation,Prozedural,A,1,1,0,0,0,0,215,871,12666,0,1
+A_93-Proz,A_93,Server Setup and Operation,Prozedural,A,2,1,0,0,0,1,275,1124,12666,0,1
+A_93-Proz,A_93,Server Setup and Operation,Prozedural,A,3,2,0,0,0,1,357,1516,12666,0,1
+A_93-Proz,A_93,Server Setup and Operation,Prozedural,A,4,1,1,1,0,0,218,901,12666,0,1
+A_93-Proz,A_93,Server Setup and Operation,Prozedural,B,0,2,1,3,0,1,339,1373,6104,0,2
+A_93-Proz,A_93,Server Setup and Operation,Prozedural,B,1,2,1,1,0,0,633,2272,6104,0,2
+A_93-Proz,A_93,Server Setup and Operation,Prozedural,B,2,2,0,0,0,1,297,1100,6104,0,2
+A_93-Proz,A_93,Server Setup and Operation,Prozedural,B,3,2,0,0,0,0,203,855,6104,0,2
+A_93-Proz,A_93,Server Setup and Operation,Prozedural,B,4,2,1,1,0,0,386,1543,6104,0,2
+A_93-Proz,A_93,Server Setup and Operation,Prozedural,C,0,2,1,2,0,0,476,1743,0,0,
+A_93-Proz,A_93,Server Setup and Operation,Prozedural,C,1,1,1,2,0,0,546,1981,0,0,
+A_93-Proz,A_93,Server Setup and Operation,Prozedural,C,2,1,1,1,0,0,722,2612,0,0,
+A_93-Proz,A_93,Server Setup and Operation,Prozedural,C,3,1,1,2,0,0,558,2098,0,0,
+A_93-Proz,A_93,Server Setup and Operation,Prozedural,C,4,1,1,3,0,0,660,2490,0,0,
+A_93-TS,A_93,Server Setup and Operation,Troubleshooting,A,0,1,1,1,0,0,171,778,10989,0,1
+A_93-TS,A_93,Server Setup and Operation,Troubleshooting,A,1,1,1,2,0,0,147,728,10989,0,1
+A_93-TS,A_93,Server Setup and Operation,Troubleshooting,A,2,1,0,0,0,0,126,599,10989,0,1
+A_93-TS,A_93,Server Setup and Operation,Troubleshooting,A,3,1,0,0,0,0,261,1156,10989,0,1
+A_93-TS,A_93,Server Setup and Operation,Troubleshooting,A,4,1,0,0,0,0,95,456,10989,0,1
+A_93-TS,A_93,Server Setup and Operation,Troubleshooting,B,0,1,1,2,0,0,143,680,9720,0,2
+A_93-TS,A_93,Server Setup and Operation,Troubleshooting,B,1,1,1,1,0,0,251,1122,9720,0,2
+A_93-TS,A_93,Server Setup and Operation,Troubleshooting,B,2,1,0,0,0,0,252,1073,9720,0,2
+A_93-TS,A_93,Server Setup and Operation,Troubleshooting,B,3,1,1,1,0,0,109,501,9720,0,2
+A_93-TS,A_93,Server Setup and Operation,Troubleshooting,B,4,1,0,0,0,0,218,928,9720,0,2
+A_93-TS,A_93,Server Setup and Operation,Troubleshooting,C,0,1,1,4,0,0,321,1385,0,0,
+A_93-TS,A_93,Server Setup and Operation,Troubleshooting,C,1,1,1,3,0,0,342,1420,0,0,
+A_93-TS,A_93,Server Setup and Operation,Troubleshooting,C,2,1,1,4,0,0,299,1169,0,0,
+A_93-TS,A_93,Server Setup and Operation,Troubleshooting,C,3,1,1,2,0,0,315,1302,0,0,
+A_93-TS,A_93,Server Setup and Operation,Troubleshooting,C,4,0,1,3,0,0,480,1896,0,0,
+A_342-Fakt,A_342,Copy (Description),Fakt,A,0,2,0,0,0,0,33,135,9047,0,2
+A_342-Fakt,A_342,Copy (Description),Fakt,A,1,2,0,0,0,0,111,471,9047,0,2
+A_342-Fakt,A_342,Copy (Description),Fakt,A,2,2,0,0,0,0,33,135,9047,0,2
+A_342-Fakt,A_342,Copy (Description),Fakt,A,3,2,0,0,0,0,103,418,9047,0,2
+A_342-Fakt,A_342,Copy (Description),Fakt,A,4,2,0,0,0,0,33,137,9047,0,2
+A_342-Fakt,A_342,Copy (Description),Fakt,B,0,2,0,0,0,0,33,137,5782,0,2
+A_342-Fakt,A_342,Copy (Description),Fakt,B,1,2,0,0,0,0,22,90,5782,0,2
+A_342-Fakt,A_342,Copy (Description),Fakt,B,2,2,0,0,0,0,22,90,5782,0,2
+A_342-Fakt,A_342,Copy (Description),Fakt,B,3,2,0,0,0,0,77,298,5782,0,2
+A_342-Fakt,A_342,Copy (Description),Fakt,B,4,2,0,0,0,0,22,90,5782,0,2
+A_342-Fakt,A_342,Copy (Description),Fakt,C,0,2,0,0,0,0,76,304,0,0,
+A_342-Fakt,A_342,Copy (Description),Fakt,C,1,0,1,5,0,0,1024,3951,0,1,
+A_342-Fakt,A_342,Copy (Description),Fakt,C,2,0,1,2,0,0,99,406,0,0,
+A_342-Fakt,A_342,Copy (Description),Fakt,C,3,2,0,0,0,0,145,552,0,0,
+A_342-Fakt,A_342,Copy (Description),Fakt,C,4,2,1,1,0,0,138,563,0,0,
+A_342-Proz,A_342,Copy (Description),Prozedural,A,0,2,0,0,0,0,234,932,10714,0,2
+A_342-Proz,A_342,Copy (Description),Prozedural,A,1,2,0,0,0,0,226,981,10714,0,2
+A_342-Proz,A_342,Copy (Description),Prozedural,A,2,2,0,0,0,0,194,769,10714,0,2
+A_342-Proz,A_342,Copy (Description),Prozedural,A,3,2,0,0,0,0,190,784,10714,0,2
+A_342-Proz,A_342,Copy (Description),Prozedural,A,4,2,1,1,0,0,242,956,10714,0,2
+A_342-Proz,A_342,Copy (Description),Prozedural,B,0,2,0,0,0,0,236,1006,5216,0,2
+A_342-Proz,A_342,Copy (Description),Prozedural,B,1,2,1,1,0,0,151,637,5216,0,2
+A_342-Proz,A_342,Copy (Description),Prozedural,B,2,2,1,1,0,0,142,625,5216,0,2
+A_342-Proz,A_342,Copy (Description),Prozedural,B,3,2,0,0,0,0,230,934,5216,0,2
+A_342-Proz,A_342,Copy (Description),Prozedural,B,4,2,1,1,0,0,199,808,5216,0,2
+A_342-Proz,A_342,Copy (Description),Prozedural,C,0,2,1,1,0,0,238,939,0,0,
+A_342-Proz,A_342,Copy (Description),Prozedural,C,1,0,1,1,0,0,147,584,0,0,
+A_342-Proz,A_342,Copy (Description),Prozedural,C,2,1,1,5,0,1,876,3713,0,0,
+A_342-Proz,A_342,Copy (Description),Prozedural,C,3,2,1,1,0,0,173,713,0,0,
+A_342-Proz,A_342,Copy (Description),Prozedural,C,4,0,1,3,0,0,208,877,0,0,
+A_342-TS,A_342,Copy (Description),Troubleshooting,A,0,0,1,1,0,0,154,698,9416,0,0
+A_342-TS,A_342,Copy (Description),Troubleshooting,A,1,0,0,0,1,0,84,465,9416,0,0
+A_342-TS,A_342,Copy (Description),Troubleshooting,A,2,0,0,0,1,0,69,373,9416,0,0
+A_342-TS,A_342,Copy (Description),Troubleshooting,A,3,0,1,1,0,0,194,840,9416,0,0
+A_342-TS,A_342,Copy (Description),Troubleshooting,A,4,0,0,0,0,0,69,373,9416,0,0
+A_342-TS,A_342,Copy (Description),Troubleshooting,B,0,2,1,1,0,0,183,860,8104,0,2
+A_342-TS,A_342,Copy (Description),Troubleshooting,B,1,2,1,2,0,0,267,1190,8104,0,2
+A_342-TS,A_342,Copy (Description),Troubleshooting,B,2,2,1,2,0,0,301,1392,8104,0,2
+A_342-TS,A_342,Copy (Description),Troubleshooting,B,3,2,0,0,0,0,188,870,8104,0,2
+A_342-TS,A_342,Copy (Description),Troubleshooting,B,4,2,0,0,0,0,145,674,8104,0,2
+A_342-TS,A_342,Copy (Description),Troubleshooting,C,0,2,1,2,0,1,615,2721,0,0,
+A_342-TS,A_342,Copy (Description),Troubleshooting,C,1,0,1,5,0,0,255,1220,0,0,
+A_342-TS,A_342,Copy (Description),Troubleshooting,C,2,0,1,4,0,0,438,1818,0,0,
+A_342-TS,A_342,Copy (Description),Troubleshooting,C,3,2,1,2,0,0,290,1284,0,0,
+A_342-TS,A_342,Copy (Description),Troubleshooting,C,4,2,1,3,0,1,616,2591,0,0,
+A_157-Fakt,A_157,libpq -- C Library,Fakt,A,0,2,0,0,0,0,27,130,12102,0,2
+A_157-Fakt,A_157,libpq -- C Library,Fakt,A,1,2,0,0,0,0,27,130,12102,0,2
+A_157-Fakt,A_157,libpq -- C Library,Fakt,A,2,2,0,0,0,0,27,130,12102,0,2
+A_157-Fakt,A_157,libpq -- C Library,Fakt,A,3,2,0,0,0,0,57,293,12102,0,2
+A_157-Fakt,A_157,libpq -- C Library,Fakt,A,4,2,0,0,0,0,138,589,12102,0,2
+A_157-Fakt,A_157,libpq -- C Library,Fakt,B,0,0,0,0,1,0,162,668,6045,0,0
+A_157-Fakt,A_157,libpq -- C Library,Fakt,B,1,0,0,0,1,0,156,587,6045,0,0
+A_157-Fakt,A_157,libpq -- C Library,Fakt,B,2,0,0,0,1,0,87,438,6045,0,0
+A_157-Fakt,A_157,libpq -- C Library,Fakt,B,3,0,0,0,1,0,107,512,6045,0,0
+A_157-Fakt,A_157,libpq -- C Library,Fakt,B,4,0,0,0,1,0,161,650,6045,0,0
+A_157-Fakt,A_157,libpq -- C Library,Fakt,C,0,0,1,3,0,0,156,594,0,0,
+A_157-Fakt,A_157,libpq -- C Library,Fakt,C,1,2,1,2,0,0,113,423,0,0,
+A_157-Fakt,A_157,libpq -- C Library,Fakt,C,2,0,1,4,0,0,263,990,0,0,
+A_157-Fakt,A_157,libpq -- C Library,Fakt,C,3,2,1,1,0,0,130,491,0,0,
+A_157-Fakt,A_157,libpq -- C Library,Fakt,C,4,0,1,3,0,0,118,475,0,0,
+A_157-Proz,A_157,libpq -- C Library,Prozedural,A,0,2,0,0,0,0,296,1062,12132,0,2
+A_157-Proz,A_157,libpq -- C Library,Prozedural,A,1,2,0,0,0,0,157,527,12132,0,2
+A_157-Proz,A_157,libpq -- C Library,Prozedural,A,2,2,0,0,0,0,187,674,12132,0,2
+A_157-Proz,A_157,libpq -- C Library,Prozedural,A,3,2,0,0,0,0,237,848,12132,0,2
+A_157-Proz,A_157,libpq -- C Library,Prozedural,A,4,2,0,0,0,0,167,795,12132,0,2
+A_157-Proz,A_157,libpq -- C Library,Prozedural,B,0,2,0,0,0,0,160,718,6518,0,2
+A_157-Proz,A_157,libpq -- C Library,Prozedural,B,1,2,0,0,0,0,223,863,6518,0,2
+A_157-Proz,A_157,libpq -- C Library,Prozedural,B,2,2,0,0,0,0,202,922,6518,0,2
+A_157-Proz,A_157,libpq -- C Library,Prozedural,B,3,2,0,0,0,0,193,847,6518,0,2
+A_157-Proz,A_157,libpq -- C Library,Prozedural,B,4,2,0,0,0,0,305,1012,6518,0,2
+A_157-Proz,A_157,libpq -- C Library,Prozedural,C,0,2,1,1,0,0,366,1372,0,0,
+A_157-Proz,A_157,libpq -- C Library,Prozedural,C,1,1,1,4,0,0,314,1018,0,0,
+A_157-Proz,A_157,libpq -- C Library,Prozedural,C,2,1,1,2,0,0,330,1121,0,0,
+A_157-Proz,A_157,libpq -- C Library,Prozedural,C,3,1,1,1,0,0,140,665,0,0,
+A_157-Proz,A_157,libpq -- C Library,Prozedural,C,4,1,1,5,0,0,367,1425,0,0,
+A_157-TS,A_157,libpq -- C Library,Troubleshooting,A,0,2,1,3,0,0,282,1204,12406,0,2
+A_157-TS,A_157,libpq -- C Library,Troubleshooting,A,1,2,1,1,0,0,204,873,12406,0,2
+A_157-TS,A_157,libpq -- C Library,Troubleshooting,A,2,2,1,1,0,0,320,1460,12406,0,2
+A_157-TS,A_157,libpq -- C Library,Troubleshooting,A,3,2,1,3,0,0,360,1504,12406,0,2
+A_157-TS,A_157,libpq -- C Library,Troubleshooting,A,4,2,1,1,0,0,210,835,12406,0,2
+A_157-TS,A_157,libpq -- C Library,Troubleshooting,B,0,2,1,1,0,0,499,2154,7319,0,2
+A_157-TS,A_157,libpq -- C Library,Troubleshooting,B,1,2,0,0,0,0,306,1337,7319,0,2
+A_157-TS,A_157,libpq -- C Library,Troubleshooting,B,2,2,0,0,0,0,390,1789,7319,0,2
+A_157-TS,A_157,libpq -- C Library,Troubleshooting,B,3,2,0,0,0,0,296,1288,7319,0,2
+A_157-TS,A_157,libpq -- C Library,Troubleshooting,B,4,2,0,0,0,0,277,1177,7319,0,2
+A_157-TS,A_157,libpq -- C Library,Troubleshooting,C,0,2,1,1,0,0,275,1339,0,0,
+A_157-TS,A_157,libpq -- C Library,Troubleshooting,C,1,1,1,4,0,1,306,1343,0,0,
+A_157-TS,A_157,libpq -- C Library,Troubleshooting,C,2,2,0,0,0,0,339,1507,0,0,
+A_157-TS,A_157,libpq -- C Library,Troubleshooting,C,3,1,1,2,0,0,165,751,0,0,
+A_157-TS,A_157,libpq -- C Library,Troubleshooting,C,4,2,1,2,0,0,328,1451,0,0,
+A_148-Fakt,A_148,Queries,Fakt,A,0,2,0,0,0,0,154,660,10952,0,2
+A_148-Fakt,A_148,Queries,Fakt,A,1,2,0,0,0,0,49,162,10952,0,2
+A_148-Fakt,A_148,Queries,Fakt,A,2,2,0,0,0,0,67,225,10952,0,2
+A_148-Fakt,A_148,Queries,Fakt,A,3,2,0,0,0,0,99,378,10952,0,2
+A_148-Fakt,A_148,Queries,Fakt,A,4,2,1,1,0,0,54,185,10952,0,2
+A_148-Fakt,A_148,Queries,Fakt,B,0,0,0,0,1,0,79,368,5298,0,0
+A_148-Fakt,A_148,Queries,Fakt,B,1,0,0,0,1,0,43,214,5298,0,0
+A_148-Fakt,A_148,Queries,Fakt,B,2,0,0,0,1,0,28,142,5298,0,0
+A_148-Fakt,A_148,Queries,Fakt,B,3,0,0,0,1,0,42,211,5298,0,0
+A_148-Fakt,A_148,Queries,Fakt,B,4,0,0,0,1,0,42,211,5298,0,0
+A_148-Fakt,A_148,Queries,Fakt,C,0,2,0,0,0,0,100,384,0,0,
+A_148-Fakt,A_148,Queries,Fakt,C,1,2,0,0,0,0,101,397,0,0,
+A_148-Fakt,A_148,Queries,Fakt,C,2,2,0,0,0,0,88,349,0,0,
+A_148-Fakt,A_148,Queries,Fakt,C,3,1,1,1,0,0,101,381,0,0,
+A_148-Fakt,A_148,Queries,Fakt,C,4,2,1,3,0,1,263,1034,0,0,
+A_148-Proz,A_148,Queries,Prozedural,A,0,1,1,1,0,0,131,485,11870,0,2
+A_148-Proz,A_148,Queries,Prozedural,A,1,1,1,1,0,0,123,458,11870,0,2
+A_148-Proz,A_148,Queries,Prozedural,A,2,2,0,0,0,0,143,544,11870,0,2
+A_148-Proz,A_148,Queries,Prozedural,A,3,2,0,0,0,0,229,897,11870,0,2
+A_148-Proz,A_148,Queries,Prozedural,A,4,2,0,0,0,0,139,530,11870,0,2
+A_148-Proz,A_148,Queries,Prozedural,B,0,2,0,0,0,0,220,850,8093,0,2
+A_148-Proz,A_148,Queries,Prozedural,B,1,2,0,0,0,0,209,793,8093,0,2
+A_148-Proz,A_148,Queries,Prozedural,B,2,2,0,0,0,0,119,484,8093,0,2
+A_148-Proz,A_148,Queries,Prozedural,B,3,2,0,0,0,0,167,602,8093,0,2
+A_148-Proz,A_148,Queries,Prozedural,B,4,2,0,0,0,0,234,910,8093,0,2
+A_148-Proz,A_148,Queries,Prozedural,C,0,2,1,1,0,0,166,639,0,0,
+A_148-Proz,A_148,Queries,Prozedural,C,1,2,1,1,0,0,171,651,0,0,
+A_148-Proz,A_148,Queries,Prozedural,C,2,2,1,1,0,0,199,732,0,0,
+A_148-Proz,A_148,Queries,Prozedural,C,3,2,1,1,0,1,208,738,0,0,
+A_148-Proz,A_148,Queries,Prozedural,C,4,2,0,0,0,0,177,681,0,0,
+A_148-TS,A_148,Queries,Troubleshooting,A,0,1,1,1,0,0,197,838,10644,0,2
+A_148-TS,A_148,Queries,Troubleshooting,A,1,0,0,0,1,0,79,380,10644,0,2
+A_148-TS,A_148,Queries,Troubleshooting,A,2,0,0,0,1,0,84,398,10644,0,2
+A_148-TS,A_148,Queries,Troubleshooting,A,3,0,0,0,1,0,87,402,10644,0,2
+A_148-TS,A_148,Queries,Troubleshooting,A,4,0,0,0,1,0,109,523,10644,0,2
+A_148-TS,A_148,Queries,Troubleshooting,B,0,2,1,1,0,0,112,493,7422,0,2
+A_148-TS,A_148,Queries,Troubleshooting,B,1,2,1,2,0,0,264,1050,7422,0,2
+A_148-TS,A_148,Queries,Troubleshooting,B,2,2,0,0,0,0,128,567,7422,0,2
+A_148-TS,A_148,Queries,Troubleshooting,B,3,2,1,1,0,0,170,679,7422,0,2
+A_148-TS,A_148,Queries,Troubleshooting,B,4,2,1,1,0,0,252,962,7422,0,2
+A_148-TS,A_148,Queries,Troubleshooting,C,0,0,1,4,0,0,454,1790,0,0,
+A_148-TS,A_148,Queries,Troubleshooting,C,1,0,1,4,0,0,523,2028,0,0,
+A_148-TS,A_148,Queries,Troubleshooting,C,2,2,1,7,0,0,623,2503,0,0,
+A_148-TS,A_148,Queries,Troubleshooting,C,3,1,1,1,0,0,532,2173,0,0,
+A_148-TS,A_148,Queries,Troubleshooting,C,4,2,1,4,0,0,398,1606,0,0,
+A_131-Fakt,A_131,Concurrency Control,Fakt,A,0,2,0,0,0,0,17,60,13338,0,2
+A_131-Fakt,A_131,Concurrency Control,Fakt,A,1,2,0,0,0,0,32,142,13338,0,2
+A_131-Fakt,A_131,Concurrency Control,Fakt,A,2,2,0,0,0,0,18,73,13338,0,2
+A_131-Fakt,A_131,Concurrency Control,Fakt,A,3,2,0,0,0,0,18,73,13338,0,2
+A_131-Fakt,A_131,Concurrency Control,Fakt,A,4,2,0,0,0,0,22,90,13338,0,2
+A_131-Fakt,A_131,Concurrency Control,Fakt,B,0,2,0,0,0,0,16,72,10284,0,2
+A_131-Fakt,A_131,Concurrency Control,Fakt,B,1,2,0,0,0,0,16,70,10284,0,2
+A_131-Fakt,A_131,Concurrency Control,Fakt,B,2,2,0,0,0,0,16,70,10284,0,2
+A_131-Fakt,A_131,Concurrency Control,Fakt,B,3,2,0,0,0,0,16,66,10284,0,2
+A_131-Fakt,A_131,Concurrency Control,Fakt,B,4,2,0,0,0,0,13,64,10284,0,2
+A_131-Fakt,A_131,Concurrency Control,Fakt,C,0,2,1,2,0,0,165,644,0,0,
+A_131-Fakt,A_131,Concurrency Control,Fakt,C,1,2,1,1,0,0,95,407,0,0,
+A_131-Fakt,A_131,Concurrency Control,Fakt,C,2,2,1,1,0,0,120,525,0,0,
+A_131-Fakt,A_131,Concurrency Control,Fakt,C,3,2,1,1,0,0,78,334,0,0,
+A_131-Fakt,A_131,Concurrency Control,Fakt,C,4,2,1,1,0,0,114,462,0,0,
+A_131-Proz,A_131,Concurrency Control,Prozedural,A,0,2,0,0,0,0,220,908,12143,0,2
+A_131-Proz,A_131,Concurrency Control,Prozedural,A,1,1,1,1,0,0,185,746,12143,0,2
+A_131-Proz,A_131,Concurrency Control,Prozedural,A,2,1,0,0,0,0,118,508,12143,0,2
+A_131-Proz,A_131,Concurrency Control,Prozedural,A,3,1,0,0,0,0,187,774,12143,0,2
+A_131-Proz,A_131,Concurrency Control,Prozedural,A,4,2,1,1,0,0,379,1557,12143,0,2
+A_131-Proz,A_131,Concurrency Control,Prozedural,B,0,2,0,0,0,0,210,950,5865,0,2
+A_131-Proz,A_131,Concurrency Control,Prozedural,B,1,2,0,0,0,0,325,1528,5865,0,2
+A_131-Proz,A_131,Concurrency Control,Prozedural,B,2,2,1,2,0,0,308,1370,5865,0,2
+A_131-Proz,A_131,Concurrency Control,Prozedural,B,3,2,1,1,0,0,206,923,5865,0,2
+A_131-Proz,A_131,Concurrency Control,Prozedural,B,4,2,1,1,0,0,273,1203,5865,0,2
+A_131-Proz,A_131,Concurrency Control,Prozedural,C,0,0,1,6,0,1,484,2152,0,0,
+A_131-Proz,A_131,Concurrency Control,Prozedural,C,1,0,1,4,0,1,243,981,0,0,
+A_131-Proz,A_131,Concurrency Control,Prozedural,C,2,0,1,8,0,1,484,2067,0,0,
+A_131-Proz,A_131,Concurrency Control,Prozedural,C,3,0,1,4,0,1,265,1108,0,0,
+A_131-Proz,A_131,Concurrency Control,Prozedural,C,4,0,1,2,0,0,228,915,0,0,
+A_131-TS,A_131,Concurrency Control,Troubleshooting,A,0,1,1,4,0,0,248,1293,13557,0,2
+A_131-TS,A_131,Concurrency Control,Troubleshooting,A,1,2,0,0,0,0,215,1150,13557,0,2
+A_131-TS,A_131,Concurrency Control,Troubleshooting,A,2,2,0,0,0,0,245,1151,13557,0,2
+A_131-TS,A_131,Concurrency Control,Troubleshooting,A,3,2,0,0,0,0,264,1403,13557,0,2
+A_131-TS,A_131,Concurrency Control,Troubleshooting,A,4,2,0,0,0,0,196,1068,13557,0,2
+A_131-TS,A_131,Concurrency Control,Troubleshooting,B,0,1,0,0,0,0,247,1317,5877,0,2
+A_131-TS,A_131,Concurrency Control,Troubleshooting,B,1,1,1,1,0,0,252,1254,5877,0,2
+A_131-TS,A_131,Concurrency Control,Troubleshooting,B,2,0,1,1,0,0,136,704,5877,0,2
+A_131-TS,A_131,Concurrency Control,Troubleshooting,B,3,1,1,1,0,0,215,1090,5877,0,2
+A_131-TS,A_131,Concurrency Control,Troubleshooting,B,4,1,0,0,0,0,138,730,5877,0,2
+A_131-TS,A_131,Concurrency Control,Troubleshooting,C,0,1,1,3,0,0,581,2494,0,0,
+A_131-TS,A_131,Concurrency Control,Troubleshooting,C,1,0,1,3,0,0,921,3702,0,0,
+A_131-TS,A_131,Concurrency Control,Troubleshooting,C,2,0,1,3,0,0,332,1481,0,0,
+A_131-TS,A_131,Concurrency Control,Troubleshooting,C,3,1,1,2,0,0,558,2450,0,0,
+A_131-TS,A_131,Concurrency Control,Troubleshooting,C,4,1,1,3,0,0,1024,3980,0,1,
+A_47-Fakt,A_47,Data Types,Fakt,A,0,2,0,0,0,0,86,396,11704,0,2
+A_47-Fakt,A_47,Data Types,Fakt,A,1,2,0,0,0,0,82,389,11704,0,2
+A_47-Fakt,A_47,Data Types,Fakt,A,2,2,0,0,0,0,102,478,11704,0,2
+A_47-Fakt,A_47,Data Types,Fakt,A,3,2,0,0,0,0,132,585,11704,0,2
+A_47-Fakt,A_47,Data Types,Fakt,A,4,2,0,0,0,0,157,715,11704,0,2
+A_47-Fakt,A_47,Data Types,Fakt,B,0,1,1,2,0,0,100,441,6816,0,2
+A_47-Fakt,A_47,Data Types,Fakt,B,1,2,0,0,0,0,261,1236,6816,0,2
+A_47-Fakt,A_47,Data Types,Fakt,B,2,0,1,3,0,0,121,493,6816,0,2
+A_47-Fakt,A_47,Data Types,Fakt,B,3,1,1,3,0,0,206,826,6816,0,2
+A_47-Fakt,A_47,Data Types,Fakt,B,4,1,1,1,0,0,210,948,6816,0,2
+A_47-Fakt,A_47,Data Types,Fakt,C,0,0,1,4,0,0,118,397,0,0,
+A_47-Fakt,A_47,Data Types,Fakt,C,1,0,1,5,0,0,144,465,0,0,
+A_47-Fakt,A_47,Data Types,Fakt,C,2,0,1,3,0,0,98,355,0,0,
+A_47-Fakt,A_47,Data Types,Fakt,C,3,0,1,3,0,0,105,393,0,0,
+A_47-Fakt,A_47,Data Types,Fakt,C,4,0,1,3,0,0,103,368,0,0,
+A_47-Proz,A_47,Data Types,Prozedural,A,0,2,0,0,0,0,132,497,12140,0,2
+A_47-Proz,A_47,Data Types,Prozedural,A,1,2,0,0,0,0,111,400,12140,0,2
+A_47-Proz,A_47,Data Types,Prozedural,A,2,2,0,0,0,0,101,422,12140,0,2
+A_47-Proz,A_47,Data Types,Prozedural,A,3,2,1,1,0,1,128,525,12140,0,2
+A_47-Proz,A_47,Data Types,Prozedural,A,4,2,0,0,0,0,157,680,12140,0,2
+A_47-Proz,A_47,Data Types,Prozedural,B,0,2,1,1,0,0,186,785,5306,0,2
+A_47-Proz,A_47,Data Types,Prozedural,B,1,2,1,1,0,0,280,1097,5306,0,2
+A_47-Proz,A_47,Data Types,Prozedural,B,2,2,0,0,0,0,273,1140,5306,0,2
+A_47-Proz,A_47,Data Types,Prozedural,B,3,2,0,0,0,0,240,1019,5306,0,2
+A_47-Proz,A_47,Data Types,Prozedural,B,4,2,0,0,0,0,140,565,5306,0,2
+A_47-Proz,A_47,Data Types,Prozedural,C,0,1,1,2,0,0,138,536,0,0,
+A_47-Proz,A_47,Data Types,Prozedural,C,1,2,0,0,0,0,64,258,0,0,
+A_47-Proz,A_47,Data Types,Prozedural,C,2,2,0,0,0,0,144,557,0,0,
+A_47-Proz,A_47,Data Types,Prozedural,C,3,2,1,1,0,0,196,771,0,0,
+A_47-Proz,A_47,Data Types,Prozedural,C,4,2,0,0,0,1,177,693,0,0,
+A_47-TS,A_47,Data Types,Troubleshooting,A,0,0,1,2,0,0,96,476,10332,0,2
+A_47-TS,A_47,Data Types,Troubleshooting,A,1,2,1,1,0,0,202,745,10332,0,2
+A_47-TS,A_47,Data Types,Troubleshooting,A,2,0,1,3,0,0,350,1331,10332,0,2
+A_47-TS,A_47,Data Types,Troubleshooting,A,3,1,1,1,0,0,245,986,10332,0,2
+A_47-TS,A_47,Data Types,Troubleshooting,A,4,0,1,3,0,0,389,1625,10332,0,2
+A_47-TS,A_47,Data Types,Troubleshooting,B,0,0,1,1,0,0,478,1476,6978,0,2
+A_47-TS,A_47,Data Types,Troubleshooting,B,1,0,1,5,0,0,371,1046,6978,0,2
+A_47-TS,A_47,Data Types,Troubleshooting,B,2,0,1,4,0,0,424,1149,6978,0,2
+A_47-TS,A_47,Data Types,Troubleshooting,B,3,0,1,2,0,0,433,1202,6978,0,2
+A_47-TS,A_47,Data Types,Troubleshooting,B,4,0,1,1,0,0,294,892,6978,0,2
+A_47-TS,A_47,Data Types,Troubleshooting,C,0,0,1,6,0,0,751,1827,0,0,
+A_47-TS,A_47,Data Types,Troubleshooting,C,1,0,1,7,0,0,532,1600,0,0,
+A_47-TS,A_47,Data Types,Troubleshooting,C,2,2,1,5,0,0,470,1677,0,0,
+A_47-TS,A_47,Data Types,Troubleshooting,C,3,1,1,4,0,0,591,2089,0,0,
+A_47-TS,A_47,Data Types,Troubleshooting,C,4,0,1,3,0,0,367,1270,0,0,
+A_22-Fakt,A_22,hstore -- hstore key/value datatype,Fakt,A,0,2,0,0,0,0,50,169,6789,0,2
+A_22-Fakt,A_22,hstore -- hstore key/value datatype,Fakt,A,1,2,0,0,0,0,78,243,6789,0,2
+A_22-Fakt,A_22,hstore -- hstore key/value datatype,Fakt,A,2,2,0,0,0,0,55,182,6789,0,2
+A_22-Fakt,A_22,hstore -- hstore key/value datatype,Fakt,A,3,2,0,0,0,0,81,253,6789,0,2
+A_22-Fakt,A_22,hstore -- hstore key/value datatype,Fakt,A,4,2,0,0,0,0,53,173,6789,0,2
+A_22-Fakt,A_22,hstore -- hstore key/value datatype,Fakt,B,0,0,0,0,1,0,124,540,4916,0,0
+A_22-Fakt,A_22,hstore -- hstore key/value datatype,Fakt,B,1,0,1,1,0,0,138,655,4916,0,0
+A_22-Fakt,A_22,hstore -- hstore key/value datatype,Fakt,B,2,0,0,0,1,0,143,633,4916,0,0
+A_22-Fakt,A_22,hstore -- hstore key/value datatype,Fakt,B,3,0,1,2,0,0,168,742,4916,0,0
+A_22-Fakt,A_22,hstore -- hstore key/value datatype,Fakt,B,4,0,0,0,1,0,70,323,4916,0,0
+A_22-Fakt,A_22,hstore -- hstore key/value datatype,Fakt,C,0,0,1,5,0,0,238,920,0,0,
+A_22-Fakt,A_22,hstore -- hstore key/value datatype,Fakt,C,1,0,1,6,0,1,1024,4175,0,1,
+A_22-Fakt,A_22,hstore -- hstore key/value datatype,Fakt,C,2,0,1,4,0,1,342,1314,0,0,
+A_22-Fakt,A_22,hstore -- hstore key/value datatype,Fakt,C,3,0,1,5,0,0,176,590,0,0,
+A_22-Fakt,A_22,hstore -- hstore key/value datatype,Fakt,C,4,0,1,5,0,0,160,605,0,0,
+A_22-Proz,A_22,hstore -- hstore key/value datatype,Prozedural,A,0,2,0,0,0,0,115,362,6783,0,2
+A_22-Proz,A_22,hstore -- hstore key/value datatype,Prozedural,A,1,2,0,0,0,0,100,299,6783,0,2
+A_22-Proz,A_22,hstore -- hstore key/value datatype,Prozedural,A,2,2,0,0,0,0,113,358,6783,0,2
+A_22-Proz,A_22,hstore -- hstore key/value datatype,Prozedural,A,3,2,0,0,0,0,88,231,6783,0,2
+A_22-Proz,A_22,hstore -- hstore key/value datatype,Prozedural,A,4,2,0,0,0,0,79,207,6783,0,2
+A_22-Proz,A_22,hstore -- hstore key/value datatype,Prozedural,B,0,0,1,5,0,0,260,1016,6336,0,0
+A_22-Proz,A_22,hstore -- hstore key/value datatype,Prozedural,B,1,0,1,6,0,0,292,1218,6336,0,0
+A_22-Proz,A_22,hstore -- hstore key/value datatype,Prozedural,B,2,0,1,9,0,1,424,1687,6336,0,0
+A_22-Proz,A_22,hstore -- hstore key/value datatype,Prozedural,B,3,0,1,5,0,0,320,1241,6336,0,0
+A_22-Proz,A_22,hstore -- hstore key/value datatype,Prozedural,B,4,0,1,4,0,1,381,1488,6336,0,0
+A_22-Proz,A_22,hstore -- hstore key/value datatype,Prozedural,C,0,2,1,2,0,0,179,569,0,0,
+A_22-Proz,A_22,hstore -- hstore key/value datatype,Prozedural,C,1,2,0,0,0,0,235,798,0,0,
+A_22-Proz,A_22,hstore -- hstore key/value datatype,Prozedural,C,2,2,1,3,0,0,235,867,0,0,
+A_22-Proz,A_22,hstore -- hstore key/value datatype,Prozedural,C,3,2,1,2,0,0,194,756,0,0,
+A_22-Proz,A_22,hstore -- hstore key/value datatype,Prozedural,C,4,2,1,9,0,1,604,2289,0,0,
+A_22-TS,A_22,hstore -- hstore key/value datatype,Troubleshooting,A,0,1,0,0,0,0,196,860,6305,0,1
+A_22-TS,A_22,hstore -- hstore key/value datatype,Troubleshooting,A,1,1,1,1,0,0,192,833,6305,0,1
+A_22-TS,A_22,hstore -- hstore key/value datatype,Troubleshooting,A,2,1,0,0,0,0,156,810,6305,0,1
+A_22-TS,A_22,hstore -- hstore key/value datatype,Troubleshooting,A,3,1,1,1,0,1,213,981,6305,0,1
+A_22-TS,A_22,hstore -- hstore key/value datatype,Troubleshooting,A,4,1,0,0,0,0,103,453,6305,0,1
+A_22-TS,A_22,hstore -- hstore key/value datatype,Troubleshooting,B,0,0,0,0,1,0,182,851,7492,0,0
+A_22-TS,A_22,hstore -- hstore key/value datatype,Troubleshooting,B,1,1,1,1,0,0,254,1120,7492,0,0
+A_22-TS,A_22,hstore -- hstore key/value datatype,Troubleshooting,B,2,0,0,0,1,0,187,790,7492,0,0
+A_22-TS,A_22,hstore -- hstore key/value datatype,Troubleshooting,B,3,0,1,1,0,0,209,937,7492,0,0
+A_22-TS,A_22,hstore -- hstore key/value datatype,Troubleshooting,B,4,0,1,1,0,0,284,1271,7492,0,0
+A_22-TS,A_22,hstore -- hstore key/value datatype,Troubleshooting,C,0,1,1,7,0,1,586,2193,0,0,
+A_22-TS,A_22,hstore -- hstore key/value datatype,Troubleshooting,C,1,0,1,8,0,1,890,3521,0,0,
+A_22-TS,A_22,hstore -- hstore key/value datatype,Troubleshooting,C,2,1,1,3,0,0,262,1049,0,0,
+A_22-TS,A_22,hstore -- hstore key/value datatype,Troubleshooting,C,3,1,1,2,0,0,603,2432,0,0,
+A_22-TS,A_22,hstore -- hstore key/value datatype,Troubleshooting,C,4,1,1,4,0,0,321,1378,0,0,
+A_413-Fakt,A_413,JSON Functions and Operators,Fakt,A,0,2,0,0,0,0,72,247,7525,0,2
+A_413-Fakt,A_413,JSON Functions and Operators,Fakt,A,1,2,0,0,0,0,63,208,7525,0,2
+A_413-Fakt,A_413,JSON Functions and Operators,Fakt,A,2,2,0,0,0,0,53,184,7525,0,2
+A_413-Fakt,A_413,JSON Functions and Operators,Fakt,A,3,2,0,0,0,0,57,199,7525,0,2
+A_413-Fakt,A_413,JSON Functions and Operators,Fakt,A,4,2,0,0,0,0,58,197,7525,0,2
+A_413-Fakt,A_413,JSON Functions and Operators,Fakt,B,0,2,0,0,0,0,73,266,4058,0,2
+A_413-Fakt,A_413,JSON Functions and Operators,Fakt,B,1,2,0,0,0,0,132,454,4058,0,2
+A_413-Fakt,A_413,JSON Functions and Operators,Fakt,B,2,2,0,0,0,0,84,335,4058,0,2
+A_413-Fakt,A_413,JSON Functions and Operators,Fakt,B,3,2,0,0,0,0,79,288,4058,0,2
+A_413-Fakt,A_413,JSON Functions and Operators,Fakt,B,4,2,0,0,0,0,110,384,4058,0,2
+A_413-Fakt,A_413,JSON Functions and Operators,Fakt,C,0,2,1,1,0,0,126,489,0,0,
+A_413-Fakt,A_413,JSON Functions and Operators,Fakt,C,1,2,1,2,0,0,209,797,0,0,
+A_413-Fakt,A_413,JSON Functions and Operators,Fakt,C,2,2,1,1,0,1,133,525,0,0,
+A_413-Fakt,A_413,JSON Functions and Operators,Fakt,C,3,2,0,0,0,0,132,528,0,0,
+A_413-Fakt,A_413,JSON Functions and Operators,Fakt,C,4,2,1,3,0,0,143,531,0,0,
+A_413-Proz,A_413,JSON Functions and Operators,Prozedural,A,0,1,1,1,0,0,85,339,7491,0,2
+A_413-Proz,A_413,JSON Functions and Operators,Prozedural,A,1,2,1,2,0,0,143,544,7491,0,2
+A_413-Proz,A_413,JSON Functions and Operators,Prozedural,A,2,2,1,1,0,0,116,467,7491,0,2
+A_413-Proz,A_413,JSON Functions and Operators,Prozedural,A,3,2,1,2,0,0,183,766,7491,0,2
+A_413-Proz,A_413,JSON Functions and Operators,Prozedural,A,4,2,1,3,0,0,265,1036,7491,0,2
+A_413-Proz,A_413,JSON Functions and Operators,Prozedural,B,0,2,1,1,0,0,258,985,5944,0,2
+A_413-Proz,A_413,JSON Functions and Operators,Prozedural,B,1,2,1,6,0,1,427,1580,5944,0,2
+A_413-Proz,A_413,JSON Functions and Operators,Prozedural,B,2,1,1,4,0,1,262,973,5944,0,2
+A_413-Proz,A_413,JSON Functions and Operators,Prozedural,B,3,2,1,3,0,1,264,1015,5944,0,2
+A_413-Proz,A_413,JSON Functions and Operators,Prozedural,B,4,1,1,5,0,1,282,1062,5944,0,2
+A_413-Proz,A_413,JSON Functions and Operators,Prozedural,C,0,0,1,2,0,1,170,691,0,0,
+A_413-Proz,A_413,JSON Functions and Operators,Prozedural,C,1,1,1,4,0,1,307,1076,0,0,
+A_413-Proz,A_413,JSON Functions and Operators,Prozedural,C,2,2,1,1,0,0,217,799,0,0,
+A_413-Proz,A_413,JSON Functions and Operators,Prozedural,C,3,2,1,2,0,0,282,1016,0,0,
+A_413-Proz,A_413,JSON Functions and Operators,Prozedural,C,4,0,1,3,0,1,240,822,0,0,
+A_413-TS,A_413,JSON Functions and Operators,Troubleshooting,A,0,2,0,0,0,0,214,844,7766,0,2
+A_413-TS,A_413,JSON Functions and Operators,Troubleshooting,A,1,1,0,0,0,0,93,497,7766,0,2
+A_413-TS,A_413,JSON Functions and Operators,Troubleshooting,A,2,2,0,0,0,0,193,783,7766,0,2
+A_413-TS,A_413,JSON Functions and Operators,Troubleshooting,A,3,2,0,0,0,0,252,1043,7766,0,2
+A_413-TS,A_413,JSON Functions and Operators,Troubleshooting,A,4,2,1,1,0,0,286,1174,7766,0,2
+A_413-TS,A_413,JSON Functions and Operators,Troubleshooting,B,0,2,0,0,0,0,135,569,4752,0,2
+A_413-TS,A_413,JSON Functions and Operators,Troubleshooting,B,1,2,0,0,0,0,260,1178,4752,0,2
+A_413-TS,A_413,JSON Functions and Operators,Troubleshooting,B,2,2,0,0,0,0,316,1325,4752,0,2
+A_413-TS,A_413,JSON Functions and Operators,Troubleshooting,B,3,1,1,2,0,0,463,1701,4752,0,2
+A_413-TS,A_413,JSON Functions and Operators,Troubleshooting,B,4,2,0,0,0,0,144,622,4752,0,2
+A_413-TS,A_413,JSON Functions and Operators,Troubleshooting,C,0,2,1,5,0,0,802,3188,0,0,
+A_413-TS,A_413,JSON Functions and Operators,Troubleshooting,C,1,2,1,4,0,0,393,1579,0,0,
+A_413-TS,A_413,JSON Functions and Operators,Troubleshooting,C,2,2,1,2,0,0,503,2118,0,0,
+A_413-TS,A_413,JSON Functions and Operators,Troubleshooting,C,3,2,1,1,0,0,506,1644,0,0,
+A_413-TS,A_413,JSON Functions and Operators,Troubleshooting,C,4,2,1,2,0,0,511,2064,0,0,
+A_10-Fakt,A_10,Indexes,Fakt,A,0,2,1,1,0,0,216,767,9806,0,2
+A_10-Fakt,A_10,Indexes,Fakt,A,1,2,0,0,0,0,127,462,9806,0,2
+A_10-Fakt,A_10,Indexes,Fakt,A,2,2,0,0,0,0,87,306,9806,0,2
+A_10-Fakt,A_10,Indexes,Fakt,A,3,2,1,1,0,0,177,711,9806,0,2
+A_10-Fakt,A_10,Indexes,Fakt,A,4,2,0,0,0,0,92,320,9806,0,2
+A_10-Fakt,A_10,Indexes,Fakt,B,0,2,0,0,0,0,131,552,6505,0,2
+A_10-Fakt,A_10,Indexes,Fakt,B,1,2,1,2,0,0,147,550,6505,0,2
+A_10-Fakt,A_10,Indexes,Fakt,B,2,2,1,1,0,0,78,315,6505,0,2
+A_10-Fakt,A_10,Indexes,Fakt,B,3,2,1,3,0,0,320,1201,6505,0,2
+A_10-Fakt,A_10,Indexes,Fakt,B,4,2,1,1,0,0,167,643,6505,0,2
+A_10-Fakt,A_10,Indexes,Fakt,C,0,0,1,6,0,0,226,880,0,0,
+A_10-Fakt,A_10,Indexes,Fakt,C,1,0,1,3,0,0,97,379,0,0,
+A_10-Fakt,A_10,Indexes,Fakt,C,2,0,1,3,0,0,99,410,0,0,
+A_10-Fakt,A_10,Indexes,Fakt,C,3,0,1,3,0,0,80,313,0,0,
+A_10-Fakt,A_10,Indexes,Fakt,C,4,1,1,7,0,1,513,1956,0,0,
+A_10-Proz,A_10,Indexes,Prozedural,A,0,1,1,1,0,0,183,869,11336,0,1
+A_10-Proz,A_10,Indexes,Prozedural,A,1,1,0,0,0,0,113,567,11336,0,1
+A_10-Proz,A_10,Indexes,Prozedural,A,2,1,0,0,0,0,152,719,11336,0,1
+A_10-Proz,A_10,Indexes,Prozedural,A,3,1,0,0,0,0,186,907,11336,0,1
+A_10-Proz,A_10,Indexes,Prozedural,A,4,1,0,0,0,0,109,525,11336,0,1
+A_10-Proz,A_10,Indexes,Prozedural,B,0,1,1,1,0,0,266,1271,5988,0,1
+A_10-Proz,A_10,Indexes,Prozedural,B,1,1,1,1,0,0,216,1051,5988,0,1
+A_10-Proz,A_10,Indexes,Prozedural,B,2,1,0,0,0,0,225,1082,5988,0,1
+A_10-Proz,A_10,Indexes,Prozedural,B,3,1,0,0,0,0,258,1174,5988,0,1
+A_10-Proz,A_10,Indexes,Prozedural,B,4,1,1,1,0,0,319,1578,5988,0,1
+A_10-Proz,A_10,Indexes,Prozedural,C,0,1,1,6,0,0,341,1397,0,0,
+A_10-Proz,A_10,Indexes,Prozedural,C,1,1,1,5,0,0,300,1281,0,0,
+A_10-Proz,A_10,Indexes,Prozedural,C,2,1,1,1,0,0,303,1297,0,0,
+A_10-Proz,A_10,Indexes,Prozedural,C,3,1,1,2,0,0,286,1281,0,0,
+A_10-Proz,A_10,Indexes,Prozedural,C,4,1,1,5,0,1,367,1687,0,0,
+A_10-TS,A_10,Indexes,Troubleshooting,A,0,2,0,0,0,0,576,2530,8217,0,2
+A_10-TS,A_10,Indexes,Troubleshooting,A,1,2,1,2,0,1,485,2330,8217,0,2
+A_10-TS,A_10,Indexes,Troubleshooting,A,2,2,0,0,0,0,450,2187,8217,0,2
+A_10-TS,A_10,Indexes,Troubleshooting,A,3,2,1,1,0,1,779,3669,8217,0,2
+A_10-TS,A_10,Indexes,Troubleshooting,A,4,1,1,4,0,0,659,3040,8217,0,2
+A_10-TS,A_10,Indexes,Troubleshooting,B,0,2,1,2,0,0,647,2840,7207,0,2
+A_10-TS,A_10,Indexes,Troubleshooting,B,1,2,1,6,0,0,778,3505,7207,0,2
+A_10-TS,A_10,Indexes,Troubleshooting,B,2,2,1,4,0,0,596,2521,7207,0,2
+A_10-TS,A_10,Indexes,Troubleshooting,B,3,2,1,4,0,0,785,3519,7207,0,2
+A_10-TS,A_10,Indexes,Troubleshooting,B,4,2,1,5,0,0,559,2545,7207,0,2
+A_10-TS,A_10,Indexes,Troubleshooting,C,0,2,1,1,0,0,420,1850,0,0,
+A_10-TS,A_10,Indexes,Troubleshooting,C,1,1,1,6,0,0,614,2504,0,0,
+A_10-TS,A_10,Indexes,Troubleshooting,C,2,2,1,2,0,0,346,1507,0,0,
+A_10-TS,A_10,Indexes,Troubleshooting,C,3,2,1,3,0,0,481,2021,0,0,
+A_10-TS,A_10,Indexes,Troubleshooting,C,4,2,1,1,0,0,459,2003,0,0,
+A_48-Fakt,A_48,Arrays,Fakt,A,0,2,0,0,0,0,110,439,8551,0,2
+A_48-Fakt,A_48,Arrays,Fakt,A,1,2,0,0,0,0,107,414,8551,0,2
+A_48-Fakt,A_48,Arrays,Fakt,A,2,2,0,0,0,0,137,535,8551,0,2
+A_48-Fakt,A_48,Arrays,Fakt,A,3,2,0,0,0,0,106,409,8551,0,2
+A_48-Fakt,A_48,Arrays,Fakt,A,4,2,1,1,0,0,102,399,8551,0,2
+A_48-Fakt,A_48,Arrays,Fakt,B,0,2,0,0,0,0,48,240,6973,0,2
+A_48-Fakt,A_48,Arrays,Fakt,B,1,2,1,1,0,0,242,1053,6973,0,2
+A_48-Fakt,A_48,Arrays,Fakt,B,2,2,0,0,0,0,62,313,6973,0,2
+A_48-Fakt,A_48,Arrays,Fakt,B,3,2,0,0,0,0,173,609,6973,0,2
+A_48-Fakt,A_48,Arrays,Fakt,B,4,2,0,0,0,0,147,463,6973,0,2
+A_48-Fakt,A_48,Arrays,Fakt,C,0,1,1,8,0,0,389,1483,0,0,
+A_48-Fakt,A_48,Arrays,Fakt,C,1,0,1,5,0,0,349,1304,0,0,
+A_48-Fakt,A_48,Arrays,Fakt,C,2,0,1,5,0,0,186,712,0,0,
+A_48-Fakt,A_48,Arrays,Fakt,C,3,0,1,4,0,1,312,1124,0,0,
+A_48-Fakt,A_48,Arrays,Fakt,C,4,2,1,1,0,0,131,500,0,0,
+A_48-Proz,A_48,Arrays,Prozedural,A,0,1,1,1,0,0,197,856,10079,0,2
+A_48-Proz,A_48,Arrays,Prozedural,A,1,0,1,1,0,0,195,785,10079,0,2
+A_48-Proz,A_48,Arrays,Prozedural,A,2,1,1,1,0,0,384,1494,10079,0,2
+A_48-Proz,A_48,Arrays,Prozedural,A,3,2,0,0,0,0,265,1083,10079,0,2
+A_48-Proz,A_48,Arrays,Prozedural,A,4,2,0,0,0,0,120,547,10079,0,2
+A_48-Proz,A_48,Arrays,Prozedural,B,0,2,1,1,0,0,298,1142,6250,0,2
+A_48-Proz,A_48,Arrays,Prozedural,B,1,2,1,1,0,0,299,1176,6250,0,2
+A_48-Proz,A_48,Arrays,Prozedural,B,2,0,1,5,0,0,433,1680,6250,0,2
+A_48-Proz,A_48,Arrays,Prozedural,B,3,1,1,3,0,0,282,1132,6250,0,2
+A_48-Proz,A_48,Arrays,Prozedural,B,4,2,0,0,0,0,255,956,6250,0,2
+A_48-Proz,A_48,Arrays,Prozedural,C,0,1,1,4,0,0,563,1823,0,0,
+A_48-Proz,A_48,Arrays,Prozedural,C,1,2,1,1,0,0,350,1389,0,0,
+A_48-Proz,A_48,Arrays,Prozedural,C,2,1,1,3,0,0,282,986,0,0,
+A_48-Proz,A_48,Arrays,Prozedural,C,3,2,1,6,0,0,502,1877,0,0,
+A_48-Proz,A_48,Arrays,Prozedural,C,4,2,1,6,0,0,457,1716,0,0,
+A_48-TS,A_48,Arrays,Troubleshooting,A,0,2,1,1,0,0,194,903,11051,0,2
+A_48-TS,A_48,Arrays,Troubleshooting,A,1,2,0,0,0,0,334,1373,11051,0,2
+A_48-TS,A_48,Arrays,Troubleshooting,A,2,1,1,3,0,0,1024,4717,11051,1,2
+A_48-TS,A_48,Arrays,Troubleshooting,A,3,2,1,1,0,0,269,1212,11051,0,2
+A_48-TS,A_48,Arrays,Troubleshooting,A,4,2,0,0,0,0,191,865,11051,0,2
+A_48-TS,A_48,Arrays,Troubleshooting,B,0,2,1,2,0,1,539,2073,7101,0,2
+A_48-TS,A_48,Arrays,Troubleshooting,B,1,2,1,3,0,1,474,1792,7101,0,2
+A_48-TS,A_48,Arrays,Troubleshooting,B,2,2,1,2,0,0,500,1823,7101,0,2
+A_48-TS,A_48,Arrays,Troubleshooting,B,3,2,0,0,0,1,476,1785,7101,0,2
+A_48-TS,A_48,Arrays,Troubleshooting,B,4,2,1,3,0,1,467,1875,7101,0,2
+A_48-TS,A_48,Arrays,Troubleshooting,C,0,0,1,10,0,0,571,2303,0,0,
+A_48-TS,A_48,Arrays,Troubleshooting,C,1,2,1,1,0,0,272,1185,0,0,
+A_48-TS,A_48,Arrays,Troubleshooting,C,2,2,1,3,0,0,308,1254,0,0,
+A_48-TS,A_48,Arrays,Troubleshooting,C,3,0,1,6,0,0,305,1338,0,0,
+A_48-TS,A_48,Arrays,Troubleshooting,C,4,0,1,12,0,0,548,2309,0,0,
+A_178-Fakt,A_178,Update (Description),Fakt,A,0,2,0,0,0,0,130,528,9944,0,2
+A_178-Fakt,A_178,Update (Description),Fakt,A,1,2,0,0,0,0,71,281,9944,0,2
+A_178-Fakt,A_178,Update (Description),Fakt,A,2,2,0,0,0,0,124,513,9944,0,2
+A_178-Fakt,A_178,Update (Description),Fakt,A,3,2,0,0,0,0,120,515,9944,0,2
+A_178-Fakt,A_178,Update (Description),Fakt,A,4,2,0,0,0,0,87,348,9944,0,2
+A_178-Fakt,A_178,Update (Description),Fakt,B,0,2,0,0,0,0,56,245,6987,0,2
+A_178-Fakt,A_178,Update (Description),Fakt,B,1,2,0,0,0,0,72,283,6987,0,2
+A_178-Fakt,A_178,Update (Description),Fakt,B,2,2,0,0,0,0,68,296,6987,0,2
+A_178-Fakt,A_178,Update (Description),Fakt,B,3,2,0,0,0,0,135,551,6987,0,2
+A_178-Fakt,A_178,Update (Description),Fakt,B,4,2,0,0,0,0,80,358,6987,0,2
+A_178-Fakt,A_178,Update (Description),Fakt,C,0,2,0,0,0,0,102,381,0,0,
+A_178-Fakt,A_178,Update (Description),Fakt,C,1,2,0,0,0,0,116,428,0,0,
+A_178-Fakt,A_178,Update (Description),Fakt,C,2,2,0,0,0,0,104,388,0,0,
+A_178-Fakt,A_178,Update (Description),Fakt,C,3,2,0,0,0,0,109,407,0,0,
+A_178-Fakt,A_178,Update (Description),Fakt,C,4,2,0,0,0,0,109,404,0,0,
+A_178-Proz,A_178,Update (Description),Prozedural,A,0,2,0,0,0,1,219,914,10548,0,2
+A_178-Proz,A_178,Update (Description),Prozedural,A,1,2,0,0,0,1,286,1057,10548,0,2
+A_178-Proz,A_178,Update (Description),Prozedural,A,2,1,1,2,0,1,162,608,10548,0,2
+A_178-Proz,A_178,Update (Description),Prozedural,A,3,1,1,1,0,1,247,1007,10548,0,2
+A_178-Proz,A_178,Update (Description),Prozedural,A,4,1,1,1,0,1,358,1539,10548,0,2
+A_178-Proz,A_178,Update (Description),Prozedural,B,0,2,0,0,0,0,206,721,6762,0,2
+A_178-Proz,A_178,Update (Description),Prozedural,B,1,2,0,0,0,0,245,965,6762,0,2
+A_178-Proz,A_178,Update (Description),Prozedural,B,2,2,1,1,0,0,242,813,6762,0,2
+A_178-Proz,A_178,Update (Description),Prozedural,B,3,2,0,0,0,0,159,641,6762,0,2
+A_178-Proz,A_178,Update (Description),Prozedural,B,4,2,0,0,0,0,301,1063,6762,0,2
+A_178-Proz,A_178,Update (Description),Prozedural,C,0,2,0,0,0,0,191,742,0,0,
+A_178-Proz,A_178,Update (Description),Prozedural,C,1,2,0,0,0,0,213,877,0,0,
+A_178-Proz,A_178,Update (Description),Prozedural,C,2,2,1,1,0,0,257,1054,0,0,
+A_178-Proz,A_178,Update (Description),Prozedural,C,3,2,1,1,0,0,310,1232,0,0,
+A_178-Proz,A_178,Update (Description),Prozedural,C,4,2,1,1,0,0,280,1098,0,0,
+A_178-TS,A_178,Update (Description),Troubleshooting,A,0,2,0,0,0,0,180,822,11845,0,2
+A_178-TS,A_178,Update (Description),Troubleshooting,A,1,2,1,1,0,0,194,852,11845,0,2
+A_178-TS,A_178,Update (Description),Troubleshooting,A,2,2,0,0,0,0,320,1511,11845,0,2
+A_178-TS,A_178,Update (Description),Troubleshooting,A,3,2,1,1,0,0,190,948,11845,0,2
+A_178-TS,A_178,Update (Description),Troubleshooting,A,4,1,0,0,0,0,191,978,11845,0,2
+A_178-TS,A_178,Update (Description),Troubleshooting,B,0,2,1,1,0,1,217,941,4322,0,2
+A_178-TS,A_178,Update (Description),Troubleshooting,B,1,2,1,1,0,0,229,1002,4322,0,2
+A_178-TS,A_178,Update (Description),Troubleshooting,B,2,2,1,1,0,0,245,1038,4322,0,2
+A_178-TS,A_178,Update (Description),Troubleshooting,B,3,2,1,1,0,0,233,1013,4322,0,2
+A_178-TS,A_178,Update (Description),Troubleshooting,B,4,2,1,1,0,0,211,881,4322,0,2
+A_178-TS,A_178,Update (Description),Troubleshooting,C,0,1,1,7,0,0,382,1676,0,0,
+A_178-TS,A_178,Update (Description),Troubleshooting,C,1,2,1,4,0,0,317,1366,0,0,
+A_178-TS,A_178,Update (Description),Troubleshooting,C,2,1,1,5,0,0,415,1681,0,0,
+A_178-TS,A_178,Update (Description),Troubleshooting,C,3,1,1,7,0,0,746,2846,0,0,
+A_178-TS,A_178,Update (Description),Troubleshooting,C,4,1,1,7,0,0,612,2538,0,0,
+A_222-Fakt,A_222,Pg Dump (Description),Fakt,A,0,2,0,0,0,0,112,449,12511,0,2
+A_222-Fakt,A_222,Pg Dump (Description),Fakt,A,1,2,0,0,0,0,82,342,12511,0,2
+A_222-Fakt,A_222,Pg Dump (Description),Fakt,A,2,2,1,3,0,0,135,511,12511,0,2
+A_222-Fakt,A_222,Pg Dump (Description),Fakt,A,3,2,1,1,0,0,116,416,12511,0,2
+A_222-Fakt,A_222,Pg Dump (Description),Fakt,A,4,2,0,0,0,0,95,331,12511,0,2
+A_222-Fakt,A_222,Pg Dump (Description),Fakt,B,0,2,0,0,0,0,118,434,4563,0,2
+A_222-Fakt,A_222,Pg Dump (Description),Fakt,B,1,2,0,0,0,0,99,392,4563,0,2
+A_222-Fakt,A_222,Pg Dump (Description),Fakt,B,2,2,0,0,0,0,132,525,4563,0,2
+A_222-Fakt,A_222,Pg Dump (Description),Fakt,B,3,2,0,0,0,0,113,445,4563,0,2
+A_222-Fakt,A_222,Pg Dump (Description),Fakt,B,4,2,0,0,0,0,128,486,4563,0,2
+A_222-Fakt,A_222,Pg Dump (Description),Fakt,C,0,0,1,3,0,0,92,321,0,0,
+A_222-Fakt,A_222,Pg Dump (Description),Fakt,C,1,2,1,1,0,0,41,146,0,0,
+A_222-Fakt,A_222,Pg Dump (Description),Fakt,C,2,2,1,1,0,0,76,309,0,0,
+A_222-Fakt,A_222,Pg Dump (Description),Fakt,C,3,2,1,2,0,0,55,190,0,0,
+A_222-Fakt,A_222,Pg Dump (Description),Fakt,C,4,2,1,1,0,0,81,314,0,0,
+A_222-Proz,A_222,Pg Dump (Description),Prozedural,A,0,2,0,0,0,0,238,1031,11930,0,2
+A_222-Proz,A_222,Pg Dump (Description),Prozedural,A,1,1,1,1,0,1,220,832,11930,0,2
+A_222-Proz,A_222,Pg Dump (Description),Prozedural,A,2,1,1,2,0,0,169,692,11930,0,2
+A_222-Proz,A_222,Pg Dump (Description),Prozedural,A,3,2,1,1,0,0,189,728,11930,0,2
+A_222-Proz,A_222,Pg Dump (Description),Prozedural,A,4,2,0,0,0,0,159,672,11930,0,2
+A_222-Proz,A_222,Pg Dump (Description),Prozedural,B,0,2,1,1,0,0,185,637,7881,0,2
+A_222-Proz,A_222,Pg Dump (Description),Prozedural,B,1,2,0,0,0,0,152,608,7881,0,2
+A_222-Proz,A_222,Pg Dump (Description),Prozedural,B,2,2,1,4,0,0,313,1204,7881,0,2
+A_222-Proz,A_222,Pg Dump (Description),Prozedural,B,3,2,0,0,0,0,127,475,7881,0,2
+A_222-Proz,A_222,Pg Dump (Description),Prozedural,B,4,2,0,0,0,0,155,615,7881,0,2
+A_222-Proz,A_222,Pg Dump (Description),Prozedural,C,0,1,1,9,0,1,769,2898,0,0,
+A_222-Proz,A_222,Pg Dump (Description),Prozedural,C,1,1,1,5,0,0,547,2344,0,0,
+A_222-Proz,A_222,Pg Dump (Description),Prozedural,C,2,1,1,4,0,0,440,1932,0,0,
+A_222-Proz,A_222,Pg Dump (Description),Prozedural,C,3,2,0,0,0,0,218,850,0,0,
+A_222-Proz,A_222,Pg Dump (Description),Prozedural,C,4,2,1,1,0,0,196,740,0,0,
+A_222-TS,A_222,Pg Dump (Description),Troubleshooting,A,0,2,0,0,0,0,260,1280,12862,0,2
+A_222-TS,A_222,Pg Dump (Description),Troubleshooting,A,1,2,0,0,0,0,408,1969,12862,0,2
+A_222-TS,A_222,Pg Dump (Description),Troubleshooting,A,2,2,1,1,0,0,302,1611,12862,0,2
+A_222-TS,A_222,Pg Dump (Description),Troubleshooting,A,3,2,1,1,0,0,295,1528,12862,0,2
+A_222-TS,A_222,Pg Dump (Description),Troubleshooting,A,4,2,1,3,0,0,210,1051,12862,0,2
+A_222-TS,A_222,Pg Dump (Description),Troubleshooting,B,0,1,0,0,0,0,242,1234,8440,0,2
+A_222-TS,A_222,Pg Dump (Description),Troubleshooting,B,1,0,0,0,1,0,194,1015,8440,0,2
+A_222-TS,A_222,Pg Dump (Description),Troubleshooting,B,2,0,0,0,1,0,119,685,8440,0,2
+A_222-TS,A_222,Pg Dump (Description),Troubleshooting,B,3,0,0,0,0,0,234,1199,8440,0,2
+A_222-TS,A_222,Pg Dump (Description),Troubleshooting,B,4,0,0,0,1,0,200,1017,8440,0,2
+A_222-TS,A_222,Pg Dump (Description),Troubleshooting,C,0,2,1,2,0,0,358,1666,0,0,
+A_222-TS,A_222,Pg Dump (Description),Troubleshooting,C,1,2,1,3,0,0,285,1337,0,0,
+A_222-TS,A_222,Pg Dump (Description),Troubleshooting,C,2,2,1,5,0,0,417,1820,0,0,
+A_222-TS,A_222,Pg Dump (Description),Troubleshooting,C,3,2,1,3,0,0,369,1744,0,0,
+A_222-TS,A_222,Pg Dump (Description),Troubleshooting,C,4,2,1,3,0,0,284,1370,0,0,
+A_167-Fakt,A_167,Performance Tips,Fakt,A,0,2,0,0,0,0,105,410,10451,0,2
+A_167-Fakt,A_167,Performance Tips,Fakt,A,1,2,0,0,0,0,57,219,10451,0,2
+A_167-Fakt,A_167,Performance Tips,Fakt,A,2,2,0,0,0,0,101,424,10451,0,2
+A_167-Fakt,A_167,Performance Tips,Fakt,A,3,2,0,0,0,0,144,570,10451,0,2
+A_167-Fakt,A_167,Performance Tips,Fakt,A,4,2,0,0,0,0,69,268,10451,0,2
+A_167-Fakt,A_167,Performance Tips,Fakt,B,0,2,0,0,0,0,91,340,6850,0,2
+A_167-Fakt,A_167,Performance Tips,Fakt,B,1,2,0,0,0,0,100,357,6850,0,2
+A_167-Fakt,A_167,Performance Tips,Fakt,B,2,2,0,0,0,0,91,348,6850,0,2
+A_167-Fakt,A_167,Performance Tips,Fakt,B,3,2,0,0,0,0,98,353,6850,0,2
+A_167-Fakt,A_167,Performance Tips,Fakt,B,4,2,0,0,0,0,87,309,6850,0,2
+A_167-Fakt,A_167,Performance Tips,Fakt,C,0,2,1,3,0,0,136,476,0,0,
+A_167-Fakt,A_167,Performance Tips,Fakt,C,1,2,1,1,0,0,102,369,0,0,
+A_167-Fakt,A_167,Performance Tips,Fakt,C,2,2,0,0,0,0,97,367,0,0,
+A_167-Fakt,A_167,Performance Tips,Fakt,C,3,2,1,1,0,0,80,336,0,0,
+A_167-Fakt,A_167,Performance Tips,Fakt,C,4,2,1,1,0,0,122,536,0,0,
+A_167-Proz,A_167,Performance Tips,Prozedural,A,0,2,0,0,0,0,189,860,11788,0,2
+A_167-Proz,A_167,Performance Tips,Prozedural,A,1,2,0,0,0,0,265,1130,11788,0,2
+A_167-Proz,A_167,Performance Tips,Prozedural,A,2,2,0,0,0,0,314,1293,11788,0,2
+A_167-Proz,A_167,Performance Tips,Prozedural,A,3,2,0,0,0,0,221,772,11788,0,2
+A_167-Proz,A_167,Performance Tips,Prozedural,A,4,2,0,0,0,0,252,1100,11788,0,2
+A_167-Proz,A_167,Performance Tips,Prozedural,B,0,1,0,0,0,0,199,720,6378,0,0
+A_167-Proz,A_167,Performance Tips,Prozedural,B,1,2,1,1,0,0,218,905,6378,0,0
+A_167-Proz,A_167,Performance Tips,Prozedural,B,2,2,0,0,0,0,235,894,6378,0,0
+A_167-Proz,A_167,Performance Tips,Prozedural,B,3,2,0,0,0,0,185,737,6378,0,0
+A_167-Proz,A_167,Performance Tips,Prozedural,B,4,2,0,0,0,0,155,663,6378,0,0
+A_167-Proz,A_167,Performance Tips,Prozedural,C,0,1,0,0,0,0,224,919,0,0,
+A_167-Proz,A_167,Performance Tips,Prozedural,C,1,1,1,6,0,0,368,1275,0,0,
+A_167-Proz,A_167,Performance Tips,Prozedural,C,2,1,1,4,0,0,415,1655,0,0,
+A_167-Proz,A_167,Performance Tips,Prozedural,C,3,2,1,1,0,0,213,844,0,0,
+A_167-Proz,A_167,Performance Tips,Prozedural,C,4,1,0,0,0,0,213,925,0,0,
+A_167-TS,A_167,Performance Tips,Troubleshooting,A,0,1,0,0,0,0,243,1168,11559,0,1
+A_167-TS,A_167,Performance Tips,Troubleshooting,A,1,0,1,2,0,0,375,1644,11559,0,1
+A_167-TS,A_167,Performance Tips,Troubleshooting,A,2,1,0,0,0,0,267,1212,11559,0,1
+A_167-TS,A_167,Performance Tips,Troubleshooting,A,3,1,0,0,0,0,220,928,11559,0,1
+A_167-TS,A_167,Performance Tips,Troubleshooting,A,4,1,1,6,0,0,392,1777,11559,0,1
+A_167-TS,A_167,Performance Tips,Troubleshooting,B,0,1,1,1,0,0,282,1118,5797,0,1
+A_167-TS,A_167,Performance Tips,Troubleshooting,B,1,1,1,1,0,0,476,1864,5797,0,1
+A_167-TS,A_167,Performance Tips,Troubleshooting,B,2,1,1,2,0,0,307,1147,5797,0,1
+A_167-TS,A_167,Performance Tips,Troubleshooting,B,3,1,0,0,0,0,544,2314,5797,0,1
+A_167-TS,A_167,Performance Tips,Troubleshooting,B,4,1,1,3,0,0,502,2065,5797,0,1
+A_167-TS,A_167,Performance Tips,Troubleshooting,C,0,2,1,6,0,0,381,1564,0,0,
+A_167-TS,A_167,Performance Tips,Troubleshooting,C,1,2,1,4,0,0,291,1327,0,0,
+A_167-TS,A_167,Performance Tips,Troubleshooting,C,2,2,1,3,0,0,472,1990,0,0,
+A_167-TS,A_167,Performance Tips,Troubleshooting,C,3,2,1,7,0,0,885,3550,0,0,
+A_167-TS,A_167,Performance Tips,Troubleshooting,C,4,1,1,7,0,0,432,1725,0,0,
+A_64-Fakt,A_64,Full Text Search,Fakt,A,0,2,0,0,0,0,103,361,8942,0,2
+A_64-Fakt,A_64,Full Text Search,Fakt,A,1,2,0,0,0,0,53,190,8942,0,2
+A_64-Fakt,A_64,Full Text Search,Fakt,A,2,2,0,0,0,0,57,209,8942,0,2
+A_64-Fakt,A_64,Full Text Search,Fakt,A,3,2,0,0,0,0,114,390,8942,0,2
+A_64-Fakt,A_64,Full Text Search,Fakt,A,4,2,0,0,0,0,100,379,8942,0,2
+A_64-Fakt,A_64,Full Text Search,Fakt,B,0,2,0,0,0,0,57,215,7786,0,2
+A_64-Fakt,A_64,Full Text Search,Fakt,B,1,2,0,0,0,0,65,239,7786,0,2
+A_64-Fakt,A_64,Full Text Search,Fakt,B,2,2,0,0,0,0,88,321,7786,0,2
+A_64-Fakt,A_64,Full Text Search,Fakt,B,3,2,0,0,0,0,58,217,7786,0,2
+A_64-Fakt,A_64,Full Text Search,Fakt,B,4,2,0,0,0,0,121,440,7786,0,2
+A_64-Fakt,A_64,Full Text Search,Fakt,C,0,2,1,1,0,0,155,606,0,0,
+A_64-Fakt,A_64,Full Text Search,Fakt,C,1,2,1,1,0,0,84,308,0,0,
+A_64-Fakt,A_64,Full Text Search,Fakt,C,2,0,1,3,0,0,134,471,0,0,
+A_64-Fakt,A_64,Full Text Search,Fakt,C,3,2,0,0,0,0,119,424,0,0,
+A_64-Fakt,A_64,Full Text Search,Fakt,C,4,2,0,0,0,0,106,403,0,0,
+A_64-Proz,A_64,Full Text Search,Prozedural,A,0,2,0,0,0,0,39,139,9763,0,2
+A_64-Proz,A_64,Full Text Search,Prozedural,A,1,2,0,0,0,0,39,139,9763,0,2
+A_64-Proz,A_64,Full Text Search,Prozedural,A,2,2,0,0,0,0,39,139,9763,0,2
+A_64-Proz,A_64,Full Text Search,Prozedural,A,3,2,0,0,0,0,39,139,9763,0,2
+A_64-Proz,A_64,Full Text Search,Prozedural,A,4,2,0,0,0,0,39,139,9763,0,2
+A_64-Proz,A_64,Full Text Search,Prozedural,B,0,1,1,1,0,0,180,676,5280,0,2
+A_64-Proz,A_64,Full Text Search,Prozedural,B,1,2,0,0,0,0,180,680,5280,0,2
+A_64-Proz,A_64,Full Text Search,Prozedural,B,2,2,1,1,0,0,194,739,5280,0,2
+A_64-Proz,A_64,Full Text Search,Prozedural,B,3,2,1,1,0,0,219,833,5280,0,2
+A_64-Proz,A_64,Full Text Search,Prozedural,B,4,2,0,0,0,0,232,888,5280,0,2
+A_64-Proz,A_64,Full Text Search,Prozedural,C,0,0,1,2,0,0,230,898,0,0,
+A_64-Proz,A_64,Full Text Search,Prozedural,C,1,0,1,6,0,0,1024,4086,0,1,
+A_64-Proz,A_64,Full Text Search,Prozedural,C,2,0,1,6,0,0,1024,4182,0,1,
+A_64-Proz,A_64,Full Text Search,Prozedural,C,3,0,1,3,0,1,1024,4728,0,1,
+A_64-Proz,A_64,Full Text Search,Prozedural,C,4,0,1,3,0,1,440,1711,0,0,
+A_64-TS,A_64,Full Text Search,Troubleshooting,A,0,0,1,3,0,0,402,1639,9390,0,0
+A_64-TS,A_64,Full Text Search,Troubleshooting,A,1,0,1,9,0,0,707,2872,9390,0,0
+A_64-TS,A_64,Full Text Search,Troubleshooting,A,2,0,1,1,0,0,426,1894,9390,0,0
+A_64-TS,A_64,Full Text Search,Troubleshooting,A,3,0,1,4,0,1,436,1833,9390,0,0
+A_64-TS,A_64,Full Text Search,Troubleshooting,A,4,0,1,8,0,1,479,1964,9390,0,0
+A_64-TS,A_64,Full Text Search,Troubleshooting,B,0,1,1,1,0,0,460,1963,8550,0,2
+A_64-TS,A_64,Full Text Search,Troubleshooting,B,1,0,1,2,0,1,566,2486,8550,0,2
+A_64-TS,A_64,Full Text Search,Troubleshooting,B,2,1,1,2,0,0,540,2431,8550,0,2
+A_64-TS,A_64,Full Text Search,Troubleshooting,B,3,1,1,3,0,1,612,2641,8550,0,2
+A_64-TS,A_64,Full Text Search,Troubleshooting,B,4,0,1,1,0,0,721,3252,8550,0,2
+A_64-TS,A_64,Full Text Search,Troubleshooting,C,0,1,1,4,0,0,737,2865,0,0,
+A_64-TS,A_64,Full Text Search,Troubleshooting,C,1,1,1,1,0,0,412,1582,0,0,
+A_64-TS,A_64,Full Text Search,Troubleshooting,C,2,1,1,6,0,0,740,3000,0,0,
+A_64-TS,A_64,Full Text Search,Troubleshooting,C,3,1,1,3,0,0,530,2451,0,0,
+A_64-TS,A_64,Full Text Search,Troubleshooting,C,4,0,1,8,0,0,593,2533,0,0,
+A_315-Fakt,A_315,Create Sequence (Description),Fakt,A,0,2,0,0,0,0,57,249,10805,0,2
+A_315-Fakt,A_315,Create Sequence (Description),Fakt,A,1,2,0,0,0,0,81,357,10805,0,2
+A_315-Fakt,A_315,Create Sequence (Description),Fakt,A,2,2,0,0,0,0,86,402,10805,0,2
+A_315-Fakt,A_315,Create Sequence (Description),Fakt,A,3,2,0,0,0,0,51,223,10805,0,2
+A_315-Fakt,A_315,Create Sequence (Description),Fakt,A,4,2,0,0,0,0,39,198,10805,0,2
+A_315-Fakt,A_315,Create Sequence (Description),Fakt,B,0,2,0,0,0,0,30,137,7233,0,2
+A_315-Fakt,A_315,Create Sequence (Description),Fakt,B,1,2,0,0,0,0,102,322,7233,0,2
+A_315-Fakt,A_315,Create Sequence (Description),Fakt,B,2,2,0,0,0,0,104,349,7233,0,2
+A_315-Fakt,A_315,Create Sequence (Description),Fakt,B,3,2,0,0,0,0,120,414,7233,0,2
+A_315-Fakt,A_315,Create Sequence (Description),Fakt,B,4,2,0,0,0,0,145,531,7233,0,2
+A_315-Fakt,A_315,Create Sequence (Description),Fakt,C,0,2,1,1,0,0,71,282,0,0,
+A_315-Fakt,A_315,Create Sequence (Description),Fakt,C,1,2,1,2,0,0,72,280,0,0,
+A_315-Fakt,A_315,Create Sequence (Description),Fakt,C,2,2,1,1,0,0,77,306,0,0,
+A_315-Fakt,A_315,Create Sequence (Description),Fakt,C,3,2,0,0,0,0,97,387,0,0,
+A_315-Fakt,A_315,Create Sequence (Description),Fakt,C,4,2,1,1,0,0,84,320,0,0,
+A_315-Proz,A_315,Create Sequence (Description),Prozedural,A,0,2,0,0,0,0,224,830,9087,0,2
+A_315-Proz,A_315,Create Sequence (Description),Prozedural,A,1,2,1,2,0,0,264,1094,9087,0,2
+A_315-Proz,A_315,Create Sequence (Description),Prozedural,A,2,2,1,1,0,0,157,650,9087,0,2
+A_315-Proz,A_315,Create Sequence (Description),Prozedural,A,3,2,1,1,0,0,176,736,9087,0,2
+A_315-Proz,A_315,Create Sequence (Description),Prozedural,A,4,2,0,0,0,0,185,781,9087,0,2
+A_315-Proz,A_315,Create Sequence (Description),Prozedural,B,0,2,1,1,0,0,225,915,4075,0,1
+A_315-Proz,A_315,Create Sequence (Description),Prozedural,B,1,2,1,2,0,0,228,907,4075,0,1
+A_315-Proz,A_315,Create Sequence (Description),Prozedural,B,2,1,1,2,0,0,241,950,4075,0,1
+A_315-Proz,A_315,Create Sequence (Description),Prozedural,B,3,2,1,2,0,0,218,911,4075,0,1
+A_315-Proz,A_315,Create Sequence (Description),Prozedural,B,4,2,0,0,0,0,208,832,4075,0,1
+A_315-Proz,A_315,Create Sequence (Description),Prozedural,C,0,2,0,0,0,0,129,522,0,0,
+A_315-Proz,A_315,Create Sequence (Description),Prozedural,C,1,1,1,2,0,0,138,567,0,0,
+A_315-Proz,A_315,Create Sequence (Description),Prozedural,C,2,2,1,2,0,0,267,1039,0,0,
+A_315-Proz,A_315,Create Sequence (Description),Prozedural,C,3,2,1,1,0,0,121,524,0,0,
+A_315-Proz,A_315,Create Sequence (Description),Prozedural,C,4,2,0,0,0,0,110,465,0,0,
+A_315-TS,A_315,Create Sequence (Description),Troubleshooting,A,0,0,1,3,0,0,335,1650,10795,0,2
+A_315-TS,A_315,Create Sequence (Description),Troubleshooting,A,1,1,1,2,0,0,287,1296,10795,0,2
+A_315-TS,A_315,Create Sequence (Description),Troubleshooting,A,2,0,1,3,0,0,254,1264,10795,0,2
+A_315-TS,A_315,Create Sequence (Description),Troubleshooting,A,3,0,1,3,0,0,243,1078,10795,0,2
+A_315-TS,A_315,Create Sequence (Description),Troubleshooting,A,4,1,1,1,0,0,327,1447,10795,0,2
+A_315-TS,A_315,Create Sequence (Description),Troubleshooting,B,0,2,1,1,0,0,375,1498,6166,0,2
+A_315-TS,A_315,Create Sequence (Description),Troubleshooting,B,1,2,0,0,0,0,188,855,6166,0,2
+A_315-TS,A_315,Create Sequence (Description),Troubleshooting,B,2,2,1,1,0,0,187,848,6166,0,2
+A_315-TS,A_315,Create Sequence (Description),Troubleshooting,B,3,2,1,2,0,0,300,1338,6166,0,2
+A_315-TS,A_315,Create Sequence (Description),Troubleshooting,B,4,2,0,0,0,0,242,1078,6166,0,2
+A_315-TS,A_315,Create Sequence (Description),Troubleshooting,C,0,2,1,7,0,0,1024,3808,0,1,
+A_315-TS,A_315,Create Sequence (Description),Troubleshooting,C,1,2,1,2,0,0,248,1021,0,0,
+A_315-TS,A_315,Create Sequence (Description),Troubleshooting,C,2,2,1,1,0,0,266,1141,0,0,
+A_315-TS,A_315,Create Sequence (Description),Troubleshooting,C,3,2,1,3,0,0,361,1517,0,0,
+A_315-TS,A_315,Create Sequence (Description),Troubleshooting,C,4,2,1,5,0,0,449,1812,0,0,
+A_28-Fakt,A_28,Routine Database Maintenance Tasks,Fakt,A,0,0,1,1,0,0,223,1112,10087,0,2
+A_28-Fakt,A_28,Routine Database Maintenance Tasks,Fakt,A,1,2,0,0,0,0,176,769,10087,0,2
+A_28-Fakt,A_28,Routine Database Maintenance Tasks,Fakt,A,2,2,1,2,0,0,240,1031,10087,0,2
+A_28-Fakt,A_28,Routine Database Maintenance Tasks,Fakt,A,3,2,1,1,0,0,200,882,10087,0,2
+A_28-Fakt,A_28,Routine Database Maintenance Tasks,Fakt,A,4,2,0,0,0,0,96,415,10087,0,2
+A_28-Fakt,A_28,Routine Database Maintenance Tasks,Fakt,B,0,0,0,0,1,0,128,633,6190,0,0
+A_28-Fakt,A_28,Routine Database Maintenance Tasks,Fakt,B,1,0,0,0,1,0,93,452,6190,0,0
+A_28-Fakt,A_28,Routine Database Maintenance Tasks,Fakt,B,2,0,0,0,1,0,89,436,6190,0,0
+A_28-Fakt,A_28,Routine Database Maintenance Tasks,Fakt,B,3,0,1,1,0,0,104,485,6190,0,0
+A_28-Fakt,A_28,Routine Database Maintenance Tasks,Fakt,B,4,0,1,3,0,0,174,722,6190,0,0
+A_28-Fakt,A_28,Routine Database Maintenance Tasks,Fakt,C,0,0,1,3,0,0,107,446,0,0,
+A_28-Fakt,A_28,Routine Database Maintenance Tasks,Fakt,C,1,2,1,1,0,0,95,370,0,0,
+A_28-Fakt,A_28,Routine Database Maintenance Tasks,Fakt,C,2,2,1,1,0,0,112,415,0,0,
+A_28-Fakt,A_28,Routine Database Maintenance Tasks,Fakt,C,3,2,1,1,0,0,98,386,0,0,
+A_28-Fakt,A_28,Routine Database Maintenance Tasks,Fakt,C,4,0,1,4,0,0,136,527,0,0,
+A_28-Proz,A_28,Routine Database Maintenance Tasks,Prozedural,A,0,0,1,10,0,1,321,1278,11266,0,2
+A_28-Proz,A_28,Routine Database Maintenance Tasks,Prozedural,A,1,0,1,10,0,1,288,1222,11266,0,2
+A_28-Proz,A_28,Routine Database Maintenance Tasks,Prozedural,A,2,2,1,3,0,1,230,926,11266,0,2
+A_28-Proz,A_28,Routine Database Maintenance Tasks,Prozedural,A,3,0,1,7,0,1,218,925,11266,0,2
+A_28-Proz,A_28,Routine Database Maintenance Tasks,Prozedural,A,4,0,1,6,0,1,208,906,11266,0,2
+A_28-Proz,A_28,Routine Database Maintenance Tasks,Prozedural,B,0,2,0,0,0,0,158,660,6138,0,2
+A_28-Proz,A_28,Routine Database Maintenance Tasks,Prozedural,B,1,2,0,0,0,1,275,1180,6138,0,2
+A_28-Proz,A_28,Routine Database Maintenance Tasks,Prozedural,B,2,2,1,1,0,0,193,779,6138,0,2
+A_28-Proz,A_28,Routine Database Maintenance Tasks,Prozedural,B,3,2,1,1,0,1,357,1389,6138,0,2
+A_28-Proz,A_28,Routine Database Maintenance Tasks,Prozedural,B,4,2,0,0,0,1,206,862,6138,0,2
+A_28-Proz,A_28,Routine Database Maintenance Tasks,Prozedural,C,0,2,1,1,0,0,138,596,0,0,
+A_28-Proz,A_28,Routine Database Maintenance Tasks,Prozedural,C,1,2,1,2,0,1,180,810,0,0,
+A_28-Proz,A_28,Routine Database Maintenance Tasks,Prozedural,C,2,2,1,2,0,0,225,900,0,0,
+A_28-Proz,A_28,Routine Database Maintenance Tasks,Prozedural,C,3,2,1,3,0,0,242,928,0,0,
+A_28-Proz,A_28,Routine Database Maintenance Tasks,Prozedural,C,4,2,1,4,0,0,405,1583,0,0,
+A_28-TS,A_28,Routine Database Maintenance Tasks,Troubleshooting,A,0,2,1,3,0,0,414,1761,11904,0,2
+A_28-TS,A_28,Routine Database Maintenance Tasks,Troubleshooting,A,1,2,1,1,0,0,209,866,11904,0,2
+A_28-TS,A_28,Routine Database Maintenance Tasks,Troubleshooting,A,2,2,1,4,0,0,377,1720,11904,0,2
+A_28-TS,A_28,Routine Database Maintenance Tasks,Troubleshooting,A,3,2,1,4,0,0,672,3024,11904,0,2
+A_28-TS,A_28,Routine Database Maintenance Tasks,Troubleshooting,A,4,2,1,1,0,0,516,2159,11904,0,2
+A_28-TS,A_28,Routine Database Maintenance Tasks,Troubleshooting,B,0,2,0,0,0,0,83,427,5326,0,2
+A_28-TS,A_28,Routine Database Maintenance Tasks,Troubleshooting,B,1,2,1,1,0,0,422,1694,5326,0,2
+A_28-TS,A_28,Routine Database Maintenance Tasks,Troubleshooting,B,2,2,1,3,0,0,493,2152,5326,0,2
+A_28-TS,A_28,Routine Database Maintenance Tasks,Troubleshooting,B,3,2,1,1,0,0,359,1478,5326,0,2
+A_28-TS,A_28,Routine Database Maintenance Tasks,Troubleshooting,B,4,2,1,4,0,0,463,1799,5326,0,2
+A_28-TS,A_28,Routine Database Maintenance Tasks,Troubleshooting,C,0,2,1,9,0,0,1024,3500,0,1,
+A_28-TS,A_28,Routine Database Maintenance Tasks,Troubleshooting,C,1,0,1,3,0,0,270,1176,0,0,
+A_28-TS,A_28,Routine Database Maintenance Tasks,Troubleshooting,C,2,2,1,3,0,0,481,1794,0,0,
+A_28-TS,A_28,Routine Database Maintenance Tasks,Troubleshooting,C,3,2,1,3,0,0,600,2319,0,0,
+A_28-TS,A_28,Routine Database Maintenance Tasks,Troubleshooting,C,4,2,1,5,0,0,671,2480,0,0,

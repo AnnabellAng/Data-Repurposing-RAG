@@ -1,0 +1,22 @@
+{
+  "stichprobe": "kalibrierung",
+  "batch_id": "batch_6ade2755c8b88190be277c2eda20318d",
+  "input_file_id": "file-K5DZBMwkUVYju9GvvZStxK",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "prompt_version": "v1",
+  "submitted_at": "2026-10-25T15:59:19.197807+00:00",
+  "n_ok": 27,
+  "n_fehler": 0,
+  "tokens": {
+    "in": 43005,
+    "cached": 32552,
+    "out": 7590,
+    "reasoning": 1928
+  },
+  "kosten_usd": 0.05,
+  "modellversionen": [
+    "gpt-6.1-sol"
+  ],
+  "completed_at": "2026-10-25T16:06:50+00:00"
+}

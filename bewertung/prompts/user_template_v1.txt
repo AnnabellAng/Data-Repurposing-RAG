@@ -1,0 +1,10 @@
+QUESTION:
+{question}
+
+TEST CRITERION
+CORE: {core}
+REQUIRED: {required}
+OPTIONAL/EQUIVALENT: {optional_equivalent}
+
+ANSWER:
+{answer}

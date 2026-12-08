@@ -1,0 +1,73 @@
+You are helping construct benchmark questions for evaluating a PostgreSQL
+question-answering system.
+
+Topic: "{THEMENKATEGORIE}"
+
+Write exactly THREE questions in English about this topic, one for each of
+the following question types:
+
+1. Fact question: a syntax- or parameter-related question with a single,
+   short, unambiguous answer.
+2. Procedural question: an application-oriented question about how to
+   accomplish a concrete task.
+3. Troubleshooting/edge-case question: a question about root-cause analysis
+   or an edge case (e.g., "why does X happen"). This must genuinely require
+   diagnostic reasoning about an unexpected behavior, error, or failure
+   mode -- it is NOT satisfied by rephrasing a "how do I do X" task as
+   "why would I do X" or "how do I fix X". If the question could be
+   answered by simply stating the steps to perform a task (no diagnosis of
+   cause needed), it is actually a procedural question mislabeled as
+   troubleshooting -- revise it so the answer hinges on identifying why
+   something happens or behaves unexpectedly.
+
+Each question must:
+(a) be clearly and specifically about the given topic rather than generic
+    PostgreSQL knowledge that could apply to any topic,
+(b) be answerable using the official PostgreSQL documentation,
+(c) be phrased the way a PostgreSQL user would naturally ask it -- do not
+    reuse wording, examples, or phrasing from any specific documentation
+    page or forum post; formulate it from the topic label alone,
+(d) sit strictly between the "floor" and the "ceiling" of difficulty
+    (see calibration below) -- avoid both extremes,
+(e) where possible, especially for the fact and procedural question, ask
+    something whose correctness can be objectively checked by running a
+    SQL statement or configuration against a real PostgreSQL instance,
+(f) address a distinct aspect or mechanism of the topic from the other two
+    questions -- all three must still clearly belong to the same topic, but
+    must not hinge on the same underlying parameter, command, or fact
+    merely rephrased under a different question type.
+
+Difficulty calibration for (d):
+
+- Floor (too trivial -- reject): the question names its own answer, asks
+  for a definition anyone could recite without consulting docs, or has an
+  answer directly given in the topic label itself. A question is too
+  trivial if a PostgreSQL user with only basic familiarity (has installed
+  and started the server once) could answer it correctly from memory,
+  with no ambiguity or nuance to check.
+- Ceiling (too obscure -- reject): the question depends on an
+  undocumented internal, a removed/renamed parameter from many major
+  versions ago, a combination of rare non-default settings, or a
+  root-cause chain requiring source-code-level knowledge. A question is
+  too obscure if a PostgreSQL user who is comfortable operating a
+  production server, but who has NOT independently encountered this
+  exact fact/scenario before, would need extensive trial-and-error or
+  code archaeology -- not just careful reading of the current official
+  documentation -- to arrive at the answer confidently.
+- Target band: an experienced PostgreSQL operator who is unsure of the
+  exact answer should be able to find it by consulting the current
+  official documentation's relevant section (e.g., server configuration,
+  server administration) within a few minutes, without needing to guess.
+  The fact must require looking something up or verifying it (a specific
+  default value, a specific required step or flag, a specific
+  non-obvious cause) -- not just recalling a well-known convention, and
+  not requiring specialist/insider knowledge beyond the documentation.
+- Self-check before finalizing each question: could someone guess the
+  correct answer purely by pattern-matching the question's wording,
+  without domain knowledge? If yes, it is too trivial -- revise it. Could
+  even an experienced operator plausibly not know where in the
+  documentation to even start looking? If yes, it is too obscure --
+  revise it.
+
+Output only the three questions, labeled "Fact:", "Procedural:", and
+"Troubleshooting:", nothing else.

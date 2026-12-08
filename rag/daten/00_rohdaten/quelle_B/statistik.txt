@@ -1,0 +1,78 @@
+Quelle B (Final) - Statistik
+=============================
+Gesamtanzahl eindeutiger Threads: 3123
+Gesamt-Zeichenzahl (body+answer_body summiert ueber alle Threads): 8153840
+Duplikate (ids): 0
+Threads ohne answer_body: 0
+Threads ohne title: 0
+Threads ohne body: 0
+
+Anzahl Threads pro sample_source-Kategorie:
+  top_voted_417: 417
+  topic_jsonb: 80
+  topic_plpgsql: 80
+  topic_window-functions: 77
+  topic_common-table-expression: 73
+  topic_sequence: 73
+  topic_constraints: 72
+  topic_hstore: 70
+  topic_arrays: 69
+  topic_date: 69
+  topic_triggers: 69
+  topic_full-text-search: 68
+  topic_postgresql-performance: 68
+  topic_stored-procedures: 68
+  topic_indexing: 67
+  topic_schema: 67
+  topic_upsert: 67
+  topic_locking: 66
+  topic_libpq: 63
+  time_2008: 60
+  topic_docker: 60
+  time_2019: 58
+  time_2025: 58
+  topic_replication: 58
+  topic_vacuum: 58
+  time_2021: 55
+  time_2024: 55
+  topic_information-schema: 55
+  time_2018: 54
+  topic_backup: 54
+  topic_pg-dump: 54
+  topic_foreign-data-wrapper: 53
+  topic_partitioning: 53
+  topic_postgresql-copy: 53
+  time_2020: 52
+  topic_row-level-security: 51
+  time_2017: 50
+  topic_materialized-views: 50
+  time_2022: 49
+  time_2023: 48
+  topic_connection-pooling: 47
+  time_2016: 43
+  time_2015: 39
+  time_2014: 38
+  time_2009: 34
+  time_2026: 34
+  time_2013: 23
+  time_2010: 22
+  time_2011: 13
+  time_2012: 9
+
+Uebersprungene / ersetzte Tags:
+  citext -> kein passender SO-Tag vorhanden (0 Ergebnisse), uebersprungen
+  materialized-view (Singular) -> 0 Ergebnisse, ersetzt durch 'materialized-views' (Plural), 51 Threads erhalten
+  row-level-security -> Tag existiert und lieferte ausreichend Ergebnisse (51 Threads), keine Ersetzung noetig
+  Alle uebrigen 25 Themen-Tags aus Schritt A lieferten >=10 Ergebnisse ohne Ersetzung
+
+Technische Anmerkungen:
+  - Anonymes SE-API-Tagesquota (max. 300 Requests) wurde waehrend der Antwort-Batch-Abfragen (Schritt A/B) teilweise aufgebraucht;
+    zusaetzlich fehlte in der urspruenglichen answers-Abfrage der Parameter 'pagesize=100', wodurch die SE-API
+    (Default-Pagesize=30) pro 100er-Batch nur ca. 30 Antworten statt bis zu 100 zurueckgab. Dies fuehrte zunaechst zu 1837
+    Threads mit fehlendem answer_body. Alle 1837 fehlenden Antworten wurden in einem zweiten Durchlauf mit korrektem
+    'pagesize=100' erfolgreich nachgeladen (0 verbleibende Luecken).
+  - Beim Export aus dem Browser (get_page_text, ~50.000-Zeichen-Grenze) traten in mehreren 12er-Chunks JSON-Abschnitte auf,
+    die genau an der Zeichengrenze abgeschnitten wurden (JSONDecodeError). Alle betroffenen Chunks wurden identifiziert und
+    in kleineren Haeppchen (6 bzw. teils weniger Objekte) erneut abgerufen; keine Daten gingen verloren.
+  - Der Browser-Tab hat waehrend der Sitzung mind. einmal unerwartet Daten im window-Objekt verloren (SO-eigenes JS-Reload);
+    betroffene Zwischenergebnisse (Nischen-Tags) wurden erfolgreich neu erzeugt und sofort exportiert.

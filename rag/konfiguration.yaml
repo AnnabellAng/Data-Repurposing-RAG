@@ -1,0 +1,108 @@
+# Zentrale Konfiguration fuer die RAG-Datenpipeline (Abschnitte 4.4 und 4.5).
+# Diese Datei ist die EINZIGE Stelle, an der Pfade, Modellnamen und
+# Chunking-/Embedding-Parameter geaendert werden. Die Skripte in skripte/
+# lesen ausschliesslich hieraus, es gibt keine Konfiguration mehr im Code.
+#
+# Alle Pfade unter 'rohdaten' und 'data_dir' sind relativ zu skripte/ (dem Ordner,
+# in dem die Pipeline-Skripte liegen), siehe konfiguration.py.
+
+rohdaten:
+  # Relativ zu rag/skripte/: eine Ebene hoch nach rag/, dann daten/00_rohdaten/.
+  ordner: "../daten/00_rohdaten"
+  quelle_a:
+    ordner: quelle_A
+    unterordner:
+      - quelle_A_docs
+      - quelle_A_docs_func
+      - quelle_A_docs_ref
+    kategorisierung_csv: kategorisierung.csv
+    git_meta_docs_csv: git_metadaten_kapitel.csv
+    git_meta_ref_func_csv: git_metadaten_referenzen.csv
+  quelle_b:
+    merged_json: quelle_B/korpus.json
+
+# Zielordner fuer alle Zwischen- und Endergebnisse der Pipeline, relativ zu skripte/.
+data_dir: "../daten"
+
+# Alle Output-Pfade sind relativ zu data_dir.
+output:
+  unified:
+    quelle_a: 01_vereinheitlicht/quelle_A.json
+    quelle_b: 01_vereinheitlicht/quelle_B.json
+  chunks:
+    quelle_a: 02_chunks/quelle_A.json
+    quelle_b: 02_chunks/quelle_B.json
+  embeddings:
+    quelle_a_prefix: 03_embeddings/quelle_a
+    quelle_b_prefix: 03_embeddings/quelle_b
+  fragenkatalog: 04_fragenkatalog/fragenkatalog.json
+  experiment: 05_experiment/experiment_ergebnisse.jsonl
+  retrieval_log: 05_experiment/retrieval_log.jsonl
+
+chunking:
+  tokenizer_model: "Qwen/Qwen3-Embedding-0.6B"
+  max_tokens: 512
+  # Bewusst 0 (Abschnitt 4.4.2) -- die Packing-Logik in chunking.py
+  # unterstuetzt aktuell nur 0, ein anderer Wert wirft beim Start einen Fehler.
+  overlap_tokens: 0
+
+embedding:
+  model: "Qwen/Qwen3-Embedding-0.6B"
+  dim: 1024
+  query_instruction: "Given a question about PostgreSQL, retrieve relevant passages that answer the question"
+  seed: 42
+  batch_size: 32
+
+# Gemeinsame Kernfelder, die nach der Vereinheitlichung (Abschnitt 4.4.1) bei
+# Quelle A und Quelle B identisch vorhanden sein muessen.
+schema:
+  kernfelder: [id, quelle, titel, text, datum, autor, url, lizenz]
+
+# --- Retrieval + Generation (Abschnitt 4.5.2) ---
+retrieval:
+  top_k: 5
+
+generation:
+  # Ollama-Modell-Tag, identisch zu dem in der LLM-Kodierung der Parsons-Indikatoren (4.3.2)
+  # genutzten Modell, damit nicht ein weiterer, unkontrollierter Faktor
+  # (unterschiedliches LLM) zwischen den Analyseschritten entsteht.
+  ollama_model: "qwen3.5:9b"
+  ollama_host: "http://localhost:11434"
+  temperature: 0.7
+  top_p: 0.8
+  top_k: 20
+  min_p: 0.0
+  presence_penalty: 0.0
+  repeat_penalty: 1.0
+  # Qwen3.5 denkt standardmaessig ("thinking mode") -> explizit aus
+  think: false
+  n_runs: 5
+  # Basis-Seed fuer Reproduzierbarkeit der Wiederholungen: Durchlauf i nutzt
+  # seed + i, damit der gesamte Experiment-Durchlauf trotz Sampling bei gleicher Hardware
+  # und Ollama-Version reproduzierbar bleibt.
+  seed: 42
+  max_tokens: 1024
+  # Ollama begrenzt den Kontext standardmaessig auf 2048 Tokens und
+  # schneidet ueberschreitenden Kontext OHNE Fehlermeldung ab (stille
+  # Trunkierung). Bei k=5 Chunks x bis zu 512 Tokens (4.4.2) + System-Prompt
+  # + Frage + max_tokens Antwort kann der Gesamtbedarf 2048 leicht
+  # ueberschreiten, daher hier explizit groesser gesetzt.
+  num_ctx: 6144
+  # Fester System-Prompt fuer die Naive-RAG-Generation (Anhang Prompts):
+  # Antwort ausschliesslich auf Basis des bereitgestellten Kontexts, damit
+  # sich Retrieval- von Generation-Versagen trennen laesst.
+  keep_alive: "30m"
+  system_prompt: >-
+    You are an assistant in a knowledge management system that answers
+    questions about PostgreSQL. Answer the question using only the information
+    in the provided context. If you do not have enough information to
+    answer the question, say so instead of guessing.
+    Answer concisely and precisely. Include SQL statements or configuration
+    settings where relevant.
+  #Für Quelle C
+  system_prompt_no_context: >-
+    You are an assistant in a knowledge management system that answers
+    questions about PostgreSQL. If you do not have enough information to
+    answer the question, say so instead of guessing.
+    Answer concisely and precisely. Include SQL statements or configuration
+    settings where relevant.

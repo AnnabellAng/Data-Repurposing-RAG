@@ -1,0 +1,22 @@
+{
+  "stichprobe": "validierung",
+  "batch_id": "batch_6ade37c04e8881909516a657c6637cf3",
+  "input_file_id": "file-JmMfWGkRTdMki1FgURzhz9",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "prompt_version": "v2",
+  "submitted_at": "2026-10-25T17:09:22.207081+00:00",
+  "n_ok": 45,
+  "n_fehler": 0,
+  "tokens": {
+    "in": 76631,
+    "cached": 61830,
+    "out": 13730,
+    "reasoning": 3272
+  },
+  "kosten_usd": 0.0865,
+  "modellversionen": [
+    "gpt-6.1-sol"
+  ],
+  "completed_at": "2026-10-25T17:13:36+00:00"
+}

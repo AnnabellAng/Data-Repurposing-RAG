@@ -1,0 +1,430 @@
+doc_id_A,titel_A,best_match_similarity,best_match_doc_id_B,best_match_titel_B
+A_50,filelist.sgml,0.4447527825832367,B_7622908,DROP FUNCTION without knowing the number/type of parameters?
+A_98,Release 20,0.4613240957260132,B_12514664,PostgreSQL procedural language &quot;C&quot; not found
+A_89,OAuth Validator Modules,0.47645291686058044,B_17996957,fe_sendauth: no password supplied
+A_26,"isn — data types for international standard numbers (ISBN, EAN, UPC, etc.)",0.4911646842956543,B_23911844,Error: invalid input syntax for integer: &quot;&quot;
+A_418,Network Address Functions and Operators,0.49826526641845703,B_14218540,How to implement process partitioning on non-integer keys without CRC32?
+A_123,Release Notes,0.5293383598327637,B_761327,Hidden Features of PostgreSQL
+A_19,Documentation,0.5349187850952148,B_8037729,Completely uninstall PostgreSQL 9.0.4 from Mac OSX Lion?
+A_279,Drop Group (Description),0.5357582569122314,B_3023583,How to quickly drop a user with existing privileges
+A_14,Custom WAL Resource Managers,0.539590060710907,B_68314222,"Replication lag - exceeding max_slot_wal_keep_size, WAL segments not removed"
+A_296,Deallocate (Description),0.5414369702339172,B_51052885,"What is the difference between prepared statements and SQL or PL/pgSQL functions, in terms of their purpose?"
+A_63,Conventions,0.5447565317153931,B_38800277,What is the `&lt;&lt;-EOSQL` code block in Bash when running SQL?
+A_166,sslinfo — obtain client SSL information,0.5451622009277344,B_28228241,How to connect to a remote PostgreSQL database through SSL with Python
+A_25,Backup Manifest Format,0.5473983287811279,B_68300406,Difference between incremental backup and WAL archiving with PgBackRest
+A_403,Bit String Functions and Operators,0.5476257801055908,B_14218540,How to implement process partitioning on non-integer keys without CRC32?
+A_99,Compiling and Linking Dynamically-Loaded Functions,0.5485342144966125,B_1678381,Connect iPhone App to PostgreSQL Using Libpq
+A_273,Drop Opfamily (Description),0.5552470088005066,B_4202135,How to drop multiple tables in PostgreSQL using a wildcard
+A_165,Writing a Custom Scan Provider,0.5563753843307495,B_17582571,Is there a logically equivalent and efficient version of this query without using a CTE?
+A_384,Alter Group (Description),0.5578668713569641,B_51400905,Row level security for groups or Making rows accebile to groups
+A_320,Create Property Graph (Description),0.5580719113349915,B_8764701,"Visiting a directed graph as if it were an undirected one, using a recursive query"
+A_411,Geometric Functions and Operators,0.5630209445953369,B_10461179,K-Nearest Neighbor Query in PostGIS
+A_329,Create Group (Description),0.5657578110694885,B_51400905,Row level security for groups or Making rows accebile to groups
+A_228,Pg Checksums (Description),0.5659588575363159,B_62422298,Postgresql pg_dump for &quot;invalid page in block&quot; database does not work properly
+A_232,Move (Description),0.5662435293197632,B_16568,How to select the nth row in a SQL database table?
+A_145,Genetic Query Optimizer,0.5686437487602234,B_17582571,Is there a logically equivalent and efficient version of this query without using a CTE?
+A_79,auth_delay — pause on authentication failure,0.569186806678772,B_17996957,fe_sendauth: no password supplied
+A_111,cube — a multi-dimensional cube data type,0.5697131156921387,B_79905780,"Get row index ranges by grouped name, preserving order and gaps"
+A_293,Discard (Description),0.5706689357757568,B_79805848,create unlogged table automatically on postgres startup or atleast not lose them due to a restart
+A_190,Security Label (Description),0.5709819793701172,B_69261986,Possible to restrict PostgreSQL security definer function to RLS use?
+A_212,Pg Walsummary (Description),0.5714735388755798,B_68314222,"Replication lag - exceeding max_slot_wal_keep_size, WAL segments not removed"
+A_23,Background Worker Processes,0.5720545649528503,B_55588743,What would happen if a process established multiple PostgreSQL connections and terminated without closing them?
+A_374,Alter Property Graph (Description),0.5755689740180969,B_17770117,how to move tables from public to other schema in Postgres
+A_290,Drop Aggregate (Description),0.5777658224105835,B_30782925,PostgreSQL: Drop a function without parameters
+A_95,Regression Tests,0.5778827667236328,B_78460324,Could not figure out an ID in prisma.user.create() | Invalid Invocation | Prisma + Bunjs
+A_46,The Source Code Repository,0.5788577198982239,B_77429653,Install Postgresql on Ubuntu 18.04 Bionic (repo removed)
+A_426,TID Functions,0.5796771049499512,B_63760689,Estimating size of Postgres indexes
+A_366,Alter Statistics (Description),0.5809811949729919,B_17770117,how to move tables from public to other schema in Postgres
+A_378,Alter Operator (Description),0.5855717658996582,B_75659583,Postgresql - How to grant a user access to altering a table column?
+A_36,pg_stash_advice — store and automatically apply plan advice,0.5857244729995728,B_75763046,Did postgres vacuum improve my query plan
+A_173,earthdistance — calculate great-circle distances,0.5862996578216553,B_51029702,Foreign database request fails when custom postgres extensions are used
+A_132,spi — Server Programming Interface features/examples,0.5863767862319946,B_43894822,When we need return value from trigger procedure?
+A_146,Table Access Method Interface Definition,0.5894848108291626,B_39058213,Differentiate inserted and updated rows in UPSERT using system columns
+A_275,Drop Opclass (Description),0.5897668600082397,B_76159702,Will a column be dropped if I deleted it from information_schema.columns?
+A_348,Close (Description),0.5911297798156738,B_79688150,Do PostgreSQL cursors operate on snapshots?
+A_101,Color Support,0.591499924659729,B_78376349,Better syntax highlighting for PostgreSQL in VS Code
+A_65,Obsolete or Renamed Features,0.5916801691055298,B_761327,Hidden Features of PostgreSQL
+A_382,Alter Language (Description),0.5927680730819702,B_4368789,ERROR: must be owner of language plpgsql
+A_102,Native Language Support,0.5954568982124329,B_66052693,Copying postgresql local to remote database (both with password) - ERROR: option &quot;locale&quot; not recognized
+A_379,Alter Opclass (Description),0.5976778268814087,B_17770117,how to move tables from public to other schema in Postgres
+A_164,Archive Modules,0.5982432961463928,B_19407634,"In PostgreSQL 9.2, is archiving required for streaming replication?"
+A_341,Create Access Method (Description),0.5983761548995972,B_946804,Find out if user got permission to select/update/... a table/function/... in PostgreSQL
+A_252,Drop Tstemplate (Description),0.5989474058151245,B_45123689,Can a View of multiple tables be used for Full-Text-Search?
+A_24,Just-in-Time Compilation ( JIT ),0.6019054055213928,B_14982120,Change the execution plan of query in postgresql manually?
+A_260,Drop Subscription (Description),0.6033468842506409,B_54082599,On conflict delete postgres
+A_381,Alter Large Object (Description),0.6045510768890381,B_28584640,Postgresql: error &quot;must be owner of relation&quot; when changing a owner object
+A_349,Checkpoint (Description),0.6048932075500488,B_50413623,PostgreSQL LOGGED and UNLOGGED table performance comparison with LOCK TABLE usage
+A_57,lo — manage large objects,0.6066458225250244,B_13119238,Postgresql Partinioned Table Delete Trigger Fails
+A_108,Replication Progress Tracking,0.6072781085968018,B_79914938,Advance `confirmed_flush_lsn` in PostgreSQL 18 without a heartbeat table when `pgoutput` skips empty transactions
+A_323,Create Opfamily (Description),0.6073067784309387,B_50464741,How to escape question mark (?) character with Spring JpaRepository
+A_60,Bibliography,0.6095197200775146,B_216601,postgreSQL mysql oracle differences
+A_287,Drop Conversion (Description),0.6116536855697632,B_5273717,How to drop constraint by name in PostgreSQL?
+A_147,"basebackup_to_shell — example ""shell"" pg_basebackup module",0.6146966218948364,B_56196491,Postgres database backup error - special character in password
+A_269,Drop Property Graph (Description),0.6187814474105835,B_35338711,Cannot drop table users because other objects depend on it
+A_100,passwordcheck — verify password strength,0.6188148260116577,B_67265537,PostgreSQL downgrade password encryption from SCRAM to md5
+A_118,Default Roles Renamed to Predefined Roles,0.6190303564071655,B_10352695,Grant all on a specific schema in the db to a group role in PostgreSQL
+A_213,Pg Waldump (Description),0.6190726161003113,B_62422298,Postgresql pg_dump for &quot;invalid page in block&quot; database does not work properly
+A_285,Drop Domain (Description),0.619256854057312,B_35338711,Cannot drop table users because other objects depend on it
+A_74,Generic WAL Records,0.620079755783081,B_50413623,PostgreSQL LOGGED and UNLOGGED table performance comparison with LOCK TABLE usage
+A_344,Commit (Description),0.6202463507652283,B_55406735,Can a Postgres Commit Exist in Procedure that has an Exception Block?
+A_153,dict_int — example full-text search dictionary for integers,0.621219277381897,B_13342372,How to specify minimum word length in PostgreSQL full text search?
+A_393,Alter Conversion (Description),0.6213138103485107,B_25398603,PostgreSQL query to rename and change column type with single query
+A_91,pg_xlogdump renamed to pg_waldump,0.6217777132987976,B_50413623,PostgreSQL LOGGED and UNLOGGED table performance comparison with LOCK TABLE usage
+A_27,pg_prewarm — preload relation data into buffer caches,0.6218719482421875,B_9407442,Optimise PostgreSQL for fast testing
+A_291,Drop Access Method (Description),0.6234452128410339,B_35338711,Cannot drop table users because other objects depend on it
+A_121,pg_resetxlog renamed to pg_resetwal,0.6236289739608765,B_67490668,Changing &quot;wal_level&quot; on PostgreSQL 13 (via client session) is not being respected
+A_343,Commit Prepared (Description),0.6238651871681213,B_55406735,Can a Postgres Commit Exist in Procedure that has an Exception Block?
+A_422,Statistics Information Functions,0.6246495842933655,B_4138911,How to query the metadata of indexes in PostgreSQL
+A_245,Ecpg Ref (Description),0.6251296401023865,B_6151050,Why do I get compilation errors when trying to connect to postgresql with c?
+A_97,test_decoding — SQL-based test/example module for WAL logical decoding,0.6255647540092468,B_57642889,Enable logical replication on Google Cloud Postgres
+A_249,Drop User Mapping (Description),0.626259446144104,B_60329932,Postgres: How do you create a USER MAPPING for a user whose name includes a period character (&#39;.&#39;)
+A_169,RADIUS Authentication Removed,0.6268373727798462,B_64210167,Unable to connect to Postgres DB due to the authentication type 10 is not supported
+A_243,Execute (Description),0.6273728609085083,B_51052885,"What is the difference between prepared statements and SQL or PL/pgSQL functions, in terms of their purpose?"
+A_59,Legal Notice,0.6274654865264893,B_8037729,Completely uninstall PostgreSQL 9.0.4 from Mac OSX Lion?
+A_179,Unlisten (Description),0.62771075963974,B_37916489,LISTEN/NOTIFY pgconnection goes down java?
+A_324,Create Operator (Description),0.6285114288330078,B_50464741,How to escape question mark (?) character with Spring JpaRepository
+A_31,Acronyms,0.6285167932510376,B_216601,postgreSQL mysql oracle differences
+A_354,Alter User Mapping (Description),0.6287299990653992,B_60329932,Postgres: How do you create a USER MAPPING for a user whose name includes a period character (&#39;.&#39;)
+A_172,pg_receivexlog renamed to pg_receivewal,0.6291441321372986,B_57642889,Enable logical replication on Google Cloud Postgres
+A_6,amcheck — tools to verify table and index consistency,0.6298880577087402,B_63760689,Estimating size of Postgres indexes
+A_94,refint Extension Removed,0.6302379369735718,B_139884,How do I disable referential integrity in Postgres 8.2?
+A_117,pg_logicalinspect — logical decoding components inspection,0.6302937269210815,B_57642889,Enable logical replication on Google Cloud Postgres
+A_261,Drop Statistics (Description),0.630376398563385,B_76159702,Will a column be dropped if I deleted it from information_schema.columns?
+A_340,Create Aggregate (Description),0.632291316986084,B_70696840,Aggregate column from CTE cannot be used in WHERE clause in the query in PostgreSQL
+A_130,Writing a Procedural Language Handler,0.6330806612968445,B_24755468,LANGUAGE SQL vs LANGUAGE plpgsql in PostgreSQL functions
+A_414,Logical Operators,0.6338892579078674,B_76922245,SQL less/greater comparison between booleans produces unexpected results
+A_214,Pg Verifybackup (Description),0.6350437998771667,B_6341321,How to check if postgresql backup was successful?
+A_225,Pg Controldata (Description),0.6365878582000732,B_66325175,"DOCKER container with postgres, WARNING: could not open statistics file &quot;pg_stat_tmp/global.stat&quot;: Operation not permitted"
+A_257,Drop Transform (Description),0.6371943354606628,B_76159702,Will a column be dropped if I deleted it from information_schema.columns?
+A_204,Prepare Transaction (Description),0.6389790177345276,B_74846169,How bad are savepoints in PostgreSQL?
+A_274,Drop Operator (Description),0.639228343963623,B_76159702,Will a column be dropped if I deleted it from information_schema.columns?
+A_262,Drop Server (Description),0.640012800693512,B_35338711,Cannot drop table users because other objects depend on it
+A_162,A Brief History of PostgreSQL,0.6413187980651855,B_216601,postgreSQL mysql oracle differences
+A_40,seg — a datatype for line segments or floating point intervals,0.642374575138092,B_79822762,"Regex function to extract numbers from string-type values, separated by &quot;-&quot;, to get the difference of each two values"
+A_235,Load (Description),0.6428758502006531,B_68894232,Error loading psycopg2 module: Library not loaded: libpq.5.dylib
+A_62,Bug Reporting Guidelines,0.6434740424156189,B_8037729,Completely uninstall PostgreSQL 9.0.4 from Mac OSX Lion?
+A_215,Pg Rewind (Description),0.6436030864715576,B_25772845,What is a process for recovering a failed master from a slave with PostgreSQL?
+A_45,Further Information,0.6442729234695435,B_1295520,Good resources for learning PL/pgSQL?
+A_389,Alter Event Trigger (Description),0.6451955437660217,B_23488228,How to get SQL text from Postgres event trigger
+A_49,pgcrypto — cryptographic functions,0.6466857194900513,B_67265537,PostgreSQL downgrade password encryption from SCRAM to md5
+A_156,PostgreSQL Coding Conventions,0.6471487283706665,B_4877637,PostgreSQL Exception Handling
+A_136,User-Defined Aggregates,0.649109959602356,B_16992339,Why is PostgreSQL array access so much faster in C than in PL/pgSQL?
+A_359,Alter Tsdictionary (Description),0.6494116187095642,B_79899661,Add unaccent to text search
+A_152,recovery.conf file merged into postgresql.conf,0.6504753828048706,B_57596445,Manage conflicts and lag on Postgres Replication in Hot Standby with read heavy Slave
+A_244,End (Description),0.6504968404769897,B_27886306,"Does PostgreSQL count nested BEGIN and END statements, even though it doesn&#39;t support autonomous transactions?"
+A_35,intagg — integer aggregator and enumerator,0.6509531736373901,B_40443409,Postgresql IN operator Performance: List vs Subquery
+A_370,Alter Rule (Description),0.6511836647987366,B_75659583,Postgresql - How to grant a user access to altering a table column?
+A_367,Alter Server (Description),0.651285707950592,B_17770117,how to move tables from public to other schema in Postgres
+A_255,Drop Tsconfig (Description),0.6518045663833618,B_79899661,Add unaccent to text search
+A_361,Alter Trigger (Description),0.6524511575698853,B_23488228,How to get SQL text from Postgres event trigger
+A_377,Alter Opfamily (Description),0.652629017829895,B_50464741,How to escape question mark (?) character with Spring JpaRepository
+A_5,Frontend/Backend Protocol,0.6527390480041504,B_29655721,Postgres libpq how to tell if a connection has been terminated
+A_197,Repack (Description),0.6528617143630981,B_51204561,Postgres Vacuum doesnt free up space
+A_266,Drop Routine (Description),0.6537221670150757,B_43317460,PostgreSQL: dropping functions using information_scheme
+A_11,Preface,0.6537633538246155,B_1295520,Good resources for learning PL/pgSQL?
+A_289,Drop Cast (Description),0.6539474725723267,B_76159702,Will a column be dropped if I deleted it from information_schema.columns?
+A_199,Reindexdb (Description),0.6546949148178101,B_79895829,Altering varchar length on partitioned tables in PostgreSQL causes index recreation — why?
+A_143,pg_freespacemap — examine the free space map,0.6549764275550842,B_14346371,Postgresql find total disk space used by a database
+A_53,External Projects,0.6550682187080383,B_58918865,Why are there 2 libpq folders in PostgreSQL
+A_383,Alter Index (Description),0.6551410555839539,B_79895829,Altering varchar length on partitioned tables in PostgreSQL causes index recreation — why?
+A_230,Pg Amcheck (Description),0.6553817391395569,B_3318727,PostgreSQL Index Usage Analysis
+A_283,Drop Extension (Description),0.6558133363723755,B_21799956,Using psql how do I list extensions installed in a database?
+A_277,Drop Language (Description),0.6573227047920227,B_1343645,How do I delete a stored procedure in Postgresql?
+A_209,Pgtestfsync (Description),0.6576645374298096,B_12206600,How to speed up insertion performance in PostgreSQL
+A_84,User-Defined Types,0.6576688289642334,B_4016412,PostgreSQL&#39;s libpq: Encoding for binary transport of ARRAY[]-data?
+A_397,Abort (Description),0.6580911874771118,B_2979369,"DatabaseError: current transaction is aborted, commands ignored until end of transaction block?"
+A_390,Alter Domain (Description),0.6586409211158752,B_76118545,PostgreSQL : How retrieve the same constraint names when reactivation?
+A_187,Set (Description),0.6587429642677307,B_2875610,Permanently Set Postgresql Schema Path
+A_56,fuzzystrmatch — determine string similarities and distance,0.6591566205024719,B_11249635,Finding similar strings with PostgreSQL quickly
+A_282,Drop Foreign Data Wrapper (Description),0.6597762703895569,B_44964915,"foreign table, foreign sever and foreign data wrapper: how they communicate"
+A_253,Drop Tsparser (Description),0.659965455532074,B_1497895,Can I configure PostgreSQL programmatically to not eliminate stop words in full-text search?
+A_375,Alter Procedure (Description),0.6601935029029846,B_19148055,Change schema of multiple PostgreSQL functions in one operation?
+A_254,Drop Tsdictionary (Description),0.6613548398017883,B_42052173,remove stop words without stemming in postgresql
+A_71,pg_surgery — perform low-level surgery on relation data,0.6620250940322876,B_70947400,No much improvement on max transaction id after vacuum full
+A_268,Drop Publication (Description),0.6633079051971436,B_55666099,How to add new schema/table to Postgresql publication (for all tables) without downtime?
+A_30,SQL Conformance,0.6639610528945923,B_79891680,PostgreSQL - xpath to table
+A_196,Reset (Description),0.6640994548797607,B_8288823,Query a parameter (postgresql.conf setting) like &quot;max_connections&quot;
+A_110,tcn — a trigger function to notify listeners of changes to table content,0.6659395694732666,B_5412474,Using pg_notify in PostgreSQL trigger function
+A_305,Create Tsdictionary (Description),0.6665887236595154,B_10747395,&quot;to_tsquery&quot; on tsvector yields different results when using &quot;simple&quot; and &quot;english&quot;?
+A_417,Merge Support Functions,0.6666954755783081,B_4555966,MERGE syntax used to UPSERT or INSERT on duplicate UPDATE
+A_358,Alter Tsparser (Description),0.6668660640716553,B_1497895,Can I configure PostgreSQL programmatically to not eliminate stop words in full-text search?
+A_388,Alter Extension (Description),0.666998565196991,B_19148055,Change schema of multiple PostgreSQL functions in one operation?
+A_193,Rollback Prepared (Description),0.6673057079315186,B_63489949,How to roll back a transaction on error in PostgreSQL?
+A_392,Alter Database (Description),0.6676818132400513,B_17963348,How to Disconnect from a database and go back to the default database in PostgreSQL?
+A_334,Create Event Trigger (Description),0.6690844297409058,B_23488228,How to get SQL text from Postgres event trigger
+A_394,Alter Collation (Description),0.6692507863044739,B_67170865,how to sort a column which contains Semantic Version in Postgres
+A_410,Data Type Formatting Functions,0.6693684458732605,B_9094392,Get month name from number in PostgreSQL
+A_227,Pg Combinebackup (Description),0.670440673828125,B_19245632,PostgreSQL - Backup and Restore Database Tables with Partitions
+A_337,Create Conversion (Description),0.6713741421699524,B_380924,How can I change database encoding for a PostgreSQL database using sql or phpPgAdmin?
+A_288,Drop Collation (Description),0.6719654202461243,B_76159702,Will a column be dropped if I deleted it from information_schema.columns?
+A_8,User-Defined Operators,0.6721079349517822,B_50464741,How to escape question mark (?) character with Spring JpaRepository
+A_70,Write Ahead Logging for Extensions,0.6729263067245483,B_38090,How to prevent Write Ahead Logging on just one table in PostgreSQL?
+A_202,Reassign Owned (Description),0.673556387424469,B_28584640,Postgresql: error &quot;must be owner of relation&quot; when changing a owner object
+A_423,String Functions and Operators,0.674461841583252,B_23766084,Best way to check for &quot;empty or null value&quot;
+A_55,BRIN Indexes,0.6752113699913025,B_79905780,"Get row index ranges by grouped name, preserving order and gaps"
+A_357,Alter Tstemplate (Description),0.6755086779594421,B_79899661,Add unaccent to text search
+A_265,Drop Rule (Description),0.67588210105896,B_11298431,Disable DELETE on table in PostgreSQL?
+A_309,Create Tablespace (Description),0.6763345003128052,B_67651261,PostgreSQL: how to clean up full disk space after unsuccessful ALTER TABLE?
+A_185,Set Role (Description),0.6775464415550232,B_13172524,Passing user id to PostgreSQL triggers
+A_310,Create Table As (Description),0.6777492761611938,B_486154,PostgreSQL temporary tables
+A_106,pg_visibility — visibility map information and utilities,0.6777589917182922,B_70947400,No much improvement on max transaction id after vacuum full
+A_241,Fetch (Description),0.6788177490234375,B_1133944,How to limit rows in PostgreSQL SELECT
+A_37,ltree — hierarchical tree-like data type,0.679481029510498,B_79974082,JSON path query for full-text searching a value with language in another key
+A_67,tsm_system_time — the SYSTEM_TIME sampling method for TABLESAMPLE,0.6803538203239441,B_8674718,Best way to select random rows PostgreSQL
+A_238,Initdb (Description),0.6808096170425415,B_37259584,Postgres shuts down immediately when started with docker-compose
+A_308,Create Transform (Description),0.6816478967666626,B_158310,Tool for translation of Oracle PL/SQL into Postgresql PL/pgSQL
+A_83,"sepgsql — SELinux-, label-based mandatory access control (MAC) security module",0.6816858053207397,B_51498643,Row level security only on SELECT
+A_346,Clusterdb (Description),0.6821732521057129,B_761327,Hidden Features of PostgreSQL
+A_44,System Catalog Declarations and Initial Contents,0.6825274229049683,B_5625585,"SQL, Postgres OIDs, What are they and why are they useful?"
+A_92,Server Programming Interface,0.6829367280006409,B_30291124,How to call a stored procedure and get return value in Slick (using Scala)
+A_251,Drop Type (Description),0.6831836700439453,B_76159702,Will a column be dropped if I deleted it from information_schema.columns?
+A_321,Create Procedure (Description),0.6841166019439697,B_65696904,"Postgresql 11: Stored Procedure call error - To call a procedure, use CALL, Java"
+A_300,Create User Mapping (Description),0.6853721737861633,B_60329932,Postgres: How do you create a USER MAPPING for a user whose name includes a period character (&#39;.&#39;)
+A_34,The SQL Language,0.6854451298713684,B_38136854,How to use multiple WITH statements in one PostgreSQL query?
+A_313,Create Statistics (Description),0.6856561303138733,B_57558942,Fast way to count distinct column values (using an index?)
+A_18,Additional Supplied Modules and Extensions,0.6877230405807495,B_21799956,Using psql how do I list extensions installed in a database?
+A_318,Create Role (Description),0.6878142356872559,B_35254786,PostgreSQL: role is not permitted to log in
+A_184,Set Session Auth (Description),0.6879791021347046,B_13172524,Passing user id to PostgreSQL triggers
+A_372,Alter Role (Description),0.6889111995697021,B_10352695,Grant all on a specific schema in the db to a group role in PostgreSQL
+A_258,Drop Tablespace (Description),0.6890671253204346,B_27610890,drop all tables sharing the same prefix in postgres
+A_292,Do (Description),0.6891084909439087,B_2569504,How can I execute pl/pgsql code without creating a function?
+A_144,pg_walinspect — low-level WAL inspection,0.6892035603523254,B_50413623,PostgreSQL LOGGED and UNLOGGED table performance comparison with LOCK TABLE usage
+A_210,Pgbench (Description),0.689297080039978,B_8106181,Configuration parameter work_mem in PostgreSQL on Linux
+A_211,Pgarchivecleanup (Description),0.6902309060096741,B_45703167,use of archive_command in PostgreSQL streaming replication
+A_81,auto_explain — log execution plans of slow queries,0.6904453039169312,B_9063402,Get execution time of PostgreSQL query
+A_198,Release Savepoint (Description),0.6915230751037598,B_74846169,How bad are savepoints in PostgreSQL?
+A_181,Start Transaction (Description),0.6928866505622864,B_6274457,set isolation level for postgresql stored procedures
+A_387,Alter Foreign Data Wrapper (Description),0.6930012702941895,B_53736976,updating table with Postgresql Foreign data wrapper
+A_424,Subquery Expressions,0.6934747695922852,B_8463043,PostgreSQL &#39;NOT IN&#39; and subquery
+A_402,Binary String Functions and Operators,0.6936268210411072,B_34486931,What is the datatype bytea and when would I use it?
+A_335,Create Domain (Description),0.694033682346344,B_15178859,Postgres constraint ensuring one column of many is present?
+A_226,Pg Config Ref (Description),0.6942268013954163,B_21079820,How to find pg_config path
+A_301,Create User (Description),0.6943939924240112,B_57975093,Create a Superuser in postgres
+A_194,Rollback (Description),0.6945159435272217,B_44749200,Is it required to execute &#39;ROLLBACK&#39; upon error?
+A_338,Create Collation (Description),0.6949285864830017,B_44008252,What does COLLATE pg_catalog.&quot;default&quot; do on text attribute in postgres database table?
+A_362,Alter Tablespace (Description),0.6956119537353516,B_67651261,PostgreSQL: how to clean up full disk space after unsuccessful ALTER TABLE?
+A_192,Rollback To (Description),0.6960005164146423,B_74846169,How bad are savepoints in PostgreSQL?
+A_107,basic_archive — an example WAL archive module,0.6969274282455444,B_45703167,use of archive_command in PostgreSQL streaming replication
+A_248,Drop View (Description),0.697712779045105,B_23092983,Is there a postgres command to list/drop all materialized views?
+A_405,Row and Array Comparisons,0.697897732257843,B_37828398,Performance differences between equal (=) and IN with one literal value
+A_327,Create Language (Description),0.6986517906188965,B_39607334,Postgres function creation - ERROR: no language specified SQL state: 42P13
+A_135,Parallel Query,0.6994357109069824,B_75763046,Did postgres vacuum improve my query plan
+A_141,Built-in Index Access Methods,0.7004954218864441,B_78877820,"Speeding up initial ltree, GiST-indexed queries"
+A_195,Revoke (Description),0.7009052634239197,B_10352695,Grant all on a specific schema in the db to a group role in PostgreSQL
+A_116,Writing a Table Sampling Method,0.701112687587738,B_8674718,Best way to select random rows PostgreSQL
+A_336,Create Database (Description),0.7021622657775879,B_49783108,PostgreSQL 10 on Linux - LC_COLLATE locale en_US.utf-8 not valid
+A_416,Mathematical Functions and Operators,0.7023977041244507,B_79328894,How to divide two NUMERIC values and get a result that has the maximum number of digits the NUMERIC type supports?
+A_369,Alter Schema (Description),0.7027342319488525,B_27787741,How to rename a table inside a schema?
+A_217,Pg Resetwal (Description),0.7028034925460815,B_68314222,"Replication lag - exceeding max_slot_wal_keep_size, WAL segments not removed"
+A_82,How the Planner Uses Statistics,0.703240692615509,B_21964412,Partitioned table query still scanning all partitions
+A_431,Functions and Operators,0.7034797072410583,B_24773603,How to find if a function exists in PostgreSQL?
+A_174,Wait For (Description),0.7038638591766357,B_70974802,What is the difference between restart_lsn and confirmed_flush_lsn in Postgresql?
+A_218,Pg Recvlogical (Description),0.7039489150047302,B_57642889,Enable logical replication on Google Cloud Postgres
+A_142,PL/Tcl — Tcl Procedural Language,0.7040214538574219,B_24755468,LANGUAGE SQL vs LANGUAGE plpgsql in PostgreSQL functions
+A_124,Transaction Processing,0.704727053642273,B_27886306,"Does PostgreSQL count nested BEGIN and END statements, even though it doesn&#39;t support autonomous transactions?"
+A_68,Index Access Method Interface Definition,0.7047803401947021,B_46800338,Postgresql index seq scan 100 million rows
+A_13,pg_plan_advice — help the planner get the right plan,0.7047885060310364,B_17582571,Is there a logically equivalent and efficient version of this query without using a CTE?
+A_175,Values (Description),0.7049248218536377,B_23794405,Generate DEFAULT values in an UPSERT emulated with a CTE
+A_299,Create View (Description),0.7056307792663574,B_33858030,Why isn&#39;t row level security enabled for Postgres views?
+A_61,Installation from Binaries,0.7058241367340088,B_33854798,How do I install just the client tools for PostgreSQL on Windows?
+A_73,Oid2Name (Description),0.7064009308815002,B_21738408,postgresql list and order tables by size
+A_103,Large Objects,0.7066667675971985,B_24542221,Postgresql: pg_dump what are [large objects]
+A_114,SP-GiST Indexes,0.7072647213935852,B_78877820,"Speeding up initial ltree, GiST-indexed queries"
+A_325,Create Opclass (Description),0.7083718776702881,B_50464741,How to escape question mark (?) character with Spring JpaRepository
+A_347,Cluster (Description),0.7095649242401123,B_27978157,Cluster and Non cluster index in PostgreSQL
+A_395,Alter Aggregate (Description),0.7097160816192627,B_19148055,Change schema of multiple PostgreSQL functions in one operation?
+A_284,Drop Event Trigger (Description),0.7107769250869751,B_3093214,Drop ALL triggers from Postgres DB?
+A_113,Advanced Features,0.7111362814903259,B_1896102,Applying Multiple Window Functions On Same Partition
+A_406,Conditional Expressions,0.7116536498069763,B_43934155,sqlite IFNULL() in postgres
+A_421,Set Returning Functions,0.7116875648498535,B_8760419,PostgreSQL unnest() with element number
+A_39,Glossary,0.712165892124176,B_79805848,create unlogged table automatically on postgres startup or atleast not lose them due to a restart
+A_15,System Catalogs,0.7146228551864624,B_73383367,How to get value list of list partitioning table of postgresql?
+A_32,pageinspect — low-level inspection of database pages,0.7149264812469482,B_63760689,Estimating size of Postgres indexes
+A_306,Create Tsconfig (Description),0.7155923843383789,B_45123689,Can a View of multiple tables be used for Full-Text-Search?
+A_371,Alter Routine (Description),0.7163833975791931,B_19148055,Change schema of multiple PostgreSQL functions in one operation?
+A_155,Reference,0.7165942788124084,B_761327,Hidden Features of PostgreSQL
+A_41,PostgreSQL &version; Documentation,0.7174991369247437,B_1295520,Good resources for learning PL/pgSQL?
+A_206,Postgres Ref (Description),0.7183836102485657,B_37259584,Postgres shuts down immediately when started with docker-compose
+A_208,Pgtesttiming (Description),0.7188088893890381,B_9063402,Get execution time of PostgreSQL query
+A_158,B-Tree Indexes,0.7197149991989136,B_2864267,SQL indexes for &quot;not equal&quot; searches
+A_51,Interfacing Extensions to Indexes,0.7198361754417419,B_14468540,Why do Postgres Hstore indexes work for ? (operator) and not for EXIST (function)?
+A_7,Extending SQL,0.7207894325256348,B_22944621,How do I use an extension installed in a different schema?
+A_270,Drop Procedure (Description),0.7210693955421448,B_1343645,How do I delete a stored procedure in Postgresql?
+A_400,Aggregate Functions,0.7211225032806396,B_79905780,"Get row index ranges by grouped name, preserving order and gaps"
+A_364,Alter System (Description),0.7213171720504761,B_67490668,Changing &quot;wal_level&quot; on PostgreSQL 13 (via client session) is not being respected
+A_304,Create Tsparser (Description),0.7213888168334961,B_1497895,Can I configure PostgreSQL programmatically to not eliminate stop words in full-text search?
+A_115,Overview of PostgreSQL Internals,0.7220158576965332,B_17582571,Is there a logically equivalent and efficient version of this query without using a CTE?
+A_404,Comparison Functions and Operators,0.7220320701599121,B_36508815,Not equal and null in Postgres
+A_250,Drop User (Description),0.7232306599617004,B_3023583,How to quickly drop a user with existing privileges
+A_168,intarray — manipulate arrays of integers,0.7233574390411377,B_8242643,Search in integer array in Postgres
+A_271,Drop Policy (Description),0.7238858938217163,B_69144319,Unable to update row of table with Row Level Security
+A_205,Prepare (Description),0.7240868210792542,B_51052885,"What is the difference between prepared statements and SQL or PL/pgSQL functions, in terms of their purpose?"
+A_126,uuid-ossp — a UUID generator,0.7245827317237854,B_12505158,Generating a UUID in Postgres for Insert statement?
+A_355,Alter User (Description),0.7248913645744324,B_44051059,How do you change a user in PostgreSQL?
+A_149,tsm_system_rows — the SYSTEM_ROWS sampling method for TABLESAMPLE,0.7255409955978394,B_8674718,Best way to select random rows PostgreSQL
+A_137,pg_overexplain — allow EXPLAIN to dump even more details,0.725557804107666,B_117262,What is PostgreSQL explain telling me exactly?
+A_236,Listen (Description),0.7255886197090149,B_5412474,Using pg_notify in PostgreSQL trigger function
+A_66,Event Triggers,0.7282568216323853,B_23488228,How to get SQL text from Postgres event trigger
+A_239,Import Foreign Schema (Description),0.728366494178772,B_45938948,Keep PostgreSQL (FDW) Foreign Schema In-Sync
+A_376,Alter Policy (Description),0.7283689379692078,B_50052994,How Do I Insert Into a Table With Row Level Security?
+A_303,Create Tstemplate (Description),0.7286052107810974,B_45123689,Can a View of multiple tables be used for Full-Text-Search?
+A_286,Drop Database (Description),0.7306505441665649,B_7073773,How to drop PostgreSQL database through command line
+A_159,dict_xsyn — example synonym full-text search dictionary,0.7306997776031494,B_1208927,Multiple synonym dictionary matches in full-text searching
+A_297,Createuser (Description),0.7308005690574646,B_57975093,Create a Superuser in postgres
+A_356,Alter Type (Description),0.7312575578689575,B_1771543,Adding a new value to an existing ENUM Type
+A_351,Begin (Description),0.7314068078994751,B_27886306,"Does PostgreSQL count nested BEGIN and END statements, even though it doesn&#39;t support autonomous transactions?"
+A_429,Window Functions,0.7327011227607727,B_25030179,How to use a ring data structure in window functions
+A_229,Pg Basebackup (Description),0.7337803840637207,B_62653659,What is recommended way to do a PostgreSQL database backup: pg_dump or pg_basebackup?
+A_52,pg_buffercache — inspect PostgreSQL buffer cache state,0.7341292500495911,B_1216660,See and clear Postgres caches/buffers?
+A_233,Merge (Description),0.7341518402099609,B_47786828,PostgreSQL Upsert with a WHERE clause
+A_314,Create Server (Description),0.7344685792922974,B_61319954,Foreign-data wrapper &quot;postgres_fdw&quot; does not exist (even if it does)
+A_180,Truncate (Description),0.734572172164917,B_8290900,Best way to delete millions of rows by ID
+A_75,Database Physical Storage,0.734592080116272,B_63760689,Estimating size of Postgres indexes
+A_183,Set Transaction (Description),0.7347235083580017,B_6274457,set isolation level for postgresql stored procedures
+A_78,PostgreSQL Error Codes,0.7347659468650818,B_23349086,libpq: How to get the error code after a failed PGconn connection
+A_264,Drop Schema (Description),0.7347983717918396,B_27610890,drop all tables sharing the same prefix in postgres
+A_280,Drop Function (Description),0.735418438911438,B_30782925,PostgreSQL: Drop a function without parameters
+A_160,pg_stat_statements — track statistics of SQL planning and execution,0.7358291149139404,B_75763046,Did postgres vacuum improve my query plan
+A_170,Reliability and the Write-Ahead Log,0.7358551025390625,B_12206600,How to speed up insertion performance in PostgreSQL
+A_29,PL/Python — Python Procedural Language,0.7358790040016174,B_2141589,Stored Procedures in Python for PostgreSQL
+A_133,SQL Syntax,0.7361149787902832,B_8189400,PostgreSQL Dollar-Quoted Strings Constants to Prevent SQL Injection
+A_350,Call (Description),0.7363536953926086,B_67709708,PL/pgSQL: PERFORM vs CALL
+A_353,Alter View (Description),0.7363833785057068,B_62793360,ERROR: cannot alter type of a column used by a view or rule DETAIL: rule _RETURN on view depends on column &quot;status&quot;
+A_385,Alter Function (Description),0.7364196181297302,B_19148055,Change schema of multiple PostgreSQL functions in one operation?
+A_298,Createdb (Description),0.7371063828468323,B_30641512,Create database from command line in PostgreSQL
+A_345,Comment (Description),0.7372198700904846,B_272438,Setting the comment of a column to that of another column in Postgresql
+A_171,unaccent — a text search dictionary which removes diacritics,0.7388074994087219,B_79899661,Add unaccent to text search
+A_138,Procedural Languages,0.7392807006835938,B_8878063,PostgreSQL error: language &quot;plperlu&quot; does not exist
+A_161,The Information Schema,0.7396378517150879,B_38728548,List grants and privileges for a materialized view in PostgreSQL
+A_219,Pg Receivewal (Description),0.7397006154060364,B_60527214,How to limit WAL size when using Postgres Logical Replication Slot?
+A_189,Select (Description),0.739937424659729,B_19759947,PostgreSQL Partitioning. Constraint Exclusion not kicking in on SELECT
+A_20,pgrowlocks — show a table's row locking information,0.7401983141899109,B_23848638,How to list all locked rows of a table?
+A_294,Delete (Description),0.7402079701423645,B_37225041,Using WITH + DELETE clause in a single query in postgresql
+A_76,Hash Indexes,0.740478515625,B_398884,PostgreSQL HASH index
+A_96,PL/Perl — Perl Procedural Language,0.7408410310745239,B_24755468,LANGUAGE SQL vs LANGUAGE plpgsql in PostgreSQL functions
+A_295,Declare (Description),0.7418281435966492,B_79688150,Do PostgreSQL cursors operate on snapshots?
+A_90,GIN Indexes,0.7426395416259766,B_11249635,Finding similar strings with PostgreSQL quickly
+A_399,System Administration Functions,0.7427153587341309,B_761327,Hidden Features of PostgreSQL
+A_278,Drop Index (Description),0.7430084943771362,B_18101934,PostgreSQL cannot drop index on partition
+A_415,Pattern Matching,0.7434969544410706,B_5144036,Escape function for regular expression or LIKE patterns
+A_87,System Views,0.7437930107116699,B_761327,Hidden Features of PostgreSQL
+A_263,Drop Sequence (Description),0.7451211214065552,B_8265540,How to delete unused sequences?
+A_120,PostgreSQL Limits,0.7457559704780579,B_79085811,What&#39;s the maximum number OFFSET and LIMIT can accept in PostgreSQL
+A_223,Pg Ctl Ref (Description),0.745854377746582,B_17930167,PostgreSQL server won&#39;t stop
+A_80,The Rule System,0.7460911870002747,B_7463842,"Postgresql - Clean way to insert records if they don&#39;t exist, update if they do"
+A_1,Logical Decoding,0.7469252347946167,B_79914938,Advance `confirmed_flush_lsn` in PostgreSQL 18 without a heartbeat table when `pgoutput` skips empty transactions
+A_58,ECPG — Embedded SQL in C,0.7475181818008423,B_23071764,Passing C variables into SQL command
+A_93,Server Setup and Operation,0.7480841279029846,B_30778015,How to increase the max connections in postgres?
+A_317,Create Rule (Description),0.7484009265899658,B_5894142,What are PostgreSQL RULEs good for?
+A_386,Alter Foreign Table (Description),0.7494093179702759,B_17770117,how to move tables from public to other schema in Postgres
+A_281,Drop Foreign Table (Description),0.7495986223220825,B_35338711,Cannot drop table users because other objects depend on it
+A_339,Create Cast (Description),0.7498754262924194,B_14523624,"PostgreSQL ERROR: function to_tsvector(character varying, unknown) does not exist"
+A_151,Monitoring Database Activity,0.7503770589828491,B_761327,Hidden Features of PostgreSQL
+A_360,Alter Tsconfig (Description),0.7504137754440308,B_79899661,Add unaccent to text search
+A_246,Dropuser (Description),0.7506346702575684,B_3023583,How to quickly drop a user with existing privileges
+A_259,Drop Table (Description),0.7518723011016846,B_35338711,Cannot drop table users because other objects depend on it
+A_54,SQL Key Words,0.7519638538360596,B_7651417,Escaping keyword-like column names in Postgres
+A_21,Installation from Source Code,0.7519903182983398,B_19625487,Impossible to install PG gem on my Mac with Mac OS X v10.9 (Mavericks)
+A_368,Alter Sequence (Description),0.7538207173347473,B_38141544,primary key sequence does not exist
+A_331,Create Foreign Table (Description),0.7542782425880432,B_64890795,Foreign table created with inherits stuck
+A_109,Server Configuration,0.7556750774383545,B_9407442,Optimise PostgreSQL for fast testing
+A_203,Psql Ref (Description),0.7559114098548889,B_9604723,Alternate output format for psql showing one column per line with column name
+A_220,Pg Isready (Description),0.7571264505386353,B_46516584,Docker - check if postgres is ready
+A_191,Savepoint (Description),0.7575911283493042,B_74846169,How bad are savepoints in PostgreSQL?
+A_77,GiST Indexes,0.7579811215400696,B_78877820,"Speeding up initial ltree, GiST-indexed queries"
+A_302,Create Type (Description),0.7586045265197754,B_79682355,PostgreSQL &quot;_uuid&quot; data type
+A_247,Dropdb (Description),0.7587243318557739,B_7073773,How to drop PostgreSQL database through command line
+A_427,Trigger Functions,0.7589988112449646,B_8759595,"Within a trigger function, how to get which fields are being updated"
+A_352,Analyze (Description),0.7600053548812866,B_61774064,Cannot execute ANALYZE during recovery
+A_148,Queries,0.7608109712600708,B_28550679,What is the difference between LATERAL JOIN and a subquery in PostgreSQL?
+A_69,Client Authentication,0.7619118094444275,B_55038942,FATAL: password authentication failed for user &quot;postgres&quot; (postgresql 11 with pgAdmin 4)
+A_127,Range Types,0.7621133923530579,B_79905780,"Get row index ranges by grouped name, preserving order and gaps"
+A_38,Data Manipulation,0.7622377872467041,B_23794405,Generate DEFAULT values in an UPSERT emulated with a CTE
+A_408,Enum Support Functions,0.762352466583252,B_1616123,SQL query to get all values a enum can have
+A_363,Alter Table (Description),0.7629685401916504,B_17770117,how to move tables from public to other schema in Postgres
+A_412,System Information Functions and Operators,0.7632063627243042,B_24773603,How to find if a function exists in PostgreSQL?
+A_311,Create Table (Description),0.7636340260505676,B_7455839,Postgresql: Difference between table constraint and column constraint
+A_119,Vacuumlo (Description),0.7638976573944092,B_17327489,How to reclaim space occupied by unused LOBs in PostgreSQL
+A_48,Arrays,0.7641779780387878,B_8137112,Unnest array by one level
+A_112,btree_gist — GiST operator classes with B-tree behavior,0.7643429636955261,B_766488,What&#39;s the difference between B-Tree and GiST index methods (in PostgreSQL)?
+A_330,Create Function (Description),0.7647426128387451,B_24512606,Is there any formal difference at all between PostgreSQL functions with OUT parameters and with TABLE results?
+A_134,Writing a Foreign Data Wrapper,0.7655221223831177,B_39957283,"Remote query execute with postgres_fdw, using an indexes"
+A_401,Array Functions and Operators,0.7655910849571228,B_34848009,Check if NULL exists in Postgres array
+A_140,Database Roles,0.7658794522285461,B_22483555,PostgreSQL: Give all permissions to a user on a PostgreSQL database
+A_88,pgstattuple — obtain tuple-level statistics,0.7661033868789673,B_27041462,n_dead_tup vs dead_tuple_count in postgresql?
+A_365,Alter Subscription (Description),0.7661755681037903,B_39122431,Pglogical replication sets not working as expected
+A_430,XML Functions,0.7667087316513062,B_79891680,PostgreSQL - xpath to table
+A_316,Create Schema (Description),0.7668395638465881,B_43979392,postgres: schema does not exist when creating a table
+A_221,Pg Dumpall (Description),0.7674000263214111,B_7359827,Creating a database dump for specific tables and entries Postgres
+A_105,Composite Types,0.7691261768341064,B_7711432,How to set value of composite variable field using dynamic SQL
+A_319,Create Publication (Description),0.7691693305969238,B_55666099,How to add new schema/table to Postgresql publication (for all tables) without downtime?
+A_125,Managing Databases,0.7704282999038696,B_2370525,Default database named postgres on Postgresql server
+A_47,Data Types,0.7706249952316284,B_32072916,PostgreSQL syntax error in parameterized query on &quot;date $1&quot;
+A_43,Type Conversion,0.7713631987571716,B_79029325,Why does an operation on real and a numeric inputs result in a double precision?
+A_157,libpq — C Library,0.7730576395988464,B_6151050,Why do I get compilation errors when trying to connect to postgresql with c?
+A_240,Grant (Description),0.7739259004592896,B_10352695,Grant all on a specific schema in the db to a group role in PostgreSQL
+A_3,citext — a case-insensitive character string type,0.7755534648895264,B_4482206,PostgreSQL: Case insensitive string comparison
+A_419,Range/Multirange Functions and Operators,0.7759373188018799,B_79905780,"Get row index ranges by grouped name, preserving order and gaps"
+A_128,Localization,0.7771863341331482,B_66052693,Copying postgresql local to remote database (both with password) - ERROR: option &quot;locale&quot; not recognized
+A_256,Drop Trigger (Description),0.7773080468177795,B_3093214,Drop ALL triggers from Postgres DB?
+A_104,User-Defined Functions,0.7773659825325012,B_24755468,LANGUAGE SQL vs LANGUAGE plpgsql in PostgreSQL functions
+A_272,Drop Owned (Description),0.7780581712722778,B_51256454,Cannot drop PostgreSQL role. Error: `cannot be dropped because some objects depend on it`
+A_139,Data Definition,0.7793745398521423,B_19759947,PostgreSQL Partitioning. Constraint Exclusion not kicking in on SELECT
+A_85,Date/Time Support,0.7797501087188721,B_9571392,Ignoring time zones for Postgres timestamps
+A_332,Create Foreign Data Wrapper (Description),0.7798317670822144,B_61319954,Foreign-data wrapper &quot;postgres_fdw&quot; does not exist (even if it does)
+A_176,Vacuumdb (Description),0.7801386713981628,B_30987217,"When should one vacuum a database, and when analyze?"
+A_4,Backup and Restore,0.7804679870605469,B_45703167,use of archive_command in PostgreSQL streaming replication
+A_312,Create Subscription (Description),0.7815585732460022,B_76274208,PostgreSQL logical replication hangs on CREATE SUBSCRIPTION
+A_267,Drop Role (Description),0.7821060419082642,B_51256454,Cannot drop PostgreSQL role. Error: `cannot be dropped because some objects depend on it`
+A_326,Create Materialized View (Description),0.784112274646759,B_61262234,Change materialized view to regular view
+A_328,Create Index (Description),0.7841314077377319,B_14744931,Add datetime constraint to a PostgreSQL multi-column partial index
+A_33,dblink — connect to other PostgreSQL databases,0.7848950624465942,B_6083132,postgresql: INSERT INTO ... (SELECT * ...)
+A_150,btree_gin — GIN operator classes with B-tree behavior,0.7878189086914062,B_40409997,Postgresql BTREE_GIN index with gin_trgm_ops option?
+A_307,Create Trigger (Description),0.7884440422058105,B_24193567,FOR EACH STATEMENT trigger example in PostgreSQL
+A_242,Explain (Description),0.7896609306335449,B_59720605,Explain vs explain analyze in PostgreSQL
+A_216,Pg Restore (Description),0.7902182936668396,B_9836627,pg_restore toc error
+A_86,bloom — bloom filter index access method,0.795147180557251,B_79747980,Requesting an example where query with BRIN index runs much faster than with BTREE
+A_154,file_fdw — access data files in the server's file system,0.7983394861221313,B_79087207,PostgreSQL &quot;create foreign table&quot; (file_fdw) on files with single quotes in filename generates ERROR
+A_425,Text Search Functions and Operators,0.7983939051628113,B_25445670,Retrieving position and number of lexem occurrences from tsvector
+A_373,Alter Publication (Description),0.7992380857467651,B_55666099,How to add new schema/table to Postgresql publication (for all tables) without downtime?
+A_222,Pg Dump (Description),0.7993564605712891,B_31671244,How to dump a postgres db excluding one specific table?
+A_428,UUID Functions,0.7997825145721436,B_75869246,How to extract timestamp from UUID v7?
+A_409,Event Trigger Functions,0.80008864402771,B_23488228,How to get SQL text from Postgres event trigger
+A_122,Getting Started,0.8044453859329224,B_15301826,psql: FATAL: role &quot;postgres&quot; does not exist
+A_322,Create Policy (Description),0.8051542043685913,B_70017648,PostgreSQL RLS explicit Policies
+A_186,Set Constraints (Description),0.8052938580513,B_78675399,Why does PostgreSQL check a DEFERRABLE INITIALLY IMMEDIATE constraint after each statement?
+A_178,Update (Description),0.8060809969902039,B_13647925,Getting Affected Rows by UPDATE statement in RAW plpgsql
+A_188,Select Into (Description),0.8081023693084717,B_11979154,SELECT .. INTO to create a table in PL/pgSQL
+A_224,Pg Createsubscriber (Description),0.8083006143569946,B_76274208,PostgreSQL logical replication hangs on CREATE SUBSCRIPTION
+A_42,xml2 — XPath querying and XSLT functionality,0.8088588714599609,B_79891680,PostgreSQL - xpath to table
+A_9,PL/pgSQL — SQL Procedural Language,0.8105010390281677,B_24755468,LANGUAGE SQL vs LANGUAGE plpgsql in PostgreSQL functions
+A_207,Pgupgrade (Description),0.8127897381782532,B_46687645,Upgrade PostgreSQL from 9.6 to 10.0 on Ubuntu 16.10
+A_64,Full Text Search,0.812964141368866,B_21224257,Why does this PostgreSQL full-text search break on a different (RDS) server?
+A_407,Date/Time Functions and Operators,0.8132011890411377,B_9571392,Ignoring time zones for Postgres timestamps
+A_182,Show (Description),0.8144314289093018,B_8288823,Query a parameter (postgresql.conf setting) like &quot;max_connections&quot;
+A_333,Create Extension (Description),0.8149323463439941,B_11584749,How to create a new database with the hstore extension already installed?
+A_315,Create Sequence (Description),0.8186900615692139,B_38141544,primary key sequence does not exist
+A_177,Vacuum (Description),0.8221691846847534,B_70947400,No much improvement on max transaction id after vacuum full
+A_200,Reindex (Description),0.8237255811691284,B_79883148,virtualxid lock during reindex operation
+A_17,Logical Replication,0.8238298296928406,B_39122431,Pglogical replication sets not working as expected
+A_16,Triggers,0.8239549994468689,B_43894822,When we need return value from trigger procedure?
+A_2,pg_trgm — support for similarity of text using trigram matching,0.8271530866622925,B_75016462,How to improve or speed up Postgres query with pg_trgm?
+A_231,Notify (Description),0.8290560841560364,B_5412474,Using pg_notify in PostgreSQL trigger function
+A_380,Alter Materialized View (Description),0.8292851448059082,B_61262234,Change materialized view to regular view
+A_413,JSON Functions and Operators,0.8317264318466187,B_43718733,Couldn&#39;t identify equality operator of type json[] when using UNION
+A_234,Lock (Description),0.8324438333511353,B_44241032,"Lock table in Postgres to allow reading by other transactions, but disallow writing"
+A_12,postgres_fdw — access data stored in external PostgreSQL servers,0.8334793448448181,B_39957283,"Remote query execute with postgres_fdw, using an indexes"
+A_420,Sequence Manipulation Functions,0.8340340852737427,B_14886048,Options to retrieve the current (on a moment of running query) sequence value
+A_129,"High Availability, Load Balancing, and Replication",0.8357520699501038,B_68494742,Synchronous vs asynchronous streaming replication for Postgres with PgPool
+A_10,Indexes,0.8379702568054199,B_23166778,How to force PostgreSQL to use my index?
+A_201,Refresh Materialized View (Description),0.838882565498352,B_29437650,How can I ensure that a materialized view is always up to date?
+A_22,hstore — hstore key/value datatype,0.8407682180404663,B_8015384,How do I create an hstore from a table in postgresql?
+A_131,Concurrency Control,0.8453534245491028,B_21464406,Handling race conditions in PostgreSQL
+A_276,Drop Materialized View (Description),0.8456085324287415,B_61262234,Change materialized view to regular view
+A_167,Performance Tips,0.8471004962921143,B_75763046,Did postgres vacuum improve my query plan
+A_72,JSON Types,0.8476254940032959,B_28486192,Postgresql query array of objects in JSONB field
+A_342,Copy (Description),0.8547701239585876,B_58528828,Quoted NULL values makes PostgreSQL COPY command fail
+A_237,Insert (Description),0.8636961579322815,B_35949877,How to include excluded rows in RETURNING from INSERT ... ON CONFLICT
+A_391,Alter Default Privileges (Description),0.8661970496177673,B_10352695,Grant all on a specific schema in the db to a group role in PostgreSQL
+A_163,tablefunc — functions that return tables ( crosstab and others),0.8701861500740051,B_15506199,Dynamic alternative to pivot with CASE and GROUP BY
+A_28,Routine Database Maintenance Tasks,0.8800191283226013,B_23404235,Postgresql: database is not accepting commands to avoid wraparound data loss
