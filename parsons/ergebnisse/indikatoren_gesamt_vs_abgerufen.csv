@@ -1,0 +1,11 @@
+quelle,indikator,mittel_gesamt,n_dok_gesamt,mittel_abgerufen,n_segmente,streut_je_frage
+A,format_maschinenlesbarkeit,1.926,431,1.906,330,ja
+A,granularitaet,1.46,428,0.955,330,ja
+A,erstellungskontext,0.049,431,0.009,330,ja
+A,kontextabhaengigkeit,1.998,431,2.0,330,nein
+A,schemabindung,1.007,428,0.767,330,ja
+B,format_maschinenlesbarkeit,1.964,3123,1.967,330,ja
+B,granularitaet,1.937,3123,1.879,330,ja
+B,erstellungskontext,0.768,3123,0.8,330,ja
+B,kontextabhaengigkeit,1.905,3123,1.906,330,ja
+B,autorenschaft,0.898,3123,0.873,330,ja

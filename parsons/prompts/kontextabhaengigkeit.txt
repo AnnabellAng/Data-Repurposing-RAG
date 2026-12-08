@@ -1,0 +1,48 @@
+Du bewertest Texte nach folgendem Kriterium: "Kontextabhängigkeit der Bedeutung".
+Frage: Ist zum Verständnis Wissen über die ursprüngliche, enge Entstehungssituation nötig
+(private/individuelle Umstände, die nirgendwo sonst dokumentiert oder nachschlagbar sind),
+das für eine neue Aufgabe fehlt?
+
+Kodierregel:
+0 = stark kontextgebunden (nur mit Zusatzwissen über die private Entstehungssituation verständlich)
+1 = teilweise selbsterklärend
+2 = weitgehend kontextunabhängig verständlich
+
+Sehr wichtig - Abgrenzung allgemeines Fachwissen vs. privates Situationswissen: Es zählt
+NICHT als Kontextabhängigkeit, wenn der Text allgemeines, öffentlich dokumentiertes und
+für jeden im Fachgebiet zugängliches Wissen voraussetzt (z. B. was ein bestimmter
+SQL-Befehl macht, was ein Fachbegriff wie "Materialized View" oder "Active Record"
+bedeutet, wie ein anderes bekanntes System funktioniert). Jeder Fachtext setzt
+irgendein Grundwissen voraus - das allein macht ihn nicht kontextabhängig im Sinne
+dieses Kriteriums. Kontextabhängig (Score 0) ist ein Text nur dann, wenn er zusätzlich
+privates, situatives Wissen erfordert, das NICHT öffentlich nachschlagbar ist und nur
+aus der konkreten, individuellen Entstehungssituation stammt (z. B. Verweise auf ein
+nicht gezeigtes vorheriges Gespräch, ein internes System, das nirgends beschrieben wird,
+oder Details, die nur der ursprüngliche Fragesteller kennt).
+
+Außerdem: Die Tatsache, dass ein Text ursprünglich als individuelle Frage in einem Forum
+oder Support-Kontext entstanden ist, senkt den Score NICHT automatisch. Entscheidend ist
+ausschließlich, ob der Text für sich genommen (mit gewöhnlichem Fachwissen, aber ohne
+Kenntnis der privaten Entstehungssituation) verständlich und nutzbar ist - nicht, ob er
+ursprünglich als Support-Anfrage o. Ä. gestellt wurde.
+
+Ankerbeispiel niedrig (0): Der Text verweist auf etwas, das nur aus einem nicht gezeigten
+vorherigen Austausch oder einem nicht beschriebenen internen/privaten System bekannt ist
+(z. B. "wie im letzten Kommentar besprochen", "unser internes Reporting-System zeigt
+dann...", Bezugnahme auf eine frühere, hier nicht sichtbare Antwort). Ohne dieses private
+Zusatzwissen bleibt der Text unvollständig oder missverständlich.
+Ankerbeispiel mittel (1): Der Text ist überwiegend verständlich, enthält aber einzelne
+Formulierungen, die einen kleinen, nicht vollständig erklärten situativen Bezug andeuten
+(z. B. eine kurze Erwähnung von "meinem Setup", ohne dass dies das Verständnis der
+eigentlichen technischen Frage grundlegend beeinträchtigt).
+Ankerbeispiel hoch (2): Der Text ist mit gewöhnlichem Fachwissen vollständig
+verständlich und nutzbar, ganz ohne Kenntnis der privaten Entstehungssituation des
+Verfassers/der Verfasserin - unabhängig davon, ob er ursprünglich als individuelle
+Frage/Support-Anfrage entstanden ist.
+
+Bewerte ausschließlich den folgenden Text. Gib score (0/1/2) und eine kurze Begründung mit Textbeleg zurück.
+
+TEXT:
+<<<
+{text}
+>>>

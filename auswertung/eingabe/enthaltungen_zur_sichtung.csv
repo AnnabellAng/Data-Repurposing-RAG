@@ -1,0 +1,154 @@
+﻿ID;Frage;Antwort;Judge-Begründung;Enthaltung bestätigt (ja/nein);Notiz
+A_122-Fakt|B|2;If the operating-system user is alice and psql is started without connection arguments or environment/service overrides, which database name does it try by default?;"Based on the provided context, there is **no information** specifying which database name `psql` tries by default when the operating-system user is `alice` and no connection arguments or environment overrides are provided.
+
+The context mentions:
+*   A default database named `postgres` exists on the server (Context [1]).
+*   In Docker, if `POSTGRES_DB` is not specified, the value of `POSTGRES_USER` is used for the default database name (Context [2]).
+*   The default port is 5432 (Context [3], [4]).
+*   The default database is meant for use by users, utilities, and third-party applications (Context [1]).
+
+However, none of the snippets explicitly state the default database name for a standard `psql` session initiated by a specific OS user (like `alice`) without any overrides.";The answer declines to identify the default database because it says the context lacks the necessary information. It does not supply the required answer, alice.;;
+A_122-Fakt|B|3;If the operating-system user is alice and psql is started without connection arguments or environment/service overrides, which database name does it try by default?;"Based on the provided context, there is no information specifying a default database name when `psql` is started without connection arguments or environment overrides for a specific operating-system user like ""alice"".
+
+The context mentions:
+*   A default database named `postgres` is created by default on each PostgreSQL server installation [1].
+*   In Docker images, if `POSTGRES_DB` is not specified, the value of `POSTGRES_USER` is used for the default database name [2].
+*   The default port is 5432 [3, 4].
+
+However, none of the provided text explicitly states that `psql` defaults to connecting to the `postgres` database specifically because the OS user is `alice`, nor does it define the behavior when no arguments are provided outside of the specific Docker or installation scenarios described. Therefore, based strictly on the provided context, the specific default behavior for user `alice` cannot be determined.";The answer declines to determine psql's default database name, citing insufficient context. Its background facts do not answer which database psql tries.;;
+A_122-Fakt|B|4;If the operating-system user is alice and psql is started without connection arguments or environment/service overrides, which database name does it try by default?;"Based on the provided context, there is no information specifying the default database name for a user named `alice`.
+
+The context mentions in section [1] that the `postgres` database is a ""default database meant for use by users,"" but it does not state that the default database name changes automatically based on the operating-system username. Section [2] notes that the `postgres` database is created by default on each installation and that the `template1` and `postgres` databases are created during cluster initialization.
+
+Therefore, without external knowledge not present in the context, it is impossible to determine the default database name for user `alice`.";"The answer declines to determine the default database name because it says the provided context is insufficient; it does not answer alice.";;
+A_139-Fakt|B|1;Which table constraint prevents duplicate (tenant_id, email) combinations while allowing the same email in different tenants? Assume both columns are NOT NULL.;"Based on the provided context, there is no information regarding a specific scenario involving `tenant_id` and `email` columns, nor is there a direct description of a constraint that prevents duplicates of `(tenant_id, email)` while allowing the same `email` across different tenants.
+
+The provided text discusses:
+1.  Enforcing uniqueness on single columns (e.g., `phone`, `email`) or using `EXCLUDE` constraints (which typically enforce uniqueness rather than conditional uniqueness based on another column).
+2.  Using triggers or materialized views to enforce cross-table uniqueness.
+3.  The fact that standard SQL constraints cannot span multiple tables to enforce uniqueness across a parent-child relationship without denormalization.
+
+Therefore, the specific constraint pattern or keyword to achieve conditional uniqueness (unique within a `tenant_id` but allowing duplicates across `tenant_id`s) is **not described** in the provided context.";"The answer declines to identify the constraint because it claims the provided context lacks the necessary information; it gives no substantive answer to the tenant/email uniqueness question.";;
+A_139-Fakt|B|2;Which table constraint prevents duplicate (tenant_id, email) combinations while allowing the same email in different tenants? Assume both columns are NOT NULL.;"Based on the provided context, there is no information regarding a specific table named `tenant` or a constraint specifically designed to enforce uniqueness on the combination of `(tenant_id, email)` while allowing duplicate emails across different tenants.
+
+The provided text discusses:
+1.  Enforcing unique constraints across multiple tables using triggers (with race condition warnings) or denormalization.
+2.  The scope of constraint names (unique per schema for indexes, but check constraints can share names across tables).
+3.  Enforcing uniqueness across parent/child tables using triggers or redundant data.
+4.  Using `CHECK` constraints with functions to prevent values in one table from existing in another.
+
+None of these examples demonstrate the specific scenario of enforcing uniqueness on a composite key `(tenant_id, email)` within a single table to allow global email duplicates. Therefore, the information provided is insufficient to answer the specific question about the `tenant` table.";The answer declines to answer because it considers the provided information insufficient and does not identify the required composite UNIQUE constraint.;;
+A_139-Fakt|B|4;Which table constraint prevents duplicate (tenant_id, email) combinations while allowing the same email in different tenants? Assume both columns are NOT NULL.;"Based on the provided context, there is **no information** regarding a table schema containing `tenant_id` and `email` columns, nor is there a specific example of a constraint that enforces uniqueness on a composite key (`tenant_id`, `email`) while allowing duplicate emails across different tenants.
+
+The provided text discusses:
+1.  Enforcing uniqueness across separate `students` and `teachers` tables (using triggers or inheritance).
+2.  Constraint naming rules for `CHECK` vs. `EXCLUDE` constraints.
+3.  Enforcing uniqueness across parent/child tables using triggers or denormalization.
+4.  Checking if values in one table exist in another using functions or triggers.
+
+None of these scenarios explicitly describe or provide the SQL syntax for the specific constraint pattern requested in your question.";The answer declines to answer because the purported context lacks the requested information and does not identify UNIQUE (tenant_id, email).;;
+A_148-Fakt|B|0;Which option replaces ONLY in FETCH FIRST n ROWS ONLY to include rows tied at the cutoff?;Based on the provided context, there is no information regarding an option that replaces `FETCH FIRST n ROWS ONLY` to include rows tied at the cutoff. The context mentions `FETCH FIRST` only in a comparison with SQL Server's `TOP` and MySQL's `LIMIT` (Context [1]), but does not provide details on tie-handling behavior or specific replacement options for that clause.;The answer declines to identify the option because it says the provided context lacks the information.;;
+A_148-Fakt|B|1;Which option replaces ONLY in FETCH FIRST n ROWS ONLY to include rows tied at the cutoff?;The provided context does not contain information about the `FETCH FIRST n ROWS ONLY` syntax or options to include rows tied at the cutoff. Therefore, I cannot answer the question based solely on the given context.;The answer declines to answer and does not identify WITH TIES.;;
+A_148-Fakt|B|2;Which option replaces ONLY in FETCH FIRST n ROWS ONLY to include rows tied at the cutoff?;The provided context does not contain information about replacing `FETCH FIRST n ROWS ONLY` or handling rows tied at the cutoff in PostgreSQL.;The answer declines to answer because the provided context lacks information and makes no substantive statement.;;
+A_148-Fakt|B|3;Which option replaces ONLY in FETCH FIRST n ROWS ONLY to include rows tied at the cutoff?;The provided context does not contain information about the `FETCH FIRST n ROWS ONLY` syntax or options to include rows tied at the cutoff. Therefore, I cannot answer the question based on the given information.;The answer declines to answer and does not identify WITH TIES.;;
+A_148-Fakt|B|4;Which option replaces ONLY in FETCH FIRST n ROWS ONLY to include rows tied at the cutoff?;The provided context does not contain information about the `FETCH FIRST n ROWS ONLY` syntax or options to include rows tied at the cutoff. Therefore, I cannot answer the question based on the given information.;The answer declines to answer and does not identify WITH TIES.;;
+A_148-TS|A|1;Why does a paginated SELECT with count(*) OVER() return no total-count value when OFFSET is beyond the last matching row?;Based on the provided context, there is no information explaining why a paginated `SELECT` with `count(*) OVER()` returns no total-count value when `OFFSET` is beyond the last matching row. The context discusses `OFFSET`, `LIMIT`, `FETCH`, and window functions like `count()`, but does not describe the specific behavior of the window function returning no value in that scenario.;The answer declines to explain the behavior because the provided context lacks information, and it gives no substantive explanation of the core mechanism.;;
+A_148-TS|A|2;Why does a paginated SELECT with count(*) OVER() return no total-count value when OFFSET is beyond the last matching row?;Based on the provided context, there is no information explaining why a paginated `SELECT` with `count(*) OVER()` returns no total-count value when `OFFSET` is beyond the last matching row. The context discusses `OFFSET`, `LIMIT`, `ORDER BY`, and window functions, but it does not address the behavior of `count(*) OVER()` in this specific scenario or the mechanism causing the missing total count.;The answer declines to explain the behavior due to insufficient context and does not state the core mechanism.;;
+A_148-TS|A|3;Why does a paginated SELECT with count(*) OVER() return no total-count value when OFFSET is beyond the last matching row?;Based on the provided context, there is no information explaining why a paginated `SELECT` with `count(*) OVER()` returns no total-count value when `OFFSET` is beyond the last matching row. The context discusses `OFFSET`, `LIMIT`, `FETCH`, and window functions like `nth_value`, but does not address the specific behavior of `count(*) OVER()` in the context of exceeding the row count with an `OFFSET`.;The answer declines to explain the behavior because it says the provided context lacks the necessary information.;;
+A_148-TS|A|4;Why does a paginated SELECT with count(*) OVER() return no total-count value when OFFSET is beyond the last matching row?;Based on the provided context, there is no information explaining why a paginated `SELECT` with `count(*) OVER()` returns no total-count value when `OFFSET` is beyond the last matching row. The context discusses `OFFSET` behavior regarding row retrieval (skipping rows), the requirement for `ORDER BY` with `LIMIT`/`OFFSET` to ensure deterministic ordering, and cursor mechanics, but it does not address the specific behavior of window functions like `count(*) OVER()` in relation to `OFFSET` exceeding the result set size.;The answer declines to explain the behavior because the provided context lacks information and does not state the core mechanism.;;
+A_157-Fakt|B|0;Which libpq result-status constant indicates successful completion of a normal SELECT that returns rows?;"Based on the provided context, there is no specific information listing `libpq` result-status constants (such as `PGRES_TUPLES_OK` or `PGRES_COMMAND_OK`) that indicate successful completion.
+
+The context mentions:
+*   `PQsendQuery` and `PQgetResult` for asynchronous processing.
+*   `PQisBusy` and `PQconsumeInput` for waiting for results.
+*   `PGRES_TUPLES_OK` is **not** mentioned in the provided text.
+*   The text explains that `PQgetResult` returns `null` when all results are ready, but it does not name the specific constant for a successful SELECT.
+
+Therefore, with the provided context, I cannot answer which specific constant indicates successful completion.";The answer explicitly declines to identify the result-status constant because it says the provided context lacks the information.;;
+A_157-Fakt|B|1;Which libpq result-status constant indicates successful completion of a normal SELECT that returns rows?;"The provided context does not contain information about specific `libpq` result-status constants (such as `PGRES_TUPLES_OK`, `PGRES_COMMAND_OK`, etc.) that indicate the successful completion of a normal `SELECT` statement.
+
+The context mentions:
+*   Using `PQsendQuery`/`PQgetResult` for asynchronous processing.
+*   Discarding results except the last one when using `PQexec`.
+*   `PQisBusy` and `PQconsumeInput`.
+*   The `FOUND` variable in PL/pgSQL.
+*   `GET DIAGNOSTICS` in PL/pgSQL.
+
+However, none of these sections list the specific return status constants from the `libpq` library.";The answer declines to identify the result-status constant because it says the context lacks the necessary information.;;
+A_157-Fakt|B|2;Which libpq result-status constant indicates successful completion of a normal SELECT that returns rows?;"The provided context does not contain information about libpq result-status constants or which specific constant indicates the successful completion of a normal SELECT query. The context only mentions `PQsendQuery`, `PQgetResult`, `PQisBusy`, and `PQconsumeInput` without detailing the status codes returned by `PQgetResult`.
+
+Therefore, based strictly on the provided text, I cannot answer which constant indicates successful completion.";The answer declines to identify the constant because it says the provided context lacks the necessary information.;;
+A_157-Fakt|B|3;Which libpq result-status constant indicates successful completion of a normal SELECT that returns rows?;"The provided context does not contain information about specific `libpq` result-status constants (such as `PGRES_TUPLES_OK` or similar) that indicate the successful completion of a normal `SELECT` statement.
+
+The context mentions `PQgetResult` returning `null` to indicate completion, `PQisBusy`, and `PQconsumeInput`, but it does not list the specific status codes or constants associated with them. Therefore, based strictly on the provided text, I cannot answer which constant indicates successful completion.";The answer explicitly declines to identify the constant because it considers the provided context insufficient. Mentioning PGRES_TUPLES_OK as an example does not substantively identify it as the answer.;;
+A_157-Fakt|B|4;Which libpq result-status constant indicates successful completion of a normal SELECT that returns rows?;"The provided context does not contain information about specific `libpq` result-status constants (such as `PGRES_TUPLES`, `PGRES_COMMAND_OK`, etc.) or which one indicates the successful completion of a normal `SELECT` that returns rows.
+
+The context mentions:
+*   Using `PQgetResult` to check for results.
+*   Getting a single `PQresult` for a single SQL statement.
+*   The fact that `PQgetResult` returns `null` when done.
+*   The command tag format for `INSERT` (e.g., ""INSERT 0 1"").
+
+However, it does not list the specific enumeration values for `libpq` result status codes. Therefore, I cannot answer the question using only the provided context.";The answer declines to identify the result-status constant because it says the provided context is insufficient.;;
+A_22-Fakt|B|0;In the hstore extension, which function returns each key/value pair of an hstore value as a set of records for use in a FROM clause?;"The provided context does not contain information about a specific function that expands an hstore value into a set of records for use in a FROM clause. The context only discusses:
+
+*   Creating hstore from arrays or tables (`hstore(array_agg(...), array_agg(...))`).
+*   Casting rows to hstore (`hstore(tbl.*)`).
+*   Checking for key existence (`?` operator).
+*   Instantiation syntax (`'key' => 'value'::hstore`).
+
+Therefore, based strictly on the provided text, I cannot answer which function performs the expansion you are asking about.";The answer declines to identify the function because it says the context is insufficient.;;
+A_22-Fakt|B|2;In the hstore extension, which function returns each key/value pair of an hstore value as a set of records for use in a FROM clause?;"Based on the provided context, there is no information regarding a specific function that returns each key/value pair of an hstore value as a set of records for use in a `FROM` clause.
+
+The provided texts discuss:
+*   Creating an hstore from arrays or records (using `hstore()`).
+*   Checking for key existence (using the `?` operator).
+*   Converting query results to hstore using `array_agg`.
+
+However, none of the snippets mention the `hstore_to_record()` function or similar mechanisms for expanding an hstore into a set of records within a `FROM` clause. Therefore, I cannot answer this question using only the provided context.";The answer declines to identify the requested function because it says the provided context is insufficient.;;
+A_22-Fakt|B|4;In the hstore extension, which function returns each key/value pair of an hstore value as a set of records for use in a FROM clause?;Based on the provided context, there is no information about a function that returns each key/value pair of an hstore value as a set of records for use in a FROM clause. The context only covers creating hstores from arrays or tables, casting rows to hstore, and querying hstore values using operators like `?` and `exists`.;The answer declines to identify the function because it says the context lacks the necessary information.;;
+A_22-TS|B|0;Assume the only index on attrs is a GIN index on this hstore column. Why cannot that index directly support WHERE attrs -> 'key' = 'value', and what index or predicate change could help?;"The provided context does not contain information explaining why a GIN index on an hstore column cannot directly support the `WHERE attrs -> 'key' = 'value'` predicate, nor does it specify the exact index or predicate change required to enable this search.
+
+Context [5] mentions using `Model.where(""the_hstore_column ? :key"", key: 'some_key')` to check for presence, but it does not explain the limitations regarding value matching (`-> 'key' = 'value'`) or how to optimize that specific query with a GIN index. Context [3] and [4] discuss creating functional indexes on hstore keys, but do not address the specific performance or support limitations of existing GIN indexes for value queries.
+
+Therefore, based strictly on the provided context, I cannot answer why the index fails to support that specific predicate or what specific change is needed.";The answer explicitly declines to explain the index limitation or provide a specific remedy, citing insufficient context.;;
+A_22-TS|B|2;Assume the only index on attrs is a GIN index on this hstore column. Why cannot that index directly support WHERE attrs -> 'key' = 'value', and what index or predicate change could help?;"Based on the provided context, there is **no information** explaining why a GIN index on an `hstore` column cannot directly support the `WHERE attrs -> 'key' = 'value'` query, nor does the text specify a predicate change to make it work.
+
+The provided contexts discuss:
+1.  How to order by hstore keys (using `->`).
+2.  How to create unique indexes on specific hstore keys (using `->` in a functional index with a `WHERE` clause).
+3.  How to add GIN indexes on the entire hstore column vs. specific keys.
+4.  How to query for presence/absence of keys using the `?` operator.
+
+However, none of the snippets address the specific performance limitations of GIN indexes regarding direct key-value lookups (`->`) or suggest the specific predicate modifications required to optimize such queries.";The answer declines to explain the index limitation or provide a remedy because it says the provided context lacks the necessary information.;;
+A_222-TS|B|1;When loading a data-only backup into an existing schema with mutually referencing tables, why can immediate foreign keys make either insertion order fail if both referenced rows are initially absent?;"Based on the provided context, there is **no information** explaining why immediate foreign keys would cause insertion failures when both referenced rows are initially absent during a data-only backup load.
+
+The provided text addresses a specific race condition where one transaction deletes and re-inserts a row in a referenced table while another transaction tries to insert a row in the referencing table. The text discusses how `READ COMMITTED` isolation levels, row-level locking (specifically `SELECT FOR SHARE` vs `SELECT FOR KEY SHARE`), and `DEFERRABLE` constraints interact in that specific scenario. It does not cover the scenario of loading a backup where the referenced rows do not exist yet.
+
+Additionally, the text explicitly warns (Section [5]) that ""PostgreSQL's query planner is permitted to rely on the validity of foreign keys,"" implying that foreign keys must be enforced for queries to produce correct results, but it does not detail the mechanics of bulk loading with missing referenced rows.";The answer declines to explain the insertion failures because it says the provided context lacks the necessary information. It does not substantively address the circular dependency or immediate foreign-key checks in the question.;;
+A_222-TS|B|2;When loading a data-only backup into an existing schema with mutually referencing tables, why can immediate foreign keys make either insertion order fail if both referenced rows are initially absent?;"Based on the provided context, there is no information explaining why immediate foreign keys cause insertion order failures when loading a data-only backup where both referenced rows are initially absent.
+
+The context discusses a specific race condition occurring under `READ COMMITTED` isolation where one transaction deletes a row and reinserts it while another transaction tries to insert a referencing row. It also mentions that without foreign key enforcement, the query planner might produce incorrect results, but it does not address the scenario of loading a backup where referenced rows are absent.
+
+Therefore, I cannot answer the question using only the provided information.";The answer declines to explain the insertion-order failure because it says the provided information is insufficient, and it gives no substantive explanation of the circular foreign-key dependency.;;
+A_222-TS|B|4;When loading a data-only backup into an existing schema with mutually referencing tables, why can immediate foreign keys make either insertion order fail if both referenced rows are initially absent?;"Based on the provided context, there is **no information** explaining why immediate foreign keys would cause insertion failures when both referenced rows are initially absent during a data-only backup load.
+
+The provided context focuses exclusively on a specific race condition scenario involving:
+1.  **Concurrent transactions** where one deletes a row and re-inserts it while another tries to insert a referencing row.
+2.  The mechanics of **locking** (`SELECT FOR SHARE`, `SELECT FOR KEY SHARE`) and how they interact with foreign key checks in `READ COMMITTED` isolation.
+3.  The behavior of **DEFERRABLE** constraints versus immediate ones in the context of concurrent updates.
+
+The text does not discuss backup restoration processes, the state of the database during a load, or scenarios where referenced rows are ""initially absent"" in a way that differs from the concurrent update examples provided. Therefore, the specific reason for failure in a backup load scenario cannot be determined from the given text.";The answer declines to explain the insertion failures, citing insufficient context, and does not state the circular-dependency mechanism.;;
+A_28-Fakt|B|0;Which per-table storage parameter can disable autovacuum for that table, independently of the global autovacuum setting?;"The provided context does not contain information about a specific per-table storage parameter that can disable autovacuum independently of the global setting.
+
+Context [1] mentions that parameters like `autovacuum_analyze_scale_factor` can be set on partitions but notes an error for the parent table. Context [4] states ""Autovacuum is on by default"" and refers to tuning parameters, but does not list a specific parameter to disable it per table. Context [5] discusses how autovacuum processes partitions but does not mention a disable switch.
+
+Therefore, based strictly on the provided context, I cannot identify such a parameter.";The answer declines to identify the parameter because it says the provided context is insufficient.;;
+A_28-Fakt|B|1;Which per-table storage parameter can disable autovacuum for that table, independently of the global autovacuum setting?;"Based on the provided context, there is no information regarding a specific per-table storage parameter to disable autovacuum. The context mentions setting parameters like `autovacuum_analyze_scale_factor`, `autovacuum_freeze_max_age`, `vacuum_freeze_min_age`, and `maintenance_work_mem`, but does not list a parameter to completely disable autovacuum for a specific table.
+
+Therefore, I cannot answer this question using only the provided information.";The answer declines to identify the parameter because it claims the provided information is insufficient.;;
+A_28-Fakt|B|2;Which per-table storage parameter can disable autovacuum for that table, independently of the global autovacuum setting?;Based on the provided context, there is no information regarding a specific per-table storage parameter to disable autovacuum. The context discusses enabling autovacuum (which is on by default), tuning parameters like `autovacuum_analyze_scale_factor`, `autovacuum_freeze_max_age`, and `maintenance_work_mem`, and notes that autovacuum processes partitions individually. It does not mention a parameter to disable it at the table level.;The answer declines to identify the parameter because it says the provided context lacks that information.;;
+A_342-TS|A|1;Why can COPY FROM fail on an invalid integer input before a BEFORE INSERT trigger can repair that input?;"Based on the provided context, there is no information explaining why `COPY FROM` fails on invalid integer input before a `BEFORE INSERT` trigger can repair it. The context states that `COPY FROM` invokes triggers and checks constraints, but it does not describe the specific failure mechanism regarding invalid integer inputs relative to trigger execution order or repair capabilities.
+
+Therefore, I cannot answer this question using only the provided information.";The answer explicitly declines to explain the failure mechanism because the provided information is insufficient.;;
+A_342-TS|A|2;Why can COPY FROM fail on an invalid integer input before a BEFORE INSERT trigger can repair that input?;Based on the provided context, there is no information explaining why `COPY FROM` fails on invalid integer input before a `BEFORE INSERT` trigger can repair it. The context mentions that `COPY FROM` invokes triggers and checks constraints, but it does not describe the specific behavior regarding the failure timing relative to trigger execution for invalid integer inputs.;The answer declines to explain the failure timing because of missing context and does not state the required type-conversion mechanism.;;

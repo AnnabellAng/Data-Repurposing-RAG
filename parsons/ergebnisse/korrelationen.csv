@@ -1,0 +1,25 @@
+quelle,indikator,metrik,rho,p,n,fragen_abweichend_vom_modalwert
+A,format_maschinenlesbarkeit,Korrektheit,-0.126,0.3152,66,17
+A,format_maschinenlesbarkeit,Falschaussage,0.061,0.6243,66,17
+A,format_maschinenlesbarkeit,Context Recall,-0.116,0.3556,66,17
+A,granularitaet,Korrektheit,0.033,0.7944,66,11
+A,granularitaet,Falschaussage,-0.114,0.3619,66,11
+A,granularitaet,Context Recall,0.082,0.5122,66,11
+A,schemabindung,Korrektheit,-0.094,0.4521,66,46
+A,schemabindung,Falschaussage,0.08,0.5248,66,46
+A,schemabindung,Context Recall,0.043,0.7336,66,46
+B,format_maschinenlesbarkeit,Korrektheit,-0.026,0.8389,66,10
+B,format_maschinenlesbarkeit,Falschaussage,-0.012,0.924,66,10
+B,format_maschinenlesbarkeit,Context Recall,-0.12,0.3378,66,10
+B,granularitaet,Korrektheit,0.051,0.6856,66,25
+B,granularitaet,Falschaussage,-0.027,0.8294,66,25
+B,granularitaet,Context Recall,-0.203,0.1017,66,25
+B,erstellungskontext,Korrektheit,0.097,0.4389,66,49
+B,erstellungskontext,Falschaussage,-0.088,0.4808,66,49
+B,erstellungskontext,Context Recall,0.054,0.6678,66,49
+B,kontextabhaengigkeit,Korrektheit,0.003,0.9838,66,24
+B,kontextabhaengigkeit,Falschaussage,0.031,0.8048,66,24
+B,kontextabhaengigkeit,Context Recall,0.055,0.6638,66,24
+B,autorenschaft,Korrektheit,-0.139,0.2645,66,30
+B,autorenschaft,Falschaussage,0.214,0.0842,66,30
+B,autorenschaft,Context Recall,-0.061,0.6254,66,30

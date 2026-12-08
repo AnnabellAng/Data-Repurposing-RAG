@@ -1,0 +1,530 @@
+[
+  {
+    "frage_id": "A_139-Fakt",
+    "thema_id": "A_139",
+    "rang": 1,
+    "themenkategorie": "Data Definition",
+    "fragetyp": "Fakt",
+    "frage": "Which table constraint prevents duplicate (tenant_id, email) combinations while allowing the same email in different tenants? Assume both columns are NOT NULL."
+  },
+  {
+    "frage_id": "A_139-Proz",
+    "thema_id": "A_139",
+    "rang": 1,
+    "themenkategorie": "Data Definition",
+    "fragetyp": "Prozedural",
+    "frage": "How do you create a table column that automatically assigns an auto-incrementing 64-bit integer using standard SQL IDENTITY syntax rather than a PostgreSQL-specific data type like BIGSERIAL?"
+  },
+  {
+    "frage_id": "A_139-TS",
+    "thema_id": "A_139",
+    "rang": 1,
+    "themenkategorie": "Data Definition",
+    "fragetyp": "Troubleshooting",
+    "frage": "I added a new column with a NOT NULL constraint and a volatile default expression to a large existing table, and the ALTER TABLE statement took an unexpectedly long time and rewrote the whole table — why did that happen, and when does PostgreSQL avoid a full table rewrite for this kind of change?"
+  },
+  {
+    "frage_id": "A_122-Fakt",
+    "thema_id": "A_122",
+    "rang": 2,
+    "themenkategorie": "Getting Started",
+    "fragetyp": "Fakt",
+    "frage": "If the operating-system user is alice and psql is started without connection arguments or environment/service overrides, which database name does it try by default?"
+  },
+  {
+    "frage_id": "A_122-Proz",
+    "thema_id": "A_122",
+    "rang": 2,
+    "themenkategorie": "Getting Started",
+    "fragetyp": "Prozedural",
+    "frage": "Using the PostgreSQL command-line tools, how do I create a new database and connect to that database? Assume the server is running and my role has the required permissions."
+  },
+  {
+    "frage_id": "A_122-TS",
+    "thema_id": "A_122",
+    "rang": 2,
+    "themenkategorie": "Getting Started",
+    "fragetyp": "Troubleshooting",
+    "frage": "Why does running createdb fail with the error \"createdb: error: connection to server on socket ... failed: No such file or directory\" immediately after installing PostgreSQL on a local Linux machine?"
+  },
+  {
+    "frage_id": "A_407-Fakt",
+    "thema_id": "A_407",
+    "rang": 3,
+    "themenkategorie": "Date/Time Functions and Operators",
+    "fragetyp": "Fakt",
+    "frage": "Which date_trunc precision argument rounds a timestamp to the start of its calendar month?"
+  },
+  {
+    "frage_id": "A_407-Proz",
+    "thema_id": "A_407",
+    "rang": 3,
+    "themenkategorie": "Date/Time Functions and Operators",
+    "fragetyp": "Prozedural",
+    "frage": "How do you write a PostgreSQL query to compute the total elapsed duration in hours between two timestamp with time zone values, accounting for fractional hours?"
+  },
+  {
+    "frage_id": "A_407-TS",
+    "thema_id": "A_407",
+    "rang": 3,
+    "themenkategorie": "Date/Time Functions and Operators",
+    "fragetyp": "Troubleshooting",
+    "frage": "Why does subtracting two timestamp with time zone values in PostgreSQL sometimes produce an interval result that doesn't match the expected number of calendar days when a daylight saving time transition occurs between the two timestamps?"
+  },
+  {
+    "frage_id": "A_237-Fakt",
+    "thema_id": "A_237",
+    "rang": 4,
+    "themenkategorie": "Insert (Description)",
+    "fragetyp": "Fakt",
+    "frage": "In PostgreSQL's INSERT statement, what keyword or clause do you use to have a serial or identity column's value auto-generated instead of specifying it explicitly?"
+  },
+  {
+    "frage_id": "A_237-Proz",
+    "thema_id": "A_237",
+    "rang": 4,
+    "themenkategorie": "Insert (Description)",
+    "fragetyp": "Prozedural",
+    "frage": "How do I write an INSERT statement in PostgreSQL that inserts a new row but updates specific columns instead if a row with a conflicting unique key already exists?"
+  },
+  {
+    "frage_id": "A_237-TS",
+    "thema_id": "A_237",
+    "rang": 4,
+    "themenkategorie": "Insert (Description)",
+    "fragetyp": "Troubleshooting",
+    "frage": "Why can a FOR EACH ROW BEFORE INSERT trigger skip an insert or change the supplied column values, and how do RETURN NULL and RETURN NEW differ?"
+  },
+  {
+    "frage_id": "A_72-Fakt",
+    "thema_id": "A_72",
+    "rang": 5,
+    "themenkategorie": "JSON Types",
+    "fragetyp": "Fakt",
+    "frage": "What operator do you use to check whether a jsonb value contains a given key at the top level?"
+  },
+  {
+    "frage_id": "A_72-Proz",
+    "thema_id": "A_72",
+    "rang": 5,
+    "themenkategorie": "JSON Types",
+    "fragetyp": "Prozedural",
+    "frage": "How would you write a query to extract the value of a specific key from a jsonb column and return it as plain text rather than as JSON?"
+  },
+  {
+    "frage_id": "A_72-TS",
+    "thema_id": "A_72",
+    "rang": 5,
+    "themenkategorie": "JSON Types",
+    "fragetyp": "Troubleshooting",
+    "frage": "Why does converting a json value with duplicate object keys to jsonb lose information that json could retain?"
+  },
+  {
+    "frage_id": "A_9-Fakt",
+    "thema_id": "A_9",
+    "rang": 6,
+    "themenkategorie": "PL/pgSQL -- SQL Procedural Language",
+    "fragetyp": "Fakt",
+    "frage": "In a PL/pgSQL block, which Boolean status variable indicates whether a preceding PERFORM returned at least one row?"
+  },
+  {
+    "frage_id": "A_9-Proz",
+    "thema_id": "A_9",
+    "rang": 6,
+    "themenkategorie": "PL/pgSQL -- SQL Procedural Language",
+    "fragetyp": "Prozedural",
+    "frage": "How do you capture the number of rows processed by a DELETE or UPDATE statement inside a PL/pgSQL block and store that count in a bigint variable?"
+  },
+  {
+    "frage_id": "A_9-TS",
+    "thema_id": "A_9",
+    "rang": 6,
+    "themenkategorie": "PL/pgSQL -- SQL Procedural Language",
+    "fragetyp": "Troubleshooting",
+    "frage": "Why can EXECUTE in PL/pgSQL leave FOUND unchanged even when its dynamic query affects rows?"
+  },
+  {
+    "frage_id": "A_93-Fakt",
+    "thema_id": "A_93",
+    "rang": 7,
+    "themenkategorie": "Server Setup and Operation",
+    "fragetyp": "Fakt",
+    "frage": "Which SQL function requests a reload of server configuration files without restarting PostgreSQL?"
+  },
+  {
+    "frage_id": "A_93-Proz",
+    "thema_id": "A_93",
+    "rang": 7,
+    "themenkategorie": "Server Setup and Operation",
+    "fragetyp": "Prozedural",
+    "frage": "How do you configure a PostgreSQL server to accept remote TCP/IP connections from other hosts on the network?"
+  },
+  {
+    "frage_id": "A_93-TS",
+    "thema_id": "A_93",
+    "rang": 7,
+    "themenkategorie": "Server Setup and Operation",
+    "fragetyp": "Troubleshooting",
+    "frage": "Why can PostgreSQL report that postmaster.pid already exists, and what must be checked before treating that file as stale?"
+  },
+  {
+    "frage_id": "A_342-Fakt",
+    "thema_id": "A_342",
+    "rang": 8,
+    "themenkategorie": "Copy (Description)",
+    "fragetyp": "Fakt",
+    "frage": "In COPY text format, which default input marker represents SQL NULL when the NULL option has not been changed?"
+  },
+  {
+    "frage_id": "A_342-Proz",
+    "thema_id": "A_342",
+    "rang": 8,
+    "themenkategorie": "Copy (Description)",
+    "fragetyp": "Prozedural",
+    "frage": "How do you use server-side COPY FROM to import a semicolon-delimited CSV into an existing table while skipping its header line? Assume the server can access the file and permissions are sufficient."
+  },
+  {
+    "frage_id": "A_342-TS",
+    "thema_id": "A_342",
+    "rang": 8,
+    "themenkategorie": "Copy (Description)",
+    "fragetyp": "Troubleshooting",
+    "frage": "Why can COPY FROM fail on an invalid integer input before a BEFORE INSERT trigger can repair that input?"
+  },
+  {
+    "frage_id": "A_157-Fakt",
+    "thema_id": "A_157",
+    "rang": 9,
+    "themenkategorie": "libpq -- C Library",
+    "fragetyp": "Fakt",
+    "frage": "Which libpq result-status constant indicates successful completion of a normal SELECT that returns rows?"
+  },
+  {
+    "frage_id": "A_157-Proz",
+    "thema_id": "A_157",
+    "rang": 9,
+    "themenkategorie": "libpq -- C Library",
+    "fragetyp": "Prozedural",
+    "frage": "How do you execute a libpq query with one text-format value passed separately from the SQL string, rather than interpolating that value into SQL? Give a minimal example."
+  },
+  {
+    "frage_id": "A_157-TS",
+    "thema_id": "A_157",
+    "rang": 9,
+    "themenkategorie": "libpq -- C Library",
+    "fragetyp": "Troubleshooting",
+    "frage": "After BEGIN, a PQexec call fails and later calls report current transaction is aborted. Why does this happen, and how can I recover without reconnecting?"
+  },
+  {
+    "frage_id": "A_148-Fakt",
+    "thema_id": "A_148",
+    "rang": 10,
+    "themenkategorie": "Queries",
+    "fragetyp": "Fakt",
+    "frage": "Which option replaces ONLY in FETCH FIRST n ROWS ONLY to include rows tied at the cutoff?"
+  },
+  {
+    "frage_id": "A_148-Proz",
+    "thema_id": "A_148",
+    "rang": 10,
+    "themenkategorie": "Queries",
+    "fragetyp": "Prozedural",
+    "frage": "How do you select the row with the latest event_time for each group_id? Assume event_time is unique within each group."
+  },
+  {
+    "frage_id": "A_148-TS",
+    "thema_id": "A_148",
+    "rang": 10,
+    "themenkategorie": "Queries",
+    "fragetyp": "Troubleshooting",
+    "frage": "Why does a paginated SELECT with count(*) OVER() return no total-count value when OFFSET is beyond the last matching row?"
+  },
+  {
+    "frage_id": "A_131-Fakt",
+    "thema_id": "A_131",
+    "rang": 11,
+    "themenkategorie": "Concurrency Control",
+    "fragetyp": "Fakt",
+    "frage": "What is the default deadlock_timeout interval in PostgreSQL?"
+  },
+  {
+    "frage_id": "A_131-Proz",
+    "thema_id": "A_131",
+    "rang": 11,
+    "themenkategorie": "Concurrency Control",
+    "fragetyp": "Prozedural",
+    "frage": "How do you explicitly lock orders in EXCLUSIVE mode for the duration of a transaction, allowing plain SELECT queries from other sessions while blocking their writes?"
+  },
+  {
+    "frage_id": "A_131-TS",
+    "thema_id": "A_131",
+    "rang": 11,
+    "themenkategorie": "Concurrency Control",
+    "fragetyp": "Troubleshooting",
+    "frage": "Two concurrent SERIALIZABLE transactions read a shared condition and then update different rows. Why can one receive a serialization failure even though their row writes do not overlap?"
+  },
+  {
+    "frage_id": "A_47-Fakt",
+    "thema_id": "A_47",
+    "rang": 12,
+    "themenkategorie": "Data Types",
+    "fragetyp": "Fakt",
+    "frage": "What precision does PostgreSQL allow for a numeric column when you declare it simply as numeric, without specifying either precision or scale?"
+  },
+  {
+    "frage_id": "A_47-Proz",
+    "thema_id": "A_47",
+    "rang": 12,
+    "themenkategorie": "Data Types",
+    "fragetyp": "Prozedural",
+    "frage": "How do you define a non-null column that accepts only a fixed list of string labels, without a foreign key lookup table? Give one valid approach."
+  },
+  {
+    "frage_id": "A_47-TS",
+    "thema_id": "A_47",
+    "rang": 12,
+    "themenkategorie": "Data Types",
+    "fragetyp": "Troubleshooting",
+    "frage": "Why does TIMESTAMP '2023-10-29 02:30:00+02' keep 02:30 instead of being converted to UTC?"
+  },
+  {
+    "frage_id": "A_22-Fakt",
+    "thema_id": "A_22",
+    "rang": 13,
+    "themenkategorie": "hstore -- hstore key/value datatype",
+    "fragetyp": "Fakt",
+    "frage": "In the hstore extension, which function returns each key/value pair of an hstore value as a set of records for use in a FROM clause?"
+  },
+  {
+    "frage_id": "A_22-Proz",
+    "thema_id": "A_22",
+    "rang": 13,
+    "themenkategorie": "hstore -- hstore key/value datatype",
+    "fragetyp": "Prozedural",
+    "frage": "How do you combine two hstore values into one hstore?"
+  },
+  {
+    "frage_id": "A_22-TS",
+    "thema_id": "A_22",
+    "rang": 13,
+    "themenkategorie": "hstore -- hstore key/value datatype",
+    "fragetyp": "Troubleshooting",
+    "frage": "Assume the only index on attrs is a GIN index on this hstore column. Why cannot that index directly support WHERE attrs -> 'key' = 'value', and what index or predicate change could help?"
+  },
+  {
+    "frage_id": "A_413-Fakt",
+    "thema_id": "A_413",
+    "rang": 14,
+    "themenkategorie": "JSON Functions and Operators",
+    "fragetyp": "Fakt",
+    "frage": "Which function expands a top-level jsonb array into a set of jsonb values?"
+  },
+  {
+    "frage_id": "A_413-Proz",
+    "thema_id": "A_413",
+    "rang": 14,
+    "themenkategorie": "JSON Functions and Operators",
+    "fragetyp": "Prozedural",
+    "frage": "How do you update one nested key in a jsonb column while preserving other content? Assume that all intermediate objects on the path already exist."
+  },
+  {
+    "frage_id": "A_413-TS",
+    "thema_id": "A_413",
+    "rang": 14,
+    "themenkategorie": "JSON Functions and Operators",
+    "fragetyp": "Troubleshooting",
+    "frage": "Why can combining two jsonb objects with || replace a nested object instead of recursively merging its keys?"
+  },
+  {
+    "frage_id": "A_10-Fakt",
+    "thema_id": "A_10",
+    "rang": 15,
+    "themenkategorie": "Indexes",
+    "fragetyp": "Fakt",
+    "frage": "Which pg_trgm operator class should I use for a GiST index on text to support ILIKE searches?"
+  },
+  {
+    "frage_id": "A_10-Proz",
+    "thema_id": "A_10",
+    "rang": 15,
+    "themenkategorie": "Indexes",
+    "fragetyp": "Prozedural",
+    "frage": "How would you build a new index on a large, actively used PostgreSQL table without blocking concurrent reads, inserts, or updates?"
+  },
+  {
+    "frage_id": "A_10-TS",
+    "thema_id": "A_10",
+    "rang": 15,
+    "themenkategorie": "Indexes",
+    "fragetyp": "Troubleshooting",
+    "frage": "You have a B-tree index on a column that is frequently queried with an equality condition, but EXPLAIN shows the planner performing a sequential scan instead of using the index even though the table is large — what could cause the planner to make this choice?"
+  },
+  {
+    "frage_id": "A_48-Fakt",
+    "thema_id": "A_48",
+    "rang": 16,
+    "themenkategorie": "Arrays",
+    "fragetyp": "Fakt",
+    "frage": "What function returns the number of elements along a specified dimension of an array, and what happens if that dimension doesn't exist?"
+  },
+  {
+    "frage_id": "A_48-Proz",
+    "thema_id": "A_48",
+    "rang": 16,
+    "themenkategorie": "Arrays",
+    "fragetyp": "Prozedural",
+    "frage": "How do you declare an integer array column and insert a two-dimensional literal value? Does the declared dimension count enforce two-dimensional values?"
+  },
+  {
+    "frage_id": "A_48-TS",
+    "thema_id": "A_48",
+    "rang": 16,
+    "themenkategorie": "Arrays",
+    "fragetyp": "Troubleshooting",
+    "frage": "Why can array_agg(CASE WHEN condition THEN value ELSE NULL END) include NULL entries instead of dropping rows where the condition is false?"
+  },
+  {
+    "frage_id": "A_178-Fakt",
+    "thema_id": "A_178",
+    "rang": 17,
+    "themenkategorie": "Update (Description)",
+    "fragetyp": "Fakt",
+    "frage": "In PostgreSQL's UPDATE statement, what clause allows you to return values from modified rows without executing a separate subsequent SELECT query?"
+  },
+  {
+    "frage_id": "A_178-Proz",
+    "thema_id": "A_178",
+    "rang": 17,
+    "themenkategorie": "Update (Description)",
+    "fragetyp": "Prozedural",
+    "frage": "How can you update rows in a target PostgreSQL table by matching a shared key and pulling values from a second table?"
+  },
+  {
+    "frage_id": "A_178-TS",
+    "thema_id": "A_178",
+    "rang": 17,
+    "themenkategorie": "Update (Description)",
+    "fragetyp": "Troubleshooting",
+    "frage": "An UPDATE changes no indexed columns, but still creates new index entries. How can lack of free space on the original heap page prevent a HOT update?"
+  },
+  {
+    "frage_id": "A_222-Fakt",
+    "thema_id": "A_222",
+    "rang": 18,
+    "themenkategorie": "Pg Dump (Description)",
+    "fragetyp": "Fakt",
+    "frage": "What flag do you pass to pg_dump to have it emit INSERT statements instead of COPY for the table data?"
+  },
+  {
+    "frage_id": "A_222-Proz",
+    "thema_id": "A_222",
+    "rang": 18,
+    "themenkategorie": "Pg Dump (Description)",
+    "fragetyp": "Prozedural",
+    "frage": "How do you produce a custom-format pg_dump archive and restore it using four parallel pg_restore jobs?"
+  },
+  {
+    "frage_id": "A_222-TS",
+    "thema_id": "A_222",
+    "rang": 18,
+    "themenkategorie": "Pg Dump (Description)",
+    "fragetyp": "Troubleshooting",
+    "frage": "When loading a data-only backup into an existing schema with mutually referencing tables, why can immediate foreign keys make either insertion order fail if both referenced rows are initially absent?"
+  },
+  {
+    "frage_id": "A_167-Fakt",
+    "thema_id": "A_167",
+    "rang": 19,
+    "themenkategorie": "Performance Tips",
+    "fragetyp": "Fakt",
+    "frage": "Which SQL command refreshes a table's statistics so that the planner can make better row-count estimates?"
+  },
+  {
+    "frage_id": "A_167-Proz",
+    "thema_id": "A_167",
+    "rang": 19,
+    "themenkategorie": "Performance Tips",
+    "fragetyp": "Prozedural",
+    "frage": "How do you obtain an execution plan for a SELECT that includes measured per-node row counts and execution times, and compare them with the planner estimates?"
+  },
+  {
+    "frage_id": "A_167-TS",
+    "thema_id": "A_167",
+    "rang": 19,
+    "themenkategorie": "Performance Tips",
+    "fragetyp": "Troubleshooting",
+    "frage": "I increased work_mem for a session, but a large sort in my query plan is still reported as using an external merge with disk-based tapes instead of a quicksort in memory — why might that be happening?"
+  },
+  {
+    "frage_id": "A_64-Fakt",
+    "thema_id": "A_64",
+    "rang": 20,
+    "themenkategorie": "Full Text Search",
+    "fragetyp": "Fakt",
+    "frage": "Which PostgreSQL full-text-search operator tests whether a tsvector matches a tsquery?"
+  },
+  {
+    "frage_id": "A_64-Proz",
+    "thema_id": "A_64",
+    "rang": 20,
+    "themenkategorie": "Full Text Search",
+    "fragetyp": "Prozedural",
+    "frage": "How do you build one tsvector from title and body with title positions labelled A and body positions labelled D, using the English configuration and handling NULL text? Give the SQL expression."
+  },
+  {
+    "frage_id": "A_64-TS",
+    "thema_id": "A_64",
+    "rang": 20,
+    "themenkategorie": "Full Text Search",
+    "fragetyp": "Troubleshooting",
+    "frage": "Why can a stored tsvector built with simple fail to match to_tsquery('english', 'running'), although its source text contains running, and how can I correct this?"
+  },
+  {
+    "frage_id": "A_315-Fakt",
+    "thema_id": "A_315",
+    "rang": 21,
+    "themenkategorie": "Create Sequence (Description)",
+    "fragetyp": "Fakt",
+    "frage": "Which CREATE SEQUENCE clause controls the step between successive sequence values, rather than the size of preallocated cache blocks?"
+  },
+  {
+    "frage_id": "A_315-Proz",
+    "thema_id": "A_315",
+    "rang": 21,
+    "themenkategorie": "Create Sequence (Description)",
+    "fragetyp": "Prozedural",
+    "frage": "How do you create a standalone sequence and grant an application role the sequence privilege needed to call nextval? Assume the role already has schema access."
+  },
+  {
+    "frage_id": "A_315-TS",
+    "thema_id": "A_315",
+    "rang": 21,
+    "themenkategorie": "Create Sequence (Description)",
+    "fragetyp": "Troubleshooting",
+    "frage": "After importing explicit id values into a table with a sequence-backed default, why can a later insert using the default fail with a duplicate-key error?"
+  },
+  {
+    "frage_id": "A_28-Fakt",
+    "thema_id": "A_28",
+    "rang": 22,
+    "themenkategorie": "Routine Database Maintenance Tasks",
+    "fragetyp": "Fakt",
+    "frage": "Which per-table storage parameter can disable autovacuum for that table, independently of the global autovacuum setting?"
+  },
+  {
+    "frage_id": "A_28-Proz",
+    "thema_id": "A_28",
+    "rang": 22,
+    "themenkategorie": "Routine Database Maintenance Tasks",
+    "fragetyp": "Prozedural",
+    "frage": "How do you compact a bloated table so that unused space is returned to the operating system? Assume blocking concurrent access during maintenance is acceptable."
+  },
+  {
+    "frage_id": "A_28-TS",
+    "thema_id": "A_28",
+    "rang": 22,
+    "themenkategorie": "Routine Database Maintenance Tasks",
+    "fragetyp": "Troubleshooting",
+    "frage": "Why might autovacuum repeatedly fail to remove dead tuples from a specific table even though the autovacuum daemon is actively running and successfully vacuuming other tables?"
+  }
+]

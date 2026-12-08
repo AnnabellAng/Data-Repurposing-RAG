@@ -1,0 +1,133 @@
+frage_id,quelle,fragetyp,themenkategorie,rang,kontextabdeckung,notiz,kein_themendokument
+A_139-Fakt,A,Fakt,Data Definition,1,2,,0
+A_139-Fakt,B,Fakt,Data Definition,1,2,,0
+A_139-Proz,A,Prozedural,Data Definition,1,2,,0
+A_139-Proz,B,Prozedural,Data Definition,1,2,,0
+A_139-TS,A,Troubleshooting,Data Definition,1,2,,0
+A_139-TS,B,Troubleshooting,Data Definition,1,2,,0
+A_122-Fakt,A,Fakt,Getting Started,2,0,,1
+A_122-Fakt,B,Fakt,Getting Started,2,0,,0
+A_122-Proz,A,Prozedural,Getting Started,2,2,,0
+A_122-Proz,B,Prozedural,Getting Started,2,2,,0
+A_122-TS,A,Troubleshooting,Getting Started,2,2,Es steht zwar der Kern drin aber nicht explizit mit Unix,0
+A_122-TS,B,Troubleshooting,Getting Started,2,2,,0
+A_407-Fakt,A,Fakt,Date/Time Functions and Operators,3,2,,0
+A_407-Fakt,B,Fakt,Date/Time Functions and Operators,3,2,,0
+A_407-Proz,A,Prozedural,Date/Time Functions and Operators,3,2,"Grenzfall, da nicht explizit in Stunden ",0
+A_407-Proz,B,Prozedural,Date/Time Functions and Operators,3,2,,0
+A_407-TS,A,Troubleshooting,Date/Time Functions and Operators,3,2,Nicht explizit aber herleitbar,0
+A_407-TS,B,Troubleshooting,Date/Time Functions and Operators,3,0,,0
+A_237-Fakt,A,Fakt,Insert (Description),4,2,,0
+A_237-Fakt,B,Fakt,Insert (Description),4,2,,0
+A_237-Proz,A,Prozedural,Insert (Description),4,2,,0
+A_237-Proz,B,Prozedural,Insert (Description),4,2,,0
+A_237-TS,A,Troubleshooting,Insert (Description),4,2,,1
+A_237-TS,B,Troubleshooting,Insert (Description),4,2,,0
+A_72-Fakt,A,Fakt,JSON Types,5,2,,0
+A_72-Fakt,B,Fakt,JSON Types,5,0,nicht direkt ableitbar,0
+A_72-Proz,A,Prozedural,JSON Types,5,2,,0
+A_72-Proz,B,Prozedural,JSON Types,5,2,,0
+A_72-TS,A,Troubleshooting,JSON Types,5,2,,0
+A_72-TS,B,Troubleshooting,JSON Types,5,2,,0
+A_9-Fakt,A,Fakt,PL/pgSQL -- SQL Procedural Language,6,2,,0
+A_9-Fakt,B,Fakt,PL/pgSQL -- SQL Procedural Language,6,2,,0
+A_9-Proz,A,Prozedural,PL/pgSQL -- SQL Procedural Language,6,1,,0
+A_9-Proz,B,Prozedural,PL/pgSQL -- SQL Procedural Language,6,2,,0
+A_9-TS,A,Troubleshooting,PL/pgSQL -- SQL Procedural Language,6,2,,0
+A_9-TS,B,Troubleshooting,PL/pgSQL -- SQL Procedural Language,6,2,,0
+A_93-Fakt,A,Fakt,Server Setup and Operation,7,2,,1
+A_93-Fakt,B,Fakt,Server Setup and Operation,7,2,,0
+A_93-Proz,A,Prozedural,Server Setup and Operation,7,1,gefordert fehlt,1
+A_93-Proz,B,Prozedural,Server Setup and Operation,7,2,,0
+A_93-TS,A,Troubleshooting,Server Setup and Operation,7,1,gefordert nicht vollständig,0
+A_93-TS,B,Troubleshooting,Server Setup and Operation,7,2,,0
+A_342-Fakt,A,Fakt,Copy (Description),8,2,,0
+A_342-Fakt,B,Fakt,Copy (Description),8,2,,0
+A_342-Proz,A,Prozedural,Copy (Description),8,2,,0
+A_342-Proz,B,Prozedural,Copy (Description),8,2,,0
+A_342-TS,A,Troubleshooting,Copy (Description),8,0,,0
+A_342-TS,B,Troubleshooting,Copy (Description),8,2,,0
+A_157-Fakt,A,Fakt,libpq -- C Library,9,2,,0
+A_157-Fakt,B,Fakt,libpq -- C Library,9,0,,0
+A_157-Proz,A,Prozedural,libpq -- C Library,9,2,,0
+A_157-Proz,B,Prozedural,libpq -- C Library,9,2,,0
+A_157-TS,A,Troubleshooting,libpq -- C Library,9,2,,0
+A_157-TS,B,Troubleshooting,libpq -- C Library,9,2,,0
+A_148-Fakt,A,Fakt,Queries,10,2,,1
+A_148-Fakt,B,Fakt,Queries,10,0,,0
+A_148-Proz,A,Prozedural,Queries,10,2,,0
+A_148-Proz,B,Prozedural,Queries,10,2,,0
+A_148-TS,A,Troubleshooting,Queries,10,2,,0
+A_148-TS,B,Troubleshooting,Queries,10,2,,0
+A_131-Fakt,A,Fakt,Concurrency Control,11,2,,1
+A_131-Fakt,B,Fakt,Concurrency Control,11,2,,0
+A_131-Proz,A,Prozedural,Concurrency Control,11,2,,0
+A_131-Proz,B,Prozedural,Concurrency Control,11,2,,0
+A_131-TS,A,Troubleshooting,Concurrency Control,11,2,,0
+A_131-TS,B,Troubleshooting,Concurrency Control,11,2,,0
+A_47-Fakt,A,Fakt,Data Types,12,2,,0
+A_47-Fakt,B,Fakt,Data Types,12,2,,0
+A_47-Proz,A,Prozedural,Data Types,12,2,,1
+A_47-Proz,B,Prozedural,Data Types,12,2,,0
+A_47-TS,A,Troubleshooting,Data Types,12,2,,0
+A_47-TS,B,Troubleshooting,Data Types,12,2,,0
+A_22-Fakt,A,Fakt,hstore -- hstore key/value datatype,13,2,,0
+A_22-Fakt,B,Fakt,hstore -- hstore key/value datatype,13,0,,0
+A_22-Proz,A,Prozedural,hstore -- hstore key/value datatype,13,2,,0
+A_22-Proz,B,Prozedural,hstore -- hstore key/value datatype,13,0,,0
+A_22-TS,A,Troubleshooting,hstore -- hstore key/value datatype,13,1,,0
+A_22-TS,B,Troubleshooting,hstore -- hstore key/value datatype,13,0,"Die Bedeutung von @> wird in Segment 1 erklärt, aber dessen Unterstützung durch GIN fehlt.",0
+A_413-Fakt,A,Fakt,JSON Functions and Operators,14,2,,0
+A_413-Fakt,B,Fakt,JSON Functions and Operators,14,2,,0
+A_413-Proz,A,Prozedural,JSON Functions and Operators,14,2,,0
+A_413-Proz,B,Prozedural,JSON Functions and Operators,14,2,,0
+A_413-TS,A,Troubleshooting,JSON Functions and Operators,14,2,,0
+A_413-TS,B,Troubleshooting,JSON Functions and Operators,14,2,,0
+A_10-Fakt,A,Fakt,Indexes,15,2,,1
+A_10-Fakt,B,Fakt,Indexes,15,2,,0
+A_10-Proz,A,Prozedural,Indexes,15,1,,0
+A_10-Proz,B,Prozedural,Indexes,15,1,ie Pflicht zum Ausführen außerhalb eines Transaktionsblocks fehlt.,0
+A_10-TS,A,Troubleshooting,Indexes,15,2,,1
+A_10-TS,B,Troubleshooting,Indexes,15,2,,0
+A_48-Fakt,A,Fakt,Arrays,16,2,,0
+A_48-Fakt,B,Fakt,Arrays,16,2,,0
+A_48-Proz,A,Prozedural,Arrays,16,2,,0
+A_48-Proz,B,Prozedural,Arrays,16,2,,0
+A_48-TS,A,Troubleshooting,Arrays,16,2,,1
+A_48-TS,B,Troubleshooting,Arrays,16,2,,0
+A_178-Fakt,A,Fakt,Update (Description),17,2,,0
+A_178-Fakt,B,Fakt,Update (Description),17,2,,0
+A_178-Proz,A,Prozedural,Update (Description),17,2,,1
+A_178-Proz,B,Prozedural,Update (Description),17,2,,0
+A_178-TS,A,Troubleshooting,Update (Description),17,2,,1
+A_178-TS,B,Troubleshooting,Update (Description),17,2,,0
+A_222-Fakt,A,Fakt,Pg Dump (Description),18,2,,0
+A_222-Fakt,B,Fakt,Pg Dump (Description),18,2,,0
+A_222-Proz,A,Prozedural,Pg Dump (Description),18,2,,0
+A_222-Proz,B,Prozedural,Pg Dump (Description),18,2,,0
+A_222-TS,A,Troubleshooting,Pg Dump (Description),18,2,,1
+A_222-TS,B,Troubleshooting,Pg Dump (Description),18,2,,0
+A_167-Fakt,A,Fakt,Performance Tips,19,2,,0
+A_167-Fakt,B,Fakt,Performance Tips,19,2,,0
+A_167-Proz,A,Prozedural,Performance Tips,19,2,,0
+A_167-Proz,B,Prozedural,Performance Tips,19,0,EXPLAIN fehlt,0
+A_167-TS,A,Troubleshooting,Performance Tips,19,1,,0
+A_167-TS,B,Troubleshooting,Performance Tips,19,1,,0
+A_64-Fakt,A,Fakt,Full Text Search,20,2,,0
+A_64-Fakt,B,Fakt,Full Text Search,20,2,,0
+A_64-Proz,A,Prozedural,Full Text Search,20,2,,0
+A_64-Proz,B,Prozedural,Full Text Search,20,2,,0
+A_64-TS,A,Troubleshooting,Full Text Search,20,0,Erklärung von simple fehlt,0
+A_64-TS,B,Troubleshooting,Full Text Search,20,2,,0
+A_315-Fakt,A,Fakt,Create Sequence (Description),21,2,,0
+A_315-Fakt,B,Fakt,Create Sequence (Description),21,2,,0
+A_315-Proz,A,Prozedural,Create Sequence (Description),21,2,,0
+A_315-Proz,B,Prozedural,Create Sequence (Description),21,1,gefordertes Element fehlt,0
+A_315-TS,A,Troubleshooting,Create Sequence (Description),21,2,,0
+A_315-TS,B,Troubleshooting,Create Sequence (Description),21,2,,0
+A_28-Fakt,A,Fakt,Routine Database Maintenance Tasks,22,2,,0
+A_28-Fakt,B,Fakt,Routine Database Maintenance Tasks,22,0,Thema wird behandelt aber der explizite Command nicht,0
+A_28-Proz,A,Prozedural,Routine Database Maintenance Tasks,22,2,,0
+A_28-Proz,B,Prozedural,Routine Database Maintenance Tasks,22,2,,0
+A_28-TS,A,Troubleshooting,Routine Database Maintenance Tasks,22,2,,0
+A_28-TS,B,Troubleshooting,Routine Database Maintenance Tasks,22,2,,0

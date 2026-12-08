@@ -1,0 +1,71 @@
+{
+  "context_recall_verteilung": {
+    "A": {
+      "Fakt": {
+        "0": 1,
+        "2": 21
+      },
+      "Prozedural": {
+        "1": 3,
+        "2": 19
+      },
+      "Troubleshooting": {
+        "0": 2,
+        "1": 3,
+        "2": 17
+      }
+    },
+    "B": {
+      "Fakt": {
+        "0": 6,
+        "2": 16
+      },
+      "Prozedural": {
+        "0": 2,
+        "1": 2,
+        "2": 18
+      },
+      "Troubleshooting": {
+        "0": 2,
+        "1": 1,
+        "2": 19
+      }
+    }
+  },
+  "context_recall_A_vs_B": {
+    "gleich": 51,
+    "gleich_beide_2": 48,
+    "A_hoeher": 10,
+    "B_hoeher": 5,
+    "A2_B0": 8,
+    "A0_B2": 2,
+    "W": 30.0,
+    "p": 0.07652250047505922,
+    "p_mit_stetigkeitskorrektur": 0.0815593287443064,
+    "r_rb": 0.5
+  },
+  "A_ohne_chunk_aus_themendokument": {
+    "fragen": 13,
+    "davon_context_recall_2": 11
+  },
+  "kontext_umfang": {
+    "A": {
+      "fragen": 66,
+      "kontext_zeichen_mittel": 10447,
+      "kontext_tokens_mittel": 2271,
+      "chunk_tokens_median": 490.5,
+      "erster_treffer_aehnlichkeit_mittel": 0.724,
+      "abgerufene_chunks": 330,
+      "unterschiedliche_dokumente": 83
+    },
+    "B": {
+      "fragen": 66,
+      "kontext_zeichen_mittel": 6425,
+      "kontext_tokens_mittel": 1565,
+      "chunk_tokens_median": 320.0,
+      "erster_treffer_aehnlichkeit_mittel": 0.747,
+      "abgerufene_chunks": 330,
+      "unterschiedliche_dokumente": 267
+    }
+  }
+}

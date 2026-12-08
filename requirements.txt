@@ -1,0 +1,29 @@
+# Python 3.10
+# Installation: pip install -r requirements.txt
+# GPU-Version von torch (CUDA 12.8):
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+
+# Datenaufbereitung
+pandas==2.2.1
+numpy==1.26.4
+PyYAML==6.0.3
+beautifulsoup4==4.15.0
+lxml==6.1.1
+
+# Embedding und Retrieval
+torch==2.11.0
+transformers==5.16.1
+sentence-transformers==6.0.0
+faiss-cpu==1.15.1
+
+# Generierung (Ollama über HTTP) und Bewertung (OpenAI)
+requests==2.34.2
+openai==3.37.0
+
+# Auswertung und Abbildungen
+scipy==1.15.3
+statsmodels==0.15.0
+scikit-learn==1.7.2
+matplotlib==3.8.4
+openpyxl==3.1.5       # liest die Korrekturtabelle in auswertung/hauptauswertung.py
+tqdm==4.70.0

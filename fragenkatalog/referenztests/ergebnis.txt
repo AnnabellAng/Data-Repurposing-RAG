@@ -1,0 +1,846 @@
+Testlauf: 2026-10-11T14:49:43+00:00
+PostgreSQL 18.6 (Debian 18.6-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+18.6 (Debian 18.6-1.pgdg13+2)
+NOTICE:  database "katalog" does not exist, skipping
+NOTICE:  database "ragtest" does not exist, skipping
+NOTICE:  database "restored" does not exist, skipping
+
+###################################################################
+### A_139-Fakt
+Erwartet: erstes und zweites INSERT ok (gleiche E-Mail, anderer Tenant); drittes INSERT -> ERROR duplicate key
+-------------------------------------------------------------------
+ERROR:  duplicate key value violates unique constraint "ddl_users_tenant_id_email_key"
+DETAIL:  Key (tenant_id, email)=(1, a@x.de) already exists.
+ tenant_id | email  
+-----------+--------
+         1 | a@x.de
+         2 | a@x.de
+(2 rows)
+
+
+###################################################################
+### A_139-Proz
+Erwartet: Spaltentyp bigint, attidentity = a (ALWAYS); Werte 1, 2 automatisch vergeben
+-------------------------------------------------------------------
+ id | v 
+----+---
+  1 | x
+  2 | y
+(2 rows)
+
+  typ   | attidentity 
+--------+-------------
+ bigint | a
+(1 row)
+
+
+###################################################################
+### A_139-TS
+Erwartet: nicht-volatiler Default: relfilenode unverändert (kein Rewrite); volatiler Default (random()): relfilenode geändert (Rewrite)
+-------------------------------------------------------------------
+ attname | als_metadaten_gespeichert 
+---------+---------------------------
+ c_const | t
+(1 row)
+
+ vorher | nach_nicht_volatil | nach_volatil | kein_rewrite_bei_konstantem_default | rewrite_bei_volatilem_default 
+--------+--------------------+--------------+-------------------------------------+-------------------------------
+  16405 |              16405 |        16412 | t                                   | t
+(1 row)
+
+
+###################################################################
+### A_122-Fakt
+Erwartet: psql ohne Argumente als OS-Nutzer alice versucht Datenbank "alice" (Fehler: database "alice" does not exist)
+-------------------------------------------------------------------
+NOTICE:  role "alice" does not exist, skipping
+psql: error: connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: FATAL:  database "alice" does not exist
+--- Gegenprobe: Datenbank alice anlegen, dann erneut ohne Argumente
+alice|alice
+
+###################################################################
+### A_122-Proz
+Erwartet: createdb ragtest erfolgreich; psql -d ragtest meldet current_database = ragtest
+-------------------------------------------------------------------
+ragtest
+
+###################################################################
+### A_122-TS
+Erwartet: createdb mit falschem Socket-Verzeichnis -> 'connection to server on socket "/tmp/kein_server/.s.PGSQL.5432" failed: No such file or directory'
+-------------------------------------------------------------------
+createdb: error: connection to server on socket "/tmp/kein_server/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+--- tatsächliches Socket-Verzeichnis des Servers:
+/var/run/postgresql
+
+###################################################################
+### A_407-Fakt
+Erwartet: 2026-10-01 00:00:00
+-------------------------------------------------------------------
+     date_trunc      
+---------------------
+ 2026-10-01 00:00:00
+(1 row)
+
+
+###################################################################
+### A_407-Proz
+Erwartet: 1.5 (Stunden, mit Nachkommaanteil)
+-------------------------------------------------------------------
+      stunden       
+--------------------
+ 1.5000000000000000
+(1 row)
+
+
+###################################################################
+### A_407-TS
+Erwartet: Europe/Berlin: über Zeitumstellung März -> 23:00:00 (nicht 1 day); Oktober -> 1 day 01:00:00
+-------------------------------------------------------------------
+  maerz   |    oktober     
+----------+----------------
+ 23:00:00 | 1 day 01:00:00
+(1 row)
+
+
+###################################################################
+### A_237-Fakt
+Erwartet: alle drei Varianten (DEFAULT, Spalte weglassen, DEFAULT VALUES) vergeben automatisch id 1, 2, 3
+-------------------------------------------------------------------
+ id |         v          
+----+--------------------
+  1 | mit DEFAULT
+  2 | Spalte weggelassen
+  3 | 
+(3 rows)
+
+
+###################################################################
+### A_237-Proz
+Erwartet: nach Upsert: id 1 hat value = new (keine zweite Zeile)
+-------------------------------------------------------------------
+ id | value 
+----+-------
+  1 | new
+(1 row)
+
+
+###################################################################
+### A_237-TS
+Erwartet: Zeile 'skip' wird nicht eingefügt (RETURN NULL, INSERT 0 0); 'abc' wird verändert als 'ABC' eingefügt (RETURN NEW)
+-------------------------------------------------------------------
+INSERT 0 0
+INSERT 0 1
+  v  
+-----
+ ABC
+(1 row)
+
+
+###################################################################
+### A_72-Fakt
+Erwartet: t (Schlüssel a vorhanden, auch mit Wert null), f (c fehlt), f (a nur verschachtelt, nicht top-level)
+-------------------------------------------------------------------
+ a_toplevel | c | a_verschachtelt 
+------------+---+-----------------
+ t          | f | f
+(1 row)
+
+
+###################################################################
+### A_72-Proz
+Erwartet: Wert v, Typ text
+-------------------------------------------------------------------
+ wert | typ  
+------+------
+ v    | text
+(1 row)
+
+
+###################################################################
+### A_72-TS
+Erwartet: json behält beide Schlüssel; jsonb behält nur einen (letzten) Wert: {"a": 2}
+-------------------------------------------------------------------
+   als_json    | als_jsonb | json_zu_jsonb 
+---------------+-----------+---------------
+ {"a":1,"a":2} | {"a": 2}  | {"a": 2}
+(1 row)
+
+
+###################################################################
+### A_9-Fakt
+Erwartet: NOTICE: FOUND nach PERFORM ohne Zeile = f; nach PERFORM mit Zeile = t
+-------------------------------------------------------------------
+NOTICE:  FOUND nach PERFORM ohne Zeile = f
+NOTICE:  FOUND nach PERFORM mit Zeile  = t
+
+###################################################################
+### A_9-Proz
+Erwartet: NOTICE: 3 Zeilen, Typ bigint
+-------------------------------------------------------------------
+NOTICE:  ROW_COUNT = 3, Typ bigint
+
+###################################################################
+### A_9-TS
+Erwartet: NOTICE: FOUND bleibt f nach EXECUTE, obwohl ROW_COUNT = 3
+-------------------------------------------------------------------
+NOTICE:  FOUND nach EXECUTE = f, ROW_COUNT = 3
+
+###################################################################
+### A_93-Fakt
+Erwartet: pg_reload_conf = t
+-------------------------------------------------------------------
+ pg_reload_conf 
+----------------
+ t
+(1 row)
+
+
+###################################################################
+### A_93-Proz
+Erwartet: listen_addresses hat context = postmaster (Änderung erfordert Neustart); pg_hba.conf-Regeln vom Typ host vorhanden; pg_hba wird per Reload neu geladen
+-------------------------------------------------------------------
+       name       | setting |  context   
+------------------+---------+------------
+ listen_addresses | *       | postmaster
+(1 row)
+
+ line_number | type  |   database    | user_name |  address  |  auth_method  
+-------------+-------+---------------+-----------+-----------+---------------
+         117 | local | {all}         | {all}     |           | trust
+         119 | host  | {all}         | {all}     | 127.0.0.1 | trust
+         121 | host  | {all}         | {all}     | ::1       | trust
+         124 | local | {replication} | {all}     |           | trust
+         125 | host  | {replication} | {all}     | 127.0.0.1 | trust
+         126 | host  | {replication} | {all}     | ::1       | trust
+         128 | host  | {all}         | {all}     | all       | scram-sha-256
+(7 rows)
+
+
+###################################################################
+### A_93-TS
+Erwartet: zweiter Serverstart auf demselben Datenverzeichnis -> FATAL: lock file "postmaster.pid" already exists (Hinweis auf laufende PID)
+-------------------------------------------------------------------
+--- Inhalt postmaster.pid (Zeile 1 = PID, Zeile 2 = Datenverzeichnis):
+1
+/var/lib/postgresql/18/docker
+2026-10-11 14:49:44.775 UTC [174] FATAL:  lock file "postmaster.pid" already exists
+2026-10-11 14:49:44.775 UTC [174] HINT:  Is another postmaster (PID 1) running in data directory "/var/lib/postgresql/18/docker"?
+
+###################################################################
+### A_342-Fakt
+Erwartet: Spalte v ist NULL (ist_null = t), wenn im Textformat \N übergeben wird
+-------------------------------------------------------------------
+ id |  v   | ist_null 
+----+------+----------
+  1 |      | t
+  2 | text | f
+(2 rows)
+
+
+###################################################################
+### A_342-Proz
+Erwartet: 2 Zeilen importiert, Kopfzeile übersprungen
+-------------------------------------------------------------------
+ id | name 
+----+------
+  1 | Anna
+  2 | Ben
+(2 rows)
+
+
+###################################################################
+### A_342-TS
+Erwartet: ERROR invalid input syntax for type integer; KEINE NOTICE des Triggers (Trigger wird nie erreicht)
+-------------------------------------------------------------------
+ERROR:  invalid input syntax for type integer: "abc"
+CONTEXT:  COPY cp_trg, line 1, column n: "abc"
+ zeilen 
+--------
+      0
+(1 row)
+
+
+###################################################################
+### A_157-Fakt/Proz
+Erwartet: Status PGRES_TUPLES_OK; Ergebnis name = Anna (Parameter 42 getrennt übergeben)
+-------------------------------------------------------------------
+--- installiere gcc und libpq-dev (benötigt Internet im Container) ...
+Status: PGRES_TUPLES_OK (PGRES_TUPLES_OK? ja)
+name = Anna
+
+###################################################################
+### A_157-TS
+Erwartet: nach Fehler in expliziter Transaktion: ERROR current transaction is aborted; nach ROLLBACK funktioniert dieselbe Verbindung wieder; ROLLBACK TO SAVEPOINT ebenso
+-------------------------------------------------------------------
+ERROR:  division by zero
+ERROR:  current transaction is aborted, commands ignored until end of transaction block
+     ergebnis     
+------------------
+ nach ROLLBACK ok
+(1 row)
+
+ERROR:  division by zero
+           ergebnis            
+-------------------------------
+ nach ROLLBACK TO SAVEPOINT ok
+(1 row)
+
+
+###################################################################
+### A_148-Fakt
+Erwartet: FETCH FIRST 2 ROWS WITH TIES liefert 3 Zeilen (Gleichstand bei 20); ohne ORDER BY -> ERROR
+-------------------------------------------------------------------
+ x  
+----
+ 10
+ 20
+ 20
+(3 rows)
+
+ERROR:  WITH TIES cannot be specified without ORDER BY clause
+LINE 1: ...LUES (10),(20),(20),(30)) v(x) FETCH FIRST 2 ROWS WITH TIES;
+                                                             ^
+
+###################################################################
+### A_148-Proz
+Erwartet: je group_id genau eine Zeile mit spätester event_time: g1 -> 03:00, g2 -> 05:00 (beide Varianten gleich)
+-------------------------------------------------------------------
+ group_id |     event_time      | info 
+----------+---------------------+------
+ g1       | 2026-01-01 03:00:00 | b
+ g2       | 2026-01-01 05:00:00 | c
+(2 rows)
+
+ group_id |     event_time      | info 
+----------+---------------------+------
+ g1       | 2026-01-01 03:00:00 | b
+ g2       | 2026-01-01 05:00:00 | c
+(2 rows)
+
+
+###################################################################
+### A_148-TS
+Erwartet: OFFSET 2: Zeilen tragen total = 5; OFFSET 10: 0 Zeilen, also kein Gesamtwert
+-------------------------------------------------------------------
+ g | total 
+---+-------
+ 3 |     5
+ 4 |     5
+(2 rows)
+
+ g | total 
+---+-------
+(0 rows)
+
+
+###################################################################
+### A_131-Fakt
+Erwartet: deadlock_timeout = 1s (boot_val 1000 ms)
+-------------------------------------------------------------------
+       name       | setting | unit | boot_val 
+------------------+---------+------+----------
+ deadlock_timeout | 1000    | ms   | 1000
+(1 row)
+
+
+###################################################################
+### A_131-Proz
+Erwartet: während Sitzung 1 EXCLUSIVE hält: einfaches SELECT ok; INSERT und SELECT FOR UPDATE -> ERROR lock timeout
+-------------------------------------------------------------------
+--- plain SELECT:
+ count 
+-------
+     1
+(1 row)
+
+--- INSERT:
+ERROR:  canceling statement due to lock timeout
+LINE 1: SET lock_timeout='1s'; INSERT INTO orders VALUES (2);
+                                           ^
+--- SELECT FOR UPDATE:
+ERROR:  canceling statement due to lock timeout
+LINE 1: SET lock_timeout='1s'; SELECT * FROM orders FOR UPDATE;
+                                             ^
+
+###################################################################
+### A_131-TS
+Erwartet: eine der beiden SERIALIZABLE-Transaktionen scheitert mit 'could not serialize access due to read/write dependencies', obwohl verschiedene Zeilen aktualisiert werden
+-------------------------------------------------------------------
+--- Transaktion 1:
+(kein Fehler)
+--- Transaktion 2:
+ERROR:  could not serialize access due to read/write dependencies among transactions
+DETAIL:  Reason code: Canceled on identification as a pivot, during write.
+ id | on_call 
+----+---------
+  1 | f
+  2 | t
+(2 rows)
+
+
+###################################################################
+### A_47-Fakt
+Erwartet: Werte werden ohne feste Skala gespeichert (unterschiedliche scale); 131072 Vorkommastellen ok, 131073 -> ERROR; 16383 Nachkommastellen ok, 16384 -> ERROR
+-------------------------------------------------------------------
+                x                 | scale 
+----------------------------------+-------
+                              1.5 |     1
+ 1.123456789012345678901234567890 |    30
+   123456789012345678901234567890 |     0
+(3 rows)
+
+ vorkomma_131072_ok 
+--------------------
+             131072
+(1 row)
+
+ERROR:  value overflows numeric format
+ nachkomma_16383_ok 
+--------------------
+              16383
+(1 row)
+
+ERROR:  value overflows numeric format
+
+###################################################################
+### A_47-Proz
+Erwartet: open ok; foo -> ERROR check constraint; NULL -> ERROR not-null (CHECK-Variante); ENUM-Variante analog
+-------------------------------------------------------------------
+ERROR:  new row for relation "dt_status" violates check constraint "dt_status_status_check"
+DETAIL:  Failing row contains (foo).
+ERROR:  null value in column "status" of relation "dt_status" violates not-null constraint
+DETAIL:  Failing row contains (null).
+ERROR:  invalid input value for enum dt_state: "foo"
+LINE 1: INSERT INTO dt_status2 VALUES ('foo');
+                                       ^
+
+###################################################################
+### A_47-TS
+Erwartet: TIMESTAMP ... +02 -> 2023-10-29 02:30:00 (Offset ignoriert); TIMESTAMPTZ ... +02 in UTC -> 2023-10-29 00:30:00+00
+-------------------------------------------------------------------
+    ohne_zeitzone    |      mit_zeitzone      
+---------------------+------------------------
+ 2023-10-29 02:30:00 | 2023-10-29 00:30:00+00
+(1 row)
+
+
+###################################################################
+### A_22-Fakt
+Erwartet: zwei Zeilen key/value, beide Spalten vom Typ text
+-------------------------------------------------------------------
+ key | value | typ_key | typ_value 
+-----+-------+---------+-----------
+ a   | 1     | text    | text
+ b   | 2     | text    | text
+(2 rows)
+
+
+###################################################################
+### A_22-Proz
+Erwartet: "a"=>"3", "b"=>"2" (zusammengeführt; bei gleichem Schlüssel rechter Wert)
+-------------------------------------------------------------------
+      ergebnis      
+--------------------
+ "a"=>"3", "b"=>"2"
+(1 row)
+
+
+###################################################################
+### A_22-TS
+Erwartet: mit GIN-Index und enable_seqscan=off: -> = Gleichheit bleibt Seq Scan; @> nutzt Bitmap Index Scan auf GIN; B-tree-Ausdrucksindex auf (attrs->'key') wird genutzt
+-------------------------------------------------------------------
+                   QUERY PLAN                   
+------------------------------------------------
+ Seq Scan on hs
+   Disabled: true
+   Filter: ((attrs -> 'key'::text) = '7'::text)
+(3 rows)
+
+                     QUERY PLAN                      
+-----------------------------------------------------
+ Bitmap Heap Scan on hs
+   Recheck Cond: (attrs @> '"key"=>"7"'::hstore)
+   ->  Bitmap Index Scan on hs_gin
+         Index Cond: (attrs @> '"key"=>"7"'::hstore)
+(4 rows)
+
+                        QUERY PLAN                        
+----------------------------------------------------------
+ Bitmap Heap Scan on hs
+   Recheck Cond: ((attrs -> 'key'::text) = '7'::text)
+   ->  Bitmap Index Scan on hs_expr
+         Index Cond: ((attrs -> 'key'::text) = '7'::text)
+(4 rows)
+
+
+###################################################################
+### A_413-Fakt
+Erwartet: drei Zeilen (1, "a", {"b": 2}), Typ jsonb
+-------------------------------------------------------------------
+  value   | pg_typeof 
+----------+-----------
+ 1        | jsonb
+ "a"      | jsonb
+ {"b": 2} | jsonb
+(3 rows)
+
+
+###################################################################
+### A_413-Proz
+Erwartet: {"a": {"b": "new", "c": 1}, "d": 2} – übrige Inhalte erhalten
+-------------------------------------------------------------------
+                data                 
+-------------------------------------
+ {"a": {"b": "new", "c": 1}, "d": 2}
+(1 row)
+
+
+###################################################################
+### A_413-TS
+Erwartet: {"a": {"z": 3}} – verschachteltes Objekt a wird ersetzt, nicht rekursiv zusammengeführt (x, y fehlen)
+-------------------------------------------------------------------
+    ergebnis     
+-----------------
+ {"a": {"z": 3}}
+(1 row)
+
+
+###################################################################
+### A_10-Fakt
+Erwartet: Plan nutzt den GiST-Index (Bitmap Index Scan on trgm_gist) für ILIKE '%abc%'
+-------------------------------------------------------------------
+                 QUERY PLAN                  
+---------------------------------------------
+ Bitmap Heap Scan on ix_txt
+   Recheck Cond: (col ~~* '%abc%'::text)
+   ->  Bitmap Index Scan on trgm_gist
+         Index Cond: (col ~~* '%abc%'::text)
+(4 rows)
+
+
+###################################################################
+### A_10-Proz
+Erwartet: CREATE INDEX CONCURRENTLY außerhalb Transaktion ok; innerhalb BEGIN -> ERROR cannot run inside a transaction block
+-------------------------------------------------------------------
+ERROR:  CREATE INDEX CONCURRENTLY cannot run inside a transaction block
+ indexrelid | indisvalid 
+------------+------------
+ ix_c_idx   | t
+(1 row)
+
+
+###################################################################
+### A_10-TS
+Erwartet: häufiger Wert (90 % der Zeilen) -> Seq Scan; seltener Wert -> Index Scan bzw. Bitmap Scan (kostenbasierte Entscheidung)
+-------------------------------------------------------------------
+                          QUERY PLAN                          
+--------------------------------------------------------------
+ Seq Scan on ix_sel  (cost=0.00..2281.00 rows=90103 width=55)
+   Filter: (col = 1)
+(2 rows)
+
+                                QUERY PLAN                                 
+---------------------------------------------------------------------------
+ Index Scan using ix_sel_idx on ix_sel  (cost=0.29..10.96 rows=3 width=55)
+   Index Cond: (col = 500)
+(2 rows)
+
+
+###################################################################
+### A_48-Fakt
+Erwartet: 3, NULL (Dimension 2 existiert nicht), NULL (leeres Array) – nicht 0
+-------------------------------------------------------------------
+ dim1 | dim2 | leer 
+------+------+------
+    3 |      |     
+(1 row)
+
+
+###################################################################
+### A_48-Proz
+Erwartet: 2-D-Wert wird gespeichert (array_ndims 2); 1-D-Wert wird trotz integer[][] ebenfalls akzeptiert (array_ndims 1) -> Dimension nicht erzwungen
+-------------------------------------------------------------------
+       a       | array_ndims 
+---------------+-------------
+ {{1,2},{3,4}} |           2
+ {5,6,7}       |           1
+(2 rows)
+
+
+###################################################################
+### A_48-TS
+Erwartet: mit CASE: {NULL,2,NULL,4,NULL}; mit FILTER: {2,4}
+-------------------------------------------------------------------
+       mit_case       | mit_filter 
+----------------------+------------
+ {NULL,2,NULL,4,NULL} | {2,4}
+(1 row)
+
+
+###################################################################
+### A_178-Fakt
+Erwartet: RETURNING gibt id 1, value 2 zurück
+-------------------------------------------------------------------
+ id | value 
+----+-------
+  1 |     2
+(1 row)
+
+
+###################################################################
+### A_178-Proz
+Erwartet: target: id 1 -> A, id 2 -> B, id 3 unverändert (alt)
+-------------------------------------------------------------------
+ id | value 
+----+-------
+  1 | A
+  2 | B
+  3 | alt
+(3 rows)
+
+
+###################################################################
+### A_178-TS
+Erwartet: volle Seite (fillfactor 100): keine/kaum HOT-Updates; Seite mit Platz (fillfactor 50): (fast) alle Updates HOT
+-------------------------------------------------------------------
+ pg_stat_force_next_flush 
+--------------------------
+ 
+(1 row)
+
+ relname  | n_tup_upd | n_tup_hot_upd 
+----------+-----------+---------------
+ hot_free |      1000 |          1000
+ hot_full |      1000 |             0
+(2 rows)
+
+
+###################################################################
+### A_222-Fakt
+Erwartet: --inserts: INSERT INTO ...-Zeilen statt COPY; --column-inserts: INSERT mit Spaltenliste
+-------------------------------------------------------------------
+--- --inserts:
+INSERT INTO public.dump_t VALUES (1, 'Anna');
+INSERT INTO public.dump_t VALUES (2, 'Ben');
+--- --column-inserts:
+INSERT INTO public.dump_t (id, name) VALUES (1, 'Anna');
+INSERT INTO public.dump_t (id, name) VALUES (2, 'Ben');
+--- Standard:
+COPY public.dump_t (id, name) FROM stdin;
+
+###################################################################
+### A_222-Proz
+Erwartet: pg_restore -j 4 ohne Fehler; restored.dump_t enthält 2 Zeilen
+-------------------------------------------------------------------
+2
+
+###################################################################
+### A_222-TS
+Erwartet: sofortige FKs: jede erste Einfügung scheitert (ERROR foreign key); mit DEFERRABLE INITIALLY DEFERRED klappen beide Einfügungen in einer Transaktion
+-------------------------------------------------------------------
+ERROR:  insert or update on table "fk_a" violates foreign key constraint "fk_a_b_id_fkey"
+DETAIL:  Key (b_id)=(1) is not present in table "fk_b".
+ERROR:  insert or update on table "fk_b" violates foreign key constraint "fk_b_a_id_fkey"
+DETAIL:  Key (a_id)=(1) is not present in table "fk_a".
+ c | d 
+---+---
+ 1 | 1
+(1 row)
+
+
+###################################################################
+### A_167-Fakt
+Erwartet: vor ANALYZE: 0 Statistikzeilen in pg_stats; nach ANALYZE: > 0, Schätzung im Plan passt
+-------------------------------------------------------------------
+ stats_vorher 
+--------------
+            0
+(1 row)
+
+ stats_nachher 
+---------------
+             1
+(1 row)
+
+                        QUERY PLAN                         
+-----------------------------------------------------------
+ Seq Scan on perf_t  (cost=0.00..170.00 rows=1000 width=4)
+   Filter: (col = 3)
+(2 rows)
+
+
+###################################################################
+### A_167-Proz
+Erwartet: Plan mit geschätzten rows=... UND tatsächlichen 'actual time=... rows=... loops=...'
+-------------------------------------------------------------------
+                                                QUERY PLAN                                                 
+-----------------------------------------------------------------------------------------------------------
+ Seq Scan on perf_t  (cost=0.00..170.00 rows=1000 width=4) (actual time=0.016..0.645 rows=1000.00 loops=1)
+   Filter: (col = 3)
+   Rows Removed by Filter: 9000
+   Buffers: shared hit=45
+ Planning:
+   Buffers: shared hit=29
+ Planning Time: 0.183 ms
+ Execution Time: 0.701 ms
+(8 rows)
+
+
+###################################################################
+### A_167-TS
+Erwartet: work_mem 64kB: Sort Method external merge Disk; nach Erhöhung auf 64MB: quicksort Memory
+-------------------------------------------------------------------
+                                QUERY PLAN                                
+--------------------------------------------------------------------------
+ Sort (actual rows=200000.00 loops=1)
+   Sort Key: g DESC
+   Sort Method: external merge  Disk: 2400kB
+   Buffers: shared hit=3, temp read=1236 written=1308
+   ->  Function Scan on generate_series g (actual rows=200000.00 loops=1)
+         Buffers: temp read=342 written=342
+ Planning:
+   Buffers: shared hit=13
+(8 rows)
+
+ work_mem 
+----------
+ 64MB
+(1 row)
+
+                                QUERY PLAN                                
+--------------------------------------------------------------------------
+ Sort (actual rows=200000.00 loops=1)
+   Sort Key: g DESC
+   Sort Method: quicksort  Memory: 6145kB
+   ->  Function Scan on generate_series g (actual rows=200000.00 loops=1)
+(4 rows)
+
+
+###################################################################
+### A_64-Fakt
+Erwartet: t
+-------------------------------------------------------------------
+ treffer 
+---------
+ t
+(1 row)
+
+
+###################################################################
+### A_64-Proz
+Erwartet: Titel-Lexeme mit Gewicht A, Body-Lexeme mit Gewicht D (D wird nicht angezeigt); bei NULL body kein NULL-Ergebnis
+-------------------------------------------------------------------
+                beide                |     body_null     
+-------------------------------------+-------------------
+ 'cat':5 'dog':2A 'quick':4 'run':1A | 'dog':2A 'run':1A
+(1 row)
+
+
+###################################################################
+### A_64-TS
+Erwartet: simple speichert 'running', english-Query sucht 'run' -> f; mit gleicher Konfiguration -> t
+-------------------------------------------------------------------
+ vektor_simple | query_english | treffer_gemischt | treffer_gleich 
+---------------+---------------+------------------+----------------
+ 'running':1   | 'run'         | f                | t
+(1 row)
+
+
+###################################################################
+### A_315-Fakt
+Erwartet: 1, dann 11 (Schrittweite 10)
+-------------------------------------------------------------------
+ erster | zweiter 
+--------+---------
+      1 |      11
+(1 row)
+
+
+###################################################################
+### A_315-Proz
+Erwartet: app_role kann nextval aufrufen (USAGE genügt); setval wird verweigert (dafür wäre UPDATE nötig)
+-------------------------------------------------------------------
+NOTICE:  role "app_role" does not exist, skipping
+ nextval_als_app_role 
+----------------------
+                    1
+(1 row)
+
+ERROR:  permission denied for sequence s
+
+###################################################################
+### A_315-TS
+Erwartet: Insert mit Default nach Import expliziter ids -> ERROR duplicate key (Sequenz steht noch bei 1); nach setval funktioniert er
+-------------------------------------------------------------------
+ERROR:  duplicate key value violates unique constraint "seq_imp_pkey"
+DETAIL:  Key (id)=(1) already exists.
+ setval 
+--------
+      3
+(1 row)
+
+ id 
+----
+  4
+(1 row)
+
+
+###################################################################
+### A_28-Fakt
+Erwartet: reloptions = {autovacuum_enabled=false}
+-------------------------------------------------------------------
+ relname |         reloptions         
+---------+----------------------------
+ mt_av   | {autovacuum_enabled=false}
+(1 row)
+
+
+###################################################################
+### A_28-Proz
+Erwartet: nach Löschen von 90 %: plain VACUUM verkleinert die Datei kaum; VACUUM (FULL) verkleinert sie deutlich
+-------------------------------------------------------------------
+ nach_delete 
+-------------
+ 13 MB
+(1 row)
+
+ nach_vacuum 
+-------------
+ 13 MB
+(1 row)
+
+ nach_vacuum_full 
+------------------
+ 1384 kB
+(1 row)
+
+
+###################################################################
+### A_28-TS
+Erwartet: solange eine ältere Transaktion offen ist: tote Zeilen 'not yet removable'; danach werden sie entfernt
+-------------------------------------------------------------------
+--- VACUUM während offener Transaktion:
+INFO:  vacuuming "katalog.public.mt_dead"
+INFO:  finished vacuuming "katalog.public.mt_dead": index scans: 0
+tuples: 0 removed, 1000 remain, 1000 are dead but not yet removable
+removable cutoff: 995, which was 1 XIDs old when operation ended
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+ pid | backend_xmin | state  
+-----+--------------+--------
+ 852 |          995 | active
+(1 row)
+
+--- VACUUM nach Ende der Transaktion:
+INFO:  vacuuming "katalog.public.mt_dead"
+INFO:  table "mt_dead": truncated 5 to 0 pages
+INFO:  finished vacuuming "katalog.public.mt_dead": index scans: 0
+tuples: 1000 removed, 0 remain, 0 are dead but not yet removable
+removable cutoff: 1006, which was 1 XIDs old when operation ended
+frozen: 0 pages from table (0.00% of total) had 0 tuples frozen
+index scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed
+
+###################################################################
+### ENDE – nicht automatisiert prüfbar: keine
+Testlauf beendet: 2026-10-11T14:50:15+00:00

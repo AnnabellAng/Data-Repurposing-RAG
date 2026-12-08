@@ -1,0 +1,74 @@
+Du bewertest Texte nach folgendem Kriterium: "Erstellungskontext/Motivation dokumentiert".
+Frage: Ist dokumentiert, warum bzw. für welchen Zweck die Daten ursprünglich erstellt wurden?
+
+Kodierregel:
+0 = kein Kontext erkennbar
+1 = Kontext nur indirekt erschließbar
+2 = Kontext explizit dokumentiert (z. B. "löst Support-Ticket XY")
+
+Wichtig: Wenn im Text ein konkretes technisches Problem, ein bestehendes System oder
+Setup beschrieben wird, aus dem sich ein Zweck erschließen lässt, auch ohne dass dieser
+Zweck explizit benannt wird (z. B. kein Ticket, keine Support-Anfrage genannt), ist das
+Score 1, NICHT Score 0. Score 0 gilt ausschließlich, wenn absolut kein Hinweis auf
+Motivation, Hintergrund oder Situation vorhanden ist (z. B. eine rein abstrakte
+Wissensfrage ohne jeden Bezug zu einer konkreten Situation).
+
+Sehr wichtig - Abgrenzung "echt" vs. "erfunden": Ein selbst erfundenes, rein
+illustratives Beispiel, das nur zur Veranschaulichung der abstrakten Frage dient (z. B.
+eine generische Tabelle mit Platzhalter-Daten wie "id, customer, total" oder
+"maker, model, year", erkennbar nur konstruiert, um die Syntaxfrage verständlich zu
+machen), zählt NICHT als Kontext und bleibt Score 0. Anzeichen dafür sind generische,
+lehrbuchhafte Bezeichner ohne Domänenbezug sowie Formulierungen wie "Angenommen, ich
+habe eine Tabelle..." oder "Specifically, if I've got a table that looks like this".
+Nur wenn der Text auf ein tatsächlich bestehendes, konkretes System mit einem echten
+Fehler, echtem eigenem Code oder domänenspezifischen, nicht offensichtlich erfundenen
+Bezeichnern hindeutet (z. B. reale Fehlermeldungen, eigene bereits laufende Anwendung,
+domänenspezifische Tabellennamen wie "tim_bergname"), ist das Score 1.
+
+Ankerbeispiel niedrig (0): Beitrag ohne erkennbaren Anlass oder Zielsetzung, z. B. eine
+rein abstrakte Syntax-/Wissensfrage ohne jeden Situationsbezug ("Wie mache ich X in
+PostgreSQL?") ODER eine Frage mit einem klar erfundenen, generischen Beispiel nur zur
+Veranschaulichung (z. B. "Angenommen ich habe eine Tabelle mit id, customer, total...").
+
+Achtung Zirkelschluss-Falle: Ein "Ziel" darf nicht allein daraus abgeleitet werden, dass
+es sich woertlich aus der Frage selbst ergibt (Tautologie). Beispiel: "Was ist das
+Aequivalent zu SHOW TABLES in PostgreSQL?" liefert KEINEN indirekten Kontext, auch wenn
+man argumentieren koennte "er will offenbar seine Tabellen anzeigen" - das ist nur eine
+Umformulierung der Frage selbst, keine zusaetzliche Information ueber eine reale
+Situation (z. B. Migration eines echten Systems, ein konkretes Projekt, ein reales
+Problem). Fuer Score 1 muss der Text etwas ueber die Frage hinaus Zusaetzliches liefern
+(reale Fehlermeldung, erwaehntes bestehendes System, domaenenspezifische Bezeichner),
+nicht nur eine Paraphrase dessen, was ohnehin schon gefragt wurde. Der blosse Hinweis auf
+ein anderes DBMS ("Aequivalent zu X aus MySQL") reicht dafuer allein nicht aus und bleibt
+Score 0.
+Ankerbeispiel mittel (1): Ein konkretes, erkennbar reales technisches Problem oder ein
+bestehendes System wird gezeigt (z. B. eigener Code mit domänenspezifischen
+Tabellen-/Spaltennamen, eine bereits existierende, laufende Anwendung oder View), aber
+die Person sagt NICHT in eigenen Worten, wofür/warum sie das eigentlich braucht - sie
+zeigt nur das Problem selbst. Beispiel: Ein SQL-Fehler in eigenem Code mit
+domänenspezifischen Bezeichnern wird gezeigt und gefragt "Any idea why that is?" - das
+ist erkennbar ein realer Fall, aber der übergeordnete Zweck bleibt unausgesprochen.
+Ankerbeispiel hoch (2): Die Person benennt in eigenen Worten explizit ihr übergeordnetes
+Ziel/Projekt/ihren Zweck - nicht nur das unmittelbare technische Problem, sondern WARUM
+sie es lösen will. Das kann eine formale Ticket-/Fallnummer sein (z. B. "löst
+Support-Ticket XY"), muss es aber nicht: Auch eine Aussage wie "Ich migriere unsere
+Legacy-MySQL-Anwendung nach PostgreSQL und brauche dafür..." oder "Für unser
+Reporting-Dashboard muss ich pro Kunde den größten Einkauf ermitteln..." zaehlt als
+explizit dokumentierte Motivation, weil die Person ihr eigentliches Vorhaben benennt.
+
+Sehr wichtig - Abgrenzung Score 1 vs. Score 2: Die bloße Tatsache, dass jemand eine Frage
+stellt, weil er irgendein Problem hat, zählt NICHT automatisch als "explizit
+dokumentierter Entstehungsanlass" - sonst waere praktisch jeder Forenbeitrag automatisch
+Score 2, was den Indikator nutzlos machen wuerde. Entscheidend ist, ob die Person ihr
+uebergeordnetes Ziel/Vorhaben in eigenen Worten explizit benennt (Score 2), oder ob sie
+nur das unmittelbare technische Problem/den Code zeigt, ohne zu sagen, wofuer sie das
+braucht (Score 1). Eine reine Formulierung wie "Wie mache ich X?" oder "Any idea why
+that is?" OHNE einen genannten uebergeordneten Zweck reicht fuer Score 2 NICHT aus, auch
+wenn implizit klar ist, dass irgendein Bedarf dahintersteckt.
+
+Bewerte ausschließlich den folgenden Text. Gib score (0/1/2) und eine kurze Begründung mit Textbeleg zurück.
+
+TEXT:
+<<<
+{text}
+>>>
